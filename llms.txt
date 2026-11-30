@@ -35,6 +35,7 @@ AntarTrade (antartrade.co.il) turns each firm's scattered and frequently changin
 - Matching quiz (which firm fits a trader): https://antartrade.co.il/matching-quiz
 - Calculators (pass probability, consistency rule, payouts, losing streaks, position size, payout odds per account): https://antartrade.co.il/calculators
 - What is a prop firm account (תיק נוסטרו): https://antartrade.co.il/blog/tik-nostro
+- Taxes for prop firm traders in Israel (מיסוי נוסטרו), by CPA Elad Baranes (רו"ח אלעד ברנס): exempt vs licensed dealer, VAT on payouts from abroad, national insurance, a business loss against a salary, deductible expenses: https://antartrade.co.il/blog/prop-trader-taxes
 - Trading academy (articles, videos, glossary, tools): https://antartrade.co.il/academy
 - Trading glossary: https://antartrade.co.il/academy/glossary
 - Platforms and tools (NinjaTrader, ATAS, Bookmap, TradingView, TradeZella and more): https://antartrade.co.il/platforms
