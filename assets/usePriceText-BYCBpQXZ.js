@@ -1,1 +1,0 @@
-import{u as n,z as m,a_ as i}from"./index-BsW9a652.js";import{f as u}from"./useToolPromotion-DcTi8Ayz.js";import{p as c,a as f}from"./useMonitorCheck-Cawxd4nv.js";function b(){const r=n(),{isHebrew:e}=m(),o=i(),t=s=>e?u(s):o.date(s,{day:"numeric",month:"short",year:"numeric"});return{tx:r,isHebrew:e,date:t,freshness:(s,a)=>e?c(s,a):f(s,a,r,t)}}export{b as u};
