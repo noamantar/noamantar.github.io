@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="900" height="560" fill="#131722"/>
+<line x1="0" x2="804" y1="500" y2="500" stroke="#1f2431" stroke-width="1"/>
+<text x="814" y="506" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,600</text>
+<line x1="0" x2="804" y1="423.3" y2="423.3" stroke="#1f2431" stroke-width="1"/>
+<text x="814" y="429.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,800</text>
+<line x1="0" x2="804" y1="346.7" y2="346.7" stroke="#1f2431" stroke-width="1"/>
+<text x="814" y="352.7" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">21,000</text>
+<line x1="0" x2="804" y1="270" y2="270" stroke="#1f2431" stroke-width="1"/>
+<text x="814" y="276" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">21,200</text>
+<line x1="0" x2="804" y1="193.3" y2="193.3" stroke="#1f2431" stroke-width="1"/>
+<text x="814" y="199.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">21,400</text>
+<line x1="0" x2="804" y1="116.7" y2="116.7" stroke="#1f2431" stroke-width="1"/>
+<text x="814" y="122.7" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">21,600</text>
+<line x1="0" x2="804" y1="40" y2="40" stroke="#1f2431" stroke-width="1"/>
+<text x="814" y="46" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">21,800</text>
+<line x1="804" x2="804" y1="0" y2="560" stroke="#1f2431" stroke-width="1.5"/>
+<line x1="84" x2="804" y1="193.3" y2="193.3" stroke="#b2b5be" stroke-width="2" stroke-dasharray="9 7"/>
+<circle cx="54" cy="193.3" r="21" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="54" y="201.3" font-size="23" font-weight="700" fill="#e8eaf0" text-anchor="middle">A</text>
+<text x="90" y="183.3" font-size="18" fill="#b2b5be" style="font-variant-numeric:tabular-nums">Strike 21,400</text>
+<line x1="84" x2="804" y1="270" y2="270" stroke="#b2b5be" stroke-width="2" stroke-dasharray="9 7"/>
+<circle cx="54" cy="270" r="21" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="54" y="278" font-size="23" font-weight="700" fill="#e8eaf0" text-anchor="middle">B</text>
+<text x="90" y="260" font-size="18" fill="#b2b5be" style="font-variant-numeric:tabular-nums">Strike 21,200</text>
+<line x1="84" x2="804" y1="423.3" y2="423.3" stroke="#b2b5be" stroke-width="2" stroke-dasharray="9 7"/>
+<circle cx="54" cy="423.3" r="21" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="54" y="431.3" font-size="23" font-weight="700" fill="#e8eaf0" text-anchor="middle">C</text>
+<text x="90" y="413.3" font-size="18" fill="#b2b5be" style="font-variant-numeric:tabular-nums">Strike 20,800</text>
+<line x1="84" x2="804" y1="116.7" y2="116.7" stroke="#b2b5be" stroke-width="2" stroke-dasharray="9 7"/>
+<circle cx="54" cy="116.7" r="21" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="54" y="124.7" font-size="23" font-weight="700" fill="#e8eaf0" text-anchor="middle">D</text>
+<text x="90" y="106.7" font-size="18" fill="#b2b5be" style="font-variant-numeric:tabular-nums">Strike 21,600</text>
+<line x1="84" x2="804" y1="346.7" y2="346.7" stroke="#5aa9f0" stroke-width="3"/>
+<rect x="806" y="331.7" width="90" height="30" rx="6" fill="#5aa9f0"/>
+<text x="814" y="353.7" font-size="17" font-weight="700" fill="#131722" style="font-variant-numeric:tabular-nums">21,000</text>
+<text x="794" y="336.7" font-size="18" fill="#5aa9f0" text-anchor="end">מחיר נכס הבסיס</text>
+<text x="884" y="546" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

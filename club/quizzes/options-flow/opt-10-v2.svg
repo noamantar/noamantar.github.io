@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 746 268" width="746" height="268" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="746" height="268" fill="#131722"/>
+<text x="662" y="62" font-size="20" font-weight="700" fill="#9598a1" text-anchor="middle"></text>
+<text x="486" y="62" font-size="20" font-weight="700" fill="#9598a1" text-anchor="middle">מחיר נכס הבסיס</text>
+<text x="300" y="62" font-size="20" font-weight="700" fill="#9598a1" text-anchor="middle">דלתא</text>
+<text x="124" y="62" font-size="20" font-weight="700" fill="#9598a1" text-anchor="middle">חוזים בלונג</text>
+<rect x="602" y="86" width="120" height="60" rx="4" fill="#1c2030"/>
+<text x="662" y="125" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">לפני</text>
+<rect x="376" y="86" width="220" height="60" rx="4" fill="#1c2030"/>
+<text x="486" y="125" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,400</text>
+<rect x="230" y="86" width="140" height="60" rx="4" fill="#1c2030"/>
+<text x="300" y="125" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.60</text>
+<rect x="24" y="86" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="124" y="125" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">60</text>
+<rect x="602" y="150" width="120" height="60" rx="4" fill="#1c2030"/>
+<text x="662" y="189" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">אחרי</text>
+<rect x="376" y="150" width="220" height="60" rx="4" fill="#1c2030"/>
+<text x="486" y="189" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,000</text>
+<rect x="230" y="150" width="140" height="60" rx="4" fill="#1c2030"/>
+<text x="300" y="189" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.40</text>
+<rect x="24" y="150" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="124" y="189" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">60</text>
+<text x="730" y="254" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

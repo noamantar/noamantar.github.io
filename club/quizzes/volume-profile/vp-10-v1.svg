@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="900" height="638" fill="#131722"/>
+<text x="22" y="44" font-size="20" font-weight="700" fill="#9598a1">Volume Profile</text>
+<rect x="574" y="27" width="22" height="22" rx="3" fill="rgba(41,98,255,0.78)"/>
+<text x="604" y="45" font-size="18" fill="#9598a1">Value Area 70%</text>
+<line x1="788" x2="788" y1="0" y2="638" stroke="#1f2431" stroke-width="1.5"/>
+<line x1="0" x2="788" y1="90" y2="90" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="96" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,860</text>
+<line x1="0" x2="788" y1="138" y2="138" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="144" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,840</text>
+<line x1="0" x2="788" y1="186" y2="186" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="192" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,820</text>
+<line x1="0" x2="788" y1="234" y2="234" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="240" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,800</text>
+<line x1="0" x2="788" y1="282" y2="282" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="288" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,780</text>
+<line x1="0" x2="788" y1="330" y2="330" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="336" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,760</text>
+<line x1="0" x2="788" y1="378" y2="378" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="384" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,740</text>
+<line x1="0" x2="788" y1="426" y2="426" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="432" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,720</text>
+<line x1="0" x2="788" y1="474" y2="474" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="480" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,700</text>
+<line x1="0" x2="788" y1="522" y2="522" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="528" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,680</text>
+<line x1="0" x2="788" y1="570" y2="570" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="576" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">20,660</text>
+<rect x="22" y="81" width="25.9" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="105" width="25.9" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="129" width="25.9" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="153" width="32.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="177" width="58.3" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="201" width="129.6" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="225" width="200.9" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="249" width="200.9" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="273" width="246.3" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="297" width="265.7" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="321" width="427.8" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="345" width="414.8" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="369" width="466.7" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="393" width="505.6" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="417" width="401.9" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="441" width="265.7" height="18" rx="2" fill="rgba(41,98,255,0.78)"/>
+<rect x="22" y="465" width="226.9" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="489" width="136.1" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="513" width="103.7" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="537" width="45.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="561" width="45.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<line x1="0" x2="788" y1="186" y2="186" stroke="#f0b90b" stroke-width="2"/>
+<text x="778" y="177" font-size="17" fill="#f0b90b" text-anchor="end">מחיר נוכחי</text>
+<rect x="790" y="171" width="106" height="30" rx="4" fill="#f0b90b"/>
+<text x="800" y="193" font-size="18" font-weight="700" fill="#131722" style="font-variant-numeric:tabular-nums">20,820</text>
+<text x="884" y="622" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

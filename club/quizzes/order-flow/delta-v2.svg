@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="560" height="560" fill="#131722"/>
+<line x1="0" x2="450" y1="372.3" y2="372.3" stroke="#1f2431" stroke-width="1"/>
+<text x="462" y="378.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,106.00</text>
+<line x1="0" x2="450" y1="323.3" y2="323.3" stroke="#1f2431" stroke-width="1"/>
+<text x="462" y="329.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,108.00</text>
+<line x1="0" x2="450" y1="274.3" y2="274.3" stroke="#1f2431" stroke-width="1"/>
+<text x="462" y="280.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,110.00</text>
+<line x1="0" x2="450" y1="225.3" y2="225.3" stroke="#1f2431" stroke-width="1"/>
+<text x="462" y="231.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,112.00</text>
+<line x1="0" x2="450" y1="176.3" y2="176.3" stroke="#1f2431" stroke-width="1"/>
+<text x="462" y="182.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,114.00</text>
+<line x1="0" x2="450" y1="127.3" y2="127.3" stroke="#1f2431" stroke-width="1"/>
+<text x="462" y="133.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,116.00</text>
+<line x1="0" x2="450" y1="78.3" y2="78.3" stroke="#1f2431" stroke-width="1"/>
+<text x="462" y="84.3" font-size="17" fill="#787b86" style="font-variant-numeric:tabular-nums">20,118.00</text>
+<line x1="450" x2="450" y1="0" y2="400" stroke="#1f2431" stroke-width="1.5"/>
+<line x1="225" x2="225" y1="96.7" y2="323.3" stroke="#ef5350" stroke-width="3"/>
+<rect x="182" y="164.1" width="86" height="104.1" fill="#ef5350"/>
+<line x1="0" x2="560" y1="400" y2="400" stroke="#1f2431" stroke-width="1.5"/>
+<text x="24" y="462" font-size="24" font-weight="700" fill="#9598a1">Delta</text>
+<rect x="130" y="426" width="190" height="56" rx="8" fill="#1c2030" stroke="#1f2431"/>
+<text x="225" y="464" font-size="30" font-weight="700" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">+620</text>
+<text x="544" y="544" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 686" width="900" height="686" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="900" height="686" fill="#131722"/>
+<text x="22" y="44" font-size="20" font-weight="700" fill="#9598a1">Volume Profile</text>
+<line x1="788" x2="788" y1="0" y2="686" stroke="#1f2431" stroke-width="1.5"/>
+<line x1="0" x2="788" y1="90" y2="90" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="96" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,260</text>
+<line x1="0" x2="788" y1="138" y2="138" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="144" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,240</text>
+<line x1="0" x2="788" y1="186" y2="186" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="192" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,220</text>
+<line x1="0" x2="788" y1="234" y2="234" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="240" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,200</text>
+<line x1="0" x2="788" y1="282" y2="282" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="288" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,180</text>
+<line x1="0" x2="788" y1="330" y2="330" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="336" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,160</text>
+<line x1="0" x2="788" y1="378" y2="378" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="384" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,140</text>
+<line x1="0" x2="788" y1="426" y2="426" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="432" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,120</text>
+<line x1="0" x2="788" y1="474" y2="474" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="480" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,100</text>
+<line x1="0" x2="788" y1="522" y2="522" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="528" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,080</text>
+<line x1="0" x2="788" y1="570" y2="570" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="576" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,060</text>
+<line x1="0" x2="788" y1="618" y2="618" stroke="#1f2431" stroke-width="1"/>
+<text x="800" y="624" font-size="18" fill="#787b86" style="font-variant-numeric:tabular-nums">21,040</text>
+<rect x="22" y="81" width="20.2" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="105" width="20.2" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="129" width="33.7" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="153" width="121.3" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="177" width="310.1" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="201" width="343.8" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="225" width="276.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="249" width="114.6" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="273" width="47.2" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="297" width="87.6" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="321" width="215.7" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="345" width="444.9" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="369" width="505.6" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="393" width="431.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="417" width="202.2" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="441" width="67.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="465" width="40.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="489" width="87.6" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="513" width="229.2" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="537" width="357.3" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="561" width="222.4" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="585" width="87.6" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<rect x="22" y="609" width="27" height="18" rx="2" fill="rgba(120,123,134,0.62)"/>
+<line x1="373.8" x2="722" y1="210" y2="210" stroke="rgba(178,181,190,0.55)" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="748" cy="210" r="20" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="748" y="218" font-size="22" font-weight="700" fill="#e8eaf0" text-anchor="middle">A</text>
+<line x1="77.2" x2="722" y1="282" y2="282" stroke="rgba(178,181,190,0.55)" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="748" cy="282" r="20" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="748" y="290" font-size="22" font-weight="700" fill="#e8eaf0" text-anchor="middle">B</text>
+<line x1="535.6" x2="722" y1="378" y2="378" stroke="rgba(178,181,190,0.55)" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="748" cy="378" r="20" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="748" y="386" font-size="22" font-weight="700" fill="#e8eaf0" text-anchor="middle">C</text>
+<line x1="387.3" x2="722" y1="546" y2="546" stroke="rgba(178,181,190,0.55)" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="748" cy="546" r="20" fill="#2a2e39" stroke="#d1d4dc" stroke-width="2"/>
+<text x="748" y="554" font-size="22" font-weight="700" fill="#e8eaf0" text-anchor="middle">D</text>
+<text x="884" y="670" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

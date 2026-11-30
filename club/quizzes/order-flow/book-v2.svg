@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 516" width="670" height="516" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="670" height="516" fill="#131722"/>
+<text x="119" y="60" font-size="22" font-weight="700" fill="#9598a1" text-anchor="middle">Bid</text>
+<text x="335" y="60" font-size="22" font-weight="700" fill="#9598a1" text-anchor="middle">Price</text>
+<text x="551" y="60" font-size="22" font-weight="700" fill="#9598a1" text-anchor="middle">Ask</text>
+<rect x="24" y="82" width="190" height="58" rx="4" fill="#171b26"/>
+<rect x="220" y="82" width="230" height="58" rx="4" fill="#1c2030"/>
+<text x="335" y="121" font-size="28" font-weight="500" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,100.75</text>
+<rect x="456" y="82" width="190" height="58" rx="4" fill="rgba(239,83,80,0.24)"/>
+<text x="551" y="121" font-size="28" font-weight="700" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">35</text>
+<rect x="24" y="144" width="190" height="58" rx="4" fill="#171b26"/>
+<rect x="220" y="144" width="230" height="58" rx="4" fill="#1c2030"/>
+<text x="335" y="183" font-size="28" font-weight="500" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,100.50</text>
+<rect x="456" y="144" width="190" height="58" rx="4" fill="rgba(239,83,80,0.24)"/>
+<text x="551" y="183" font-size="28" font-weight="700" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">42</text>
+<rect x="24" y="206" width="190" height="58" rx="4" fill="#171b26"/>
+<rect x="220" y="206" width="230" height="58" rx="4" fill="#1c2030"/>
+<text x="335" y="245" font-size="28" font-weight="500" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,100.25</text>
+<rect x="456" y="206" width="190" height="58" rx="4" fill="rgba(239,83,80,0.24)"/>
+<text x="551" y="245" font-size="28" font-weight="700" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">25</text>
+<rect x="24" y="268" width="190" height="58" rx="4" fill="rgba(41,98,255,0.24)"/>
+<text x="119" y="307" font-size="28" font-weight="700" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">18</text>
+<rect x="220" y="268" width="230" height="58" rx="4" fill="#1c2030"/>
+<text x="335" y="307" font-size="28" font-weight="500" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,100.00</text>
+<rect x="456" y="268" width="190" height="58" rx="4" fill="#171b26"/>
+<rect x="24" y="330" width="190" height="58" rx="4" fill="rgba(41,98,255,0.24)"/>
+<text x="119" y="369" font-size="28" font-weight="700" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">31</text>
+<rect x="220" y="330" width="230" height="58" rx="4" fill="#1c2030"/>
+<text x="335" y="369" font-size="28" font-weight="500" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,099.75</text>
+<rect x="456" y="330" width="190" height="58" rx="4" fill="#171b26"/>
+<rect x="24" y="392" width="190" height="58" rx="4" fill="rgba(41,98,255,0.24)"/>
+<text x="119" y="431" font-size="28" font-weight="700" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">46</text>
+<rect x="220" y="392" width="230" height="58" rx="4" fill="#1c2030"/>
+<text x="335" y="431" font-size="28" font-weight="500" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">20,099.50</text>
+<rect x="456" y="392" width="190" height="58" rx="4" fill="#171b26"/>
+<text x="654" y="500" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

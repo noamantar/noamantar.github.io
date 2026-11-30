@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 272" width="554" height="272" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="554" height="272" fill="#131722"/>
+<rect x="200" y="26" width="330" height="60" rx="4" fill="#1c2030"/>
+<text x="365" y="65" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">אופציות Call שנמכרו</text>
+<rect x="24" y="26" width="170" height="60" rx="4" fill="#1c2030"/>
+<text x="109" y="65" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">100</text>
+<rect x="200" y="90" width="330" height="60" rx="4" fill="#1c2030"/>
+<text x="365" y="129" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">דלתא של כל אופציה</text>
+<rect x="24" y="90" width="170" height="60" rx="4" fill="#1c2030"/>
+<text x="109" y="129" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.40</text>
+<rect x="200" y="154" width="330" height="60" rx="4" fill="#1c2030"/>
+<text x="365" y="193" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">חוזים שמוחזקים לגידור</text>
+<rect x="24" y="154" width="170" height="60" rx="4" fill="#1c2030"/>
+<text x="109" y="193" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0</text>
+<text x="538" y="258" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

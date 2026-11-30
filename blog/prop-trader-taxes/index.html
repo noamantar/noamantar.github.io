@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Microsoft Clarity מנוהל דרך שכבת המדידה המרכזית (src/lib/analytics/clarity.ts) ונטען רק לאחר הסכמה -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" sizes="any" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מס לסוחרי נוסטרו וחברות מימון: עוסק פטור או מורשה, מע״מ וביטוח לאומי | AntarTrade</title>
+    <meta data-rh="true" name="description" content="רואה החשבון אלעד ברנס מסביר איך ממוסה הכנסה מחברת נוסטרו: עוסק פטור, מורשה או זעיר, מע״מ על תשלום מחו״ל, ביטוח לאומי, קיזוז הפסד מול משכורת, הוצאות מוכרות ומתי פותחים תיק.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta data-rh="true" property="og:title" content="מס לסוחרי נוסטרו וחברות מימון: עוסק פטור או מורשה, מע״מ וביטוח לאומי | AntarTrade">
+    <meta data-rh="true" property="og:description" content="רואה החשבון אלעד ברנס מסביר איך ממוסה הכנסה מחברת נוסטרו: עוסק פטור, מורשה או זעיר, מע״מ על תשלום מחו״ל, ביטוח לאומי, קיזוז הפסד מול משכורת, הוצאות מוכרות ומתי פותחים תיק.">
+    <meta data-rh="true" property="og:image" content="https://antartrade.co.il/images/blog/covers/prop-trader-taxes.webp">
+    
+    
+    <meta data-rh="true" property="og:image:alt" content="מסחר בנוסטרו: מיסוי בקצרה. פטור, זעיר או מורשה? מע״מ, מס הכנסה וביטוח לאומי">
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:site_name" content="AntarTrade" />
+    <meta data-rh="true" property="og:locale" content="he_IL" />
+
+    <!-- Twitter Cards Meta Tags -->
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:title" content="מס לסוחרי נוסטרו וחברות מימון: עוסק פטור או מורשה, מע״מ וביטוח לאומי | AntarTrade">
+    <meta data-rh="true" name="twitter:description" content="רואה החשבון אלעד ברנס מסביר איך ממוסה הכנסה מחברת נוסטרו: עוסק פטור, מורשה או זעיר, מע״מ על תשלום מחו״ל, ביטוח לאומי, קיזוז הפסד מול משכורת, הוצאות מוכרות ומתי פותחים תיק.">
+    <meta data-rh="true" name="twitter:image" content="https://antartrade.co.il/images/blog/covers/prop-trader-taxes.webp">
+    <meta data-rh="true" name="twitter:image:alt" content="מסחר בנוסטרו: מיסוי בקצרה. פטור, זעיר או מורשה? מע״מ, מס הכנסה וביטוח לאומי">
+
+    <!-- Additional Meta Tags -->
+    <meta name="author" content="AntarTrade" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
+    <link rel="dns-prefetch" href="https://img.youtube.com" />
+    <link rel="dns-prefetch" href="https://www.youtube.com" />
+    <!-- Heebo is only the fallback behind Fb Reforma (and swaps in anyway), so it loads without holding up the first paint -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <!-- the design's own font (base.css), fetched with the page instead of after the code runs -->
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Medium.woff2" crossorigin />
+    <!-- Critical inline CSS for instant LCP paint of hero H1 (replaced by React on hydration).
+         It draws the new homepage hero's first frame (dark ground, the same title in the same place), so the page doesn't flash another design. -->
+    <style>
+      html,body{margin:0;padding:0;background:#12161f;font-family:"Fb Reforma",Heebo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+      #root{min-height:100vh}
+      .lcp-hero{position:relative;min-height:100vh;box-sizing:border-box;background:#12161f;padding:92px 16px 64px;text-align:right;direction:rtl;overflow:hidden}
+      .lcp-hero-inner{width:min(1171px,100%);margin:0 auto}
+      .lcp-hero h1{margin:0;font-weight:400;max-width:310px;background:linear-gradient(90deg,#61b1f2 0%,#fff 78.365%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+      .lcp-hero h1 .lcp-line{display:block;font-size:44px;line-height:1.05}
+      .lcp-hero h1 .lcp-sub{font-size:28px;line-height:1.3;margin-top:6px}
+      @media(min-width:761px){.lcp-hero{padding-top:92px}.lcp-hero h1{max-width:560px}.lcp-hero h1 .lcp-line{font-size:74px;line-height:.92}.lcp-hero h1 .lcp-sub{font-size:44px;line-height:1.1;margin-top:14px}}
+      html.no-lcp-hero .lcp-hero{display:none}
+    </style>
+    <script>
+      (function(){
+        var p = location.pathname;
+        if (p !== '/' && p !== '/index.html') {
+          document.documentElement.classList.add('no-lcp-hero');
+        }
+        // a foreign address with no prerendered file of its own (a 404, a page not translated yet) gets
+        // this Hebrew file: it reads left to right, without the Hebrew homepage title, from the first paint.
+        // The languages are FOREIGN_LOCALES in src/i18n/config.ts (the i18n test keeps them equal).
+        var foreign = p.match(/^\/(en)(\/|$)/);
+        if (foreign && document.documentElement.lang === 'he') {
+          document.documentElement.lang = foreign[1];
+          document.documentElement.dir = 'ltr';
+          document.title = 'AntarTrade';
+        }
+      })();
+    </script>
+    <!-- Stale-deploy recovery: if hashed JS chunks referenced by a cached index.html
+         are gone (404 / "Importing a module script failed"), reload once bypassing cache. -->
+    <script>
+      (function(){
+        var KEY = '__chunk_reload_at';
+        function reloadOnce(){
+          try {
+            var last = Number(sessionStorage.getItem(KEY) || 0);
+            if (Date.now() - last < 20000) return; // avoid reload loops
+            sessionStorage.setItem(KEY, String(Date.now()));
+          } catch(e){}
+          var u = location.pathname + (location.search ? location.search + '&' : '?') + '_r=' + Date.now() + location.hash;
+          location.replace(u);
+        }
+        // Resource-level failures (module script / preload) bubble only in capture phase
+        window.addEventListener('error', function(e){
+          var t = e && e.target;
+          if (t && t !== window && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { reloadOnce(); return; }
+          var m = e && e.message;
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        }, true);
+        window.addEventListener('unhandledrejection', function(e){
+          var m = e && e.reason && (e.reason.message || String(e.reason));
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        });
+      })();
+    </script>
+
+    <!-- Meta Pixel מנוהל כעת דרך שכבת המדידה המרכזית (src/lib/analytics) ונטען רק לאחר הסכמה -->
+    <script type="module" crossorigin src="/assets/index-LZtcQdkR.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-CxPRWd2E.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-vendor-DWXtEBRA.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-vendor-Dps9xJIU.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-4RIQuCU3.css">
+    <meta data-rh="true" property="og:url" content="https://antartrade.co.il/blog/prop-trader-taxes">
+    <link data-rh="true" rel="canonical" href="https://antartrade.co.il/blog/prop-trader-taxes">
+    <script data-rh="true" type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"מס לסוחרי נוסטרו: פטור או מורשה, מע״מ, ביטוח לאומי והוצאות מוכרות","description":"רואה החשבון אלעד ברנס מסביר איך ממוסה הכנסה מחברת נוסטרו: עוסק פטור, מורשה או זעיר, מע״מ על תשלום מחו״ל, ביטוח לאומי, קיזוז הפסד מול משכורת, הוצאות מוכרות ומתי פותחים תיק.","dateModified":"2026-11-30","inLanguage":"he","author":{"@type":"Person","name":"אלעד ברנס","alternateName":"Elad Baranes","url":"https://wa.me/972508249230","image":"https://antartrade.co.il/firm-new/img/elad-baranes-avatar.webp","jobTitle":"רואה חשבון","sameAs":[]},"publisher":{"@type":"Organization","name":"AntarTrade"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"איך ממוסה הכנסה מחברת נוסטרו?","acceptedAnswer":{"@type":"Answer","text":"בדרך כלל כהכנסה מעסק: ההון של החברה, והסוחר הוא ספק שירות שמקבל תגמול לפי ביצועים. לכן משלמים מס הכנסה לפי מדרגות על הרווח (הכנסות פחות הוצאות), ובנוסף ביטוח לאומי ומס בריאות. החברה בחו״ל לא מנכה מס במקור, והסוחר מדווח בעצמו."}},{"@type":"Question","name":"עדיף לפתוח עוסק פטור או עוסק מורשה?","acceptedAnswer":{"@type":"Answer","text":"אין תשובה אחת לכולם. עוסק פטור מגיש דוח מע״מ אחד בשנה ועולה פחות בהנהלת חשבונות, אבל לא מקזז מע״מ ויש לו תקרת מחזור (122,833 ש״ח בשנת 2026). עוסק מורשה מקבל 0% מע״מ על תשלום מחברה בחו״ל ומקזז מע״מ על הוצאות בארץ, אבל מדווח כל חודש או חודשיים. כדאי להתייעץ לפני שבוחרים."}},{"@type":"Question","name":"האם הפסד מהמסחר בנוסטרו מתקזז מול משכורת?","acceptedAnswer":{"@type":"Answer","text":"כן, באופן כללי. כשההוצאות של העסק (מבחנים, תוכנות, מחשב) גבוהות מההכנסות, ההפסד מתקזז מול הכנסה אחרת באותה שנה, גם שכר, ויכול להביא להחזר מס. בתנאי שזה עסק אמיתי ולא תחביב, עם תיעוד מסודר."}},{"@type":"Question","name":"אילו הוצאות מוכרות לסוחר נוסטרו?","acceptedAnswer":{"@type":"Answer","text":"דמי מבחן והשתתפות (גם במבחן שנכשל), מנויים, נתוני שוק ותוכנות מסחר, מחשב ומסכים לפי פחת (כ-33% בשנה), חלק יחסי ממשרד ביתי, והשתלמות למי שכבר פעיל. הוצאה פרטית או הוצאה בלי קבלה אינה מוכרת."}},{"@type":"Question","name":"מתי כדאי לפתוח תיק?","acceptedAnswer":{"@type":"Answer","text":"כשמתחילים לסחור, ולא רק לפני המשיכה הראשונה, כדי שההוצאות על המבחנים יוכרו. ההכנסה מדווחת כשהכסף עומד לרשותכם, גם אם הוא עדיין בארנק של חברת המימון."}}]}]</script>
+    <link rel="modulepreload" crossorigin href="/assets/ArticleNew-DOrnodmm.js">
+    <link rel="modulepreload" crossorigin href="/assets/SEOHead-jIMLwD4G.js">
+    <link rel="modulepreload" crossorigin href="/assets/author-Bq0wTdw3.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-BBZHVHF8.js">
+    <link rel="modulepreload" crossorigin href="/assets/dd-07-result.jpg.asset-DYSmImIn.js">
+    <link rel="modulepreload" crossorigin href="/assets/AtasDownloads-BCCS7ayV.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAuth-B1L03lz0.js">
+    <link rel="modulepreload" crossorigin href="/assets/partnerLinks-DkDnyo2F.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-BBI3XGqX.js">
+    <link rel="modulepreload" crossorigin href="/assets/kit-BopMdLvO.js">
+    <link rel="modulepreload" crossorigin href="/assets/Slots-DSHX1uX_.js">
+    <link rel="modulepreload" crossorigin href="/assets/translations-iryKqnLo.js">
+    <link rel="modulepreload" crossorigin href="/assets/guideLive-BFsKlxft.js">
+    <link rel="modulepreload" crossorigin href="/assets/useApexNewData-D3e8K-lZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/build-B0lEzKM2.js">
+    <link rel="modulepreload" crossorigin href="/assets/products-DuYxStGW.js">
+    <link rel="modulepreload" crossorigin href="/assets/firmUpdates-BNAJPvyL.js">
+    <link rel="modulepreload" crossorigin href="/assets/trackSummaryRegistry-5hBgmCea.js">
+    <link rel="modulepreload" crossorigin href="/assets/takeprofit-rules-C_xgLSMd.js">
+    <link rel="modulepreload" crossorigin href="/assets/format-Bjars9M8.js">
+    <link rel="modulepreload" crossorigin href="/assets/dialog-CsNP5wpR.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-CQNVfduK.js">
+    <link rel="modulepreload" crossorigin href="/assets/switch-DE9CclBb.js">
+    <link rel="modulepreload" crossorigin href="/assets/button-Dbqwy1H8.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-CFLIL2oG.js">
+    <link rel="modulepreload" crossorigin href="/assets/tabs-CuQw2eQI.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-Dh_nPkHk.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DSjpOg5O.js">
+    <link rel="modulepreload" crossorigin href="/assets/fill-DXhH1QaB.js">
+    <link rel="preload" as="style" crossorigin href="/assets/firm-new-BS7v2L2J.css">
+    <link rel="preload" as="style" crossorigin href="/assets/article-new-4imfl-xH.css">
+    <link rel="preload" as="style" crossorigin href="/assets/promotions-new-DIBa8Ok7.css">
+    <link rel="preload" as="style" crossorigin href="/assets/index-4RIQuCU3.css">
+    <link rel="preload" as="style" crossorigin href="/assets/kit-BNjEfg9i.css">
+  </head>
+  <body>
+    <noscript>
+      <div
+        style="max-width:900px;margin:0 auto;padding:40px 20px;font-family:Heebo,sans-serif;direction:rtl;text-align:right;"
+      >
+        <p><strong>AntarTrade – השוואת חברות מימון ונוסטרו לסוחרים 2026</strong></p>
+        <p>
+          אתר ההשוואות המוביל בישראל לחברות מימון לסוחרים 2026 – ניתוחים אישיים, קודי הנחה בלעדיים ותוכן מקצועי מאת נועם
+          ענתר.
+        </p>
+        <p><strong>השוואת חברות ומבצעים</strong></p>
+        <ul>
+          <li>
+            <a href="/comparison">השוואת חברות מימון ונוסטרו</a> – מחירים, חוקים ותנאי משיכה של כל החברות בטבלה אחת.
+          </li>
+          <li><a href="/promotions">מבצעים וקודי הנחה</a> – כל המבצעים הפעילים וקוד ההנחה ANTAR.</li>
+          <li><a href="/matching-quiz">שאלון התאמה</a> – איזו חברת מימון מתאימה לך.</li>
+          <li><a href="/comparison/head-to-head">דו-קרב חברות</a> – שתי חברות ראש בראש.</li>
+        </ul>
+        <p><strong>חברות מימון</strong></p>
+        <ul>
+          <li><a href="/take-profit">טייק פרופיט (TakeProfit Trader)</a> – סקירה, חוקים, משיכות וקוד הנחה.</li>
+          <li><a href="/lucid">לוסיד טריידינג (Lucid Trading)</a> – סקירה, מסלולים, חוקים וקוד הנחה.</li>
+          <li><a href="/apex">אפקס (Apex Trader Funding)</a> – סקירה, חוקים וקוד הנחה.</li>
+          <li><a href="/top-step">טופסטפ (TopStep)</a> – סקירה, חשבונות, חוקים ומשיכות.</li>
+          <li><a href="/bulenox">בולנוקס (Bulenox)</a> – סקירה, חשבונות, חוקים וקוד הנחה.</li>
+          <li><a href="/funded-next">פאנדד נקסט (FundedNext Futures)</a> – סקירה, חשבונות, חוקים ומבצעים.</li>
+          <li><a href="/ftmo">FTMO Futures</a> – סקירה, חוקים, מחירים ומשיכות.</li>
+        </ul>
+        <p><strong>האקדמיה</strong></p>
+        <ul>
+          <li><a href="/academy">האקדמיה של AntarTrade</a> – קורסים, סרטונים, מאמרים וכלים למסחר בעברית.</li>
+          <li><a href="/blog/tik-nostro">מה זה תיק נוסטרו</a> – המדריך המלא לסחור על הון של חברות מימון.</li>
+          <li><a href="/blog">מאמרים ומדריכים</a></li>
+          <li><a href="/calculators">מחשבונים לסוחרים</a></li>
+          <li><a href="/academy/glossary">מילון מושגים</a></li>
+          <li><a href="/economic-calendar">יומן הודעות כלכליות</a></li>
+          <li><a href="/courses">קורסים</a></li>
+        </ul>
+        <p><strong>פלטפורמות וכלים</strong></p>
+        <ul>
+          <li><a href="/platforms">כל הפלטפורמות והכלים</a></li>
+          <li><a href="/ninjatrader-guide">NinjaTrader</a></li>
+          <li><a href="/atas-guide">ATAS</a></li>
+          <li><a href="/bookmap-guide">Bookmap</a></li>
+          <li><a href="/tradezella-guide">TradeZella</a></li>
+        </ul>
+        <p><strong>מידע נוסף</strong></p>
+        <ul>
+          <li><a href="/about">אודות נועם ענתר</a></li>
+          <li><a href="/faq">שאלות ותשובות</a></li>
+          <li><a href="/contact">צור קשר</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <div id="root">
+      <style>html:has(.pr-body),body:has(.pr-body){background:#12161f;overflow-x:hidden}.pr-body{max-width:860px;margin:0 auto;padding:120px 20px 64px;box-sizing:border-box;color:#e8eef5;line-height:1.7;font-size:18px;direction:rtl;text-align:right;overflow-wrap:anywhere}.pr-body h1,.pr-body h2,.pr-body h3{color:inherit}.pr-body h1{font-size:40px;line-height:1.15;margin:16px 0}.pr-body h2{font-size:28px;margin:40px 0 12px}.pr-body h3{font-size:21px;margin:24px 0 8px}.pr-body a{color:#7dc6ff}.pr-body img{max-width:100%;height:auto}.pr-body table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}.pr-body td,.pr-body th{border:1px solid #33415a;padding:6px 10px}.pr-body nav{font-size:15px;color:#9fb0c6}.pr-body dt{font-weight:700;margin-top:16px}.pr-body dd{margin:4px 0 0}</style><article class="pr-body"><nav aria-label="פירורי לחם"><a href="/">דף הבית</a> / <a href="/blog">בלוג</a> / מס לסוחרי נוסטרו: פטור או מורשה, מע״מ, ביטוח לאומי והוצאות מוכרות</nav><h1>מס לסוחרי נוסטרו: פטור או מורשה, מע״מ, ביטוח לאומי והוצאות מוכרות</h1><p>מאמר אורח מאת <a href="https://wa.me/972508249230">אלעד ברנס</a>, רואה חשבון</p>
+<p class="lead">אני מקבל הרבה שאלות מסוחרי נוסטרו: לפתוח תיק? פטור או מורשה? מה עם מע״מ, ביטוח לאומי, ומה בכלל מוכר כהוצאה? ריכזתי כאן את כל התמונה בקצרה ובמקום אחד. המטרה היא שתבינו איך זה עובד, ושאם תפנו לרואה חשבון, תדעו מה לשאול.</p>
+
+<h2 id="how-taxed">איך ממוסה ההכנסה? תלוי של מי הכסף</h2>
+<p>יש הבדל גדול בין מסחר בכסף שלכם לבין מסחר בכסף של חברת נוסטרו.</p>
+<ul>
+  <li><strong>מסחר בכסף שלכם</strong> (למשל דרך ברוקר ישראלי או אינטראקטיב): ההון והסיכון שלכם, והרווח הוא <strong>רווח הון</strong>. המס קבוע, 25% מהרווח, בלי ביטוח לאומי. דוגמה: קניתם מניה ב-100 ש״ח ומכרתם ב-200 ש״ח. הרווח 100 ש״ח, והמס 25 ש״ח. בברוקר ישראלי המס מנוכה במקור.</li>
+  <li><strong>מסחר בכסף של חברת נוסטרו</strong>: ההון של החברה, ואתם ספקי שירות שמקבלים תגמול לפי ביצועים. לכן זו בדרך כלל <strong>הכנסה מעסק</strong>: מס לפי מדרגות, ובנוסף ביטוח לאומי ומס בריאות. החברה בחו״ל לא מנכה מס במקור, ואתם מדווחים בעצמכם.</li>
+</ul>
+
+<h2 id="three-authorities">שלוש רשויות, שלושה תיקים</h2>
+<table>
+  <thead><tr><th>רשות</th><th>מה מגישים</th></tr></thead>
+  <tbody>
+    <tr><td>מע״מ</td><td>עוסק פטור: דוח שנתי אחד, עד 31 בינואר. עוסק מורשה: דיווח כל חודש או חודשיים.</td></tr>
+    <tr><td>מס הכנסה</td><td>דוח שנתי ומקדמות. המס הוא על הרווח: הכנסות פחות הוצאות (למשל מבחנים). אם יש לכם גם משכורת, היא מתחברת להכנסה מהעסק.</td></tr>
+    <tr><td>ביטוח לאומי</td><td>נגזר מההכנסה המדווחת: 7.7% עד 7,703 ש״ח בחודש, ו-18% על החלק שמעל, כשהחישוב מתחשב גם בשכר.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="patur-murshe-zair">פטור, מורשה או זעיר?</h2>
+<p>עוסק פטור הוא לא פטור מדוח מס ולא פטור מתשלום מס. הוא פטור רק לעניין <strong>המע״מ</strong>.</p>
+<table>
+  <thead><tr><th></th><th>עוסק פטור</th><th>עוסק מורשה</th></tr></thead>
+  <tbody>
+    <tr><td>תקרת מחזור שנתי</td><td>עד 122,833 ש״ח בשנת 2026</td><td>ללא הגבלה</td></tr>
+    <tr><td>דיווח מע״מ</td><td>פעם בשנה, עד 31 בינואר (על 2026: עד 31.1.2027)</td><td>חודשי או דו־חודשי</td></tr>
+    <tr><td>מסמך ללקוח</td><td>קבלה או חשבונית עסקה, גם באנגלית</td><td>חשבונית מס</td></tr>
+    <tr><td>קיזוז מע״מ על הוצאות</td><td>אין</td><td>יש</td></tr>
+    <tr><td>עלות הנהלת חשבונות</td><td>הנמוכה ביותר</td><td>גבוהה יותר</td></tr>
+  </tbody>
+</table>
+<h3 id="zair">ומה עם עוסק זעיר?</h3>
+<p>עוסק זעיר הוא מסלול נפרד במס הכנסה: ניכוי אוטומטי של 30% מהמחזור, בלי לאסוף קבלות. למשל, ממחזור של 100,000 ש״ח מוכרות הוצאות של 30,000 ש״ח, ומשלמים מס על 70,000 ש״ח.</p>
+<p>לסוחרי נוסטרו אני בדרך כלל לא ממליץ על המסלול הזה. בשנים הראשונות ההוצאות (מבחנים, ריסטים, פלטפורמות) גבוהות בהרבה מ-30% מההכנסה, ואז במסלול הרגיל הניכוי גבוה יותר. זעיר מתאים למי שההוצאות שלו נמוכות מאוד ביחס להכנסה.</p>
+
+<h2 id="vat">מע״מ על תשלום מחברה בחו״ל</h2>
+<ul>
+  <li><strong>עוסק מורשה</strong>: 0% מע״מ על ההכנסה, כשהתשלום מוכר כשירות לתושב חוץ. אתם לא פטורים ממע״מ, אבל השיעור הוא אפס, ולכן מותר לקזז את המע״מ ששילמתם בישראל על הוצאות כמו מחשב, מסכים ואינטרנט. יש דיווחים תקופתיים וחשבוניות מס.</li>
+  <li><strong>עוסק פטור</strong>: אין מע״מ על ההכנסה. מע״מ ששולם בישראל, למשל על מחשב, לא מוחזר, והוא נחשב חלק מההוצאה.</li>
+</ul>
+<p><strong>דוגמה:</strong> מחשב שעלה 6,000 ש״ח כולל מע״מ. עוסק פטור מכיר בהוצאה של 6,000 ש״ח. עוסק מורשה מקזז מע״מ של 915 ש״ח, וההוצאה המוכרת שלו היא 5,085 ש״ח.</p>
+<p>אין דרך אחת נכונה לכולם. הבחירה תלויה בהיקף ההכנסות, בהוצאות ובמידת הסיכון, וכדאי להתייעץ לפני שבוחרים.</p>
+
+<h2 id="income-tax-ni">מס הכנסה וביטוח לאומי: ההכנסות מתחברות</h2>
+<p>מס הכנסה פרוגרסיבי, לפי מדרגות, והוא מחושב על <strong>הרווח</strong> ולא על המחזור. אם יש לכם משכורת, הרווח מהעסק מתווסף אליה, והשקל העסקי הראשון כבר ממוסה במדרגה שבה אתם נמצאים.</p>
+<p>ביטוח לאומי ומס בריאות לעצמאי, מ-1.1.2026, לפי הכנסה חודשית:</p>
+<table>
+  <thead><tr><th>החלק מההכנסה</th><th>שיעור</th></tr></thead>
+  <tbody>
+    <tr><td>עד 7,703 ש״ח</td><td>7.7%</td></tr>
+    <tr><td>מעל 7,703 ש״ח ועד 51,910 ש״ח</td><td>18%</td></tr>
+    <tr><td>מעל 51,910 ש״ח</td><td>0%</td></tr>
+  </tbody>
+</table>
+<p>שכיר עם שכר גבוה ישלם בדרך כלל את השיעור המלא על כל ההכנסה מהעסק. עצמאי עשוי לשלם דמי ביטוח מינימום גם בלי רווח, לפי הכנסה מזערית של 3,442 ש״ח בחודש.</p>
+<p><strong>דוגמה:</strong> רווח עצמאי של 10,000 ש״ח בחודש. 7.7% מתוך 7,703 ש״ח הם 593 ש״ח, ועוד 18% מתוך 2,297 ש״ח הם 413 ש״ח. סך הכול כ-1,007 ש״ח ביטוח לאומי ומס בריאות בחודש. מס הכנסה מחושב בנפרד.</p>
+
+<h2 id="loss">הפסד בעסק יכול להתקזז מול המשכורת</h2>
+<p>זו שאלה שחוזרת די הרבה, והתשובה הכללית היא כן. כשההוצאות של העסק גבוהות מההכנסות, ההפסד מתקזז מול כל הכנסה אחרת באותה שנה, גם שכר. הוא מקטין את ההכנסה שחייבת במס, ויכול להביא להחזר מס. הפסד שלא נוצל עובר לשנים הבאות.</p>
+<p><strong>דוגמה:</strong> הכנסות מהמסחר בשנה של 10,000 ש״ח, והוצאות (מבחנים, מחשב ותוכנות) של 30,000 ש״ח. ההפסד בעסק הוא 20,000 ש״ח, והוא מקטין את ההכנסה מהמשכורת שחייבת במס. במדרגת מס שולית של 20%, החיסכון הוא כ-4,000 ש״ח.</p>
+<p>חשוב להבין:</p>
+<ul>
+  <li>ההפסד בעסק הוא ההוצאות שלכם מעל ההכנסות. הפסד בחשבון הממומן עצמו הוא של החברה, לא שלכם.</li>
+  <li>צריך עסק אמיתי ולא תחביב: הוצאות שקשורות לעסק ולא פרטיות, פעילות סדירה, תיעוד ורצון להרוויח.</li>
+  <li>הפסדים רצופים בלי משיכות מעוררים שאלה, ולכן חשוב תיעוד מסודר.</li>
+</ul>
+
+<h2 id="expenses">הוצאות מוכרות: מה אפשר לקזז</h2>
+<ul>
+  <li><strong>דמי מבחן והשתתפות</strong>, גם במבחן שנכשל.</li>
+  <li><strong>מנויים, נתוני שוק ותוכנות מסחר.</strong></li>
+  <li><strong>מחשב ומסכים</strong>: רכוש קבוע, שנפרס לפי פחת, בערך 33% בשנה, כלומר על פני שלוש שנים.</li>
+  <li><strong>משרד ביתי</strong>: אם אתם סוחרים מהבית, חלק יחסי לפי השטח. למשל חדר אחד מתוך ארבעה: בערך 25% מהארנונה, החשמל והמים.</li>
+  <li><strong>השתלמות</strong> למי שכבר פעיל. קורס בסיס שנעשה לפני שהתחלתם את הפעילות בדרך כלל לא מוכר.</li>
+</ul>
+<p><strong>דוגמאות:</strong> מבחן שנכשל ועלה 200 דולר: הוצאה מוכרת. מחשב של 6,000 ש״ח: בערך 2,000 ש״ח בשנה. משרד ביתי, כשהארנונה, החשמל והמים הם 800 ש״ח בחודש וחדר אחד מתוך ארבעה: 200 ש״ח בחודש, כלומר 2,400 ש״ח בשנה.</p>
+<p>שימו לב: הוצאה פרטית, או הוצאה בלי קבלה, אינה מוכרת. בעוסק פטור, המע״מ על הוצאה בישראל נחשב חלק מההוצאה, ושווי ההוצאה בכיס תלוי במדרגת המס השולית שלכם.</p>
+
+<h2 id="when-to-open">מתי פותחים תיק ואיך מדווחים</h2>
+<ol>
+  <li><strong>מתחילים לסחור</strong>: פותחים תיק, ולא רק לפני המשיכה הראשונה. על המבחנים יש הרבה הוצאות, וחבל לפספס אותן.</li>
+  <li><strong>כסף שמגיע לשליטתכם</strong>: מדווחים הכנסה. מוציאים חשבונית מס בעוסק מורשה, או קבלה או חשבונית עסקה בעוסק פטור.</li>
+  <li><strong>מקדמות</strong> לאורך השנה, <strong>ודוח שנתי.</strong></li>
+</ol>
+<p><strong>כסף בארנק ובבנק:</strong> ככלל, הכנסה נוצרת כשהכסף עומד לרשותכם, גם אם הוא בארנק של חברת המימון ועדיין לא בבנק. רווח בחשבון ממומן שלא נמשך עדיין אינו תשלום שהתקבל.</p>
+<p><strong>מה כדאי לשמור ולהגדיר:</strong></p>
+<ul>
+  <li>קבלה לכל הוצאה, בתיקייה אחת במייל.</li>
+  <li>תאריך וסכום לכל משיכה והעברה.</li>
+  <li>מקדמות מס הכנסה: כדאי להתייעץ עם רואה חשבון, ואפשר להגדיר אותן אונליין בפתיחת התיק.</li>
+</ul>
+
+<h2 id="questions">שאלות שחוזרות</h2>
+<h3 id="how-far-back">כמה אחורה אפשר להביא הוצאות?</h3>
+<p>הוצאה נרשמת בשנה שבה שולמה, ונכללת בדוח של אותה שנה. למשל הוצאות של 2025 נכנסות לדוח של 2025, אם העסק כבר פעל בה. מי שכבר הגיש דוח יכול לבקש תיקון, והמועד תלוי בסוג הבקשה.</p>
+<h3 id="us-citizen">יש לי אזרחות אמריקאית. מה עושים?</h3>
+<p>יש חובות דיווח נוספות בארה״ב: דוח שנתי, וגם דוח FBAR על חשבונות זרים. כדאי לתאם עם מומחה מס אמריקאי.</p>
+<h3 id="occupation">איך מגדירים את העיסוק בפתיחת התיק?</h3>
+<p>לפי הפעילות בפועל. מסחר אינו ברשימת העיסוקים שחייבים להיות עוסק מורשה, אבל הגדרה כמו ייעוץ פיננסי עלולה לסווג אתכם ישר כעוסק מורשה. כדאי להתייעץ.</p>
+<h3 id="company">מתי כדאי להקים חברה בע״מ?</h3>
+<p>רק כשהרווח הנקי גבוה מאוד, מאות אלפי שקלים בשנה. בהכנסות נמוכות יותר חברה בדרך כלל לא משתלמת.</p>
+
+<h2 id="next">מה הלאה?</h2>
+<ol>
+  <li>בודקים אם רלוונטי לפתוח תיק ברשויות, לפי ההכנסות וההוצאות.</li>
+  <li>אוספים מהמייל את הקבלות על מבחנים ופלטפורמות.</li>
+  <li>רושמים כל משיכה: תאריך וסכום.</li>
+  <li>קובעים שיחה קצרה לבדיקת החזר מס אפשרי.</li>
+</ol>
+<p>דוח שנתי לעוסק פטור עולה אצלי 1,500 ש״ח, בלי תשלום חודשי: משלמים פעם בשנה. אשמח לעמוד לרשותכם בוואטסאפ: <a href="https://wa.me/972508249230" target="_blank" rel="noopener">050-8249230</a>.</p>
+
+<div class="cta"><h2>כל הקבלות במקום אחד</h2><p>ביומן של AntarTrade יש <a href="https://journal.antartrade.co.il/expenses" target="_blank" rel="noopener">דף הוצאות והכנסות</a>: מעלים קבלות והן נקראות לבד, אוספים הוצאות מהמייל עם ה-AI שלכם, והמשיכות נכנסות מהיומן. בסוף השנה כל התיק מסודר לדוח השנתי. וכשאתם קונים מבחן, ב<a href="/comparison">השוואת החברות</a> תמצאו את החברה שמתאימה לכם, ועם הקוד <span class="code">ANTAR</span> המבחנים זולים יותר.</p></div>
+
+<div class="box"><strong>על הכותב</strong>אלעד ברנס הוא רואה חשבון, ומלווה סוחרי נוסטרו בפתיחת תיק ובדוח השנתי. לשאלות ולתיאום: <a href="https://wa.me/972508249230" target="_blank" rel="noopener">וואטסאפ 050-8249230</a>.</div>
+
+<p class="disc">מידע כללי, לא ייעוץ מס פרטני. הסכומים נכונים לנובמבר 2026, ויש לאמת אותם לפני קבלת החלטה.</p>
+</article>
+    </div>
+  </body>
+</html>

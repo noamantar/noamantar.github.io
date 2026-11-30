@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Microsoft Clarity מנוהל דרך שכבת המדידה המרכזית (src/lib/analytics/clarity.ts) ונטען רק לאחר הסכמה -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" sizes="any" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>איך משתמשים באטאס (ATAS): מדריך בעברית עם צילומי מסך | AntarTrade</title>
+    <meta data-rh="true" name="description" content="איך עובדים עם אטאס (ATAS), צעד אחר צעד בעברית: איזו חבילה ואיזה דאטה לקנות, התקנה וחיבור, פוטפרינט, אינדיקטורים, מסחר מהגרף, טמפלייטים, מפת חום, העתקת עסקאות וריפליי.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta data-rh="true" property="og:title" content="איך משתמשים באטאס (ATAS): מדריך בעברית עם צילומי מסך | AntarTrade">
+    <meta data-rh="true" property="og:description" content="איך עובדים עם אטאס (ATAS), צעד אחר צעד בעברית: איזו חבילה ואיזה דאטה לקנות, התקנה וחיבור, פוטפרינט, אינדיקטורים, מסחר מהגרף, טמפלייטים, מפת חום, העתקת עסקאות וריפליי.">
+    <meta data-rh="true" property="og:image" content="https://antartrade.co.il/images/blog/covers/atas-guide-hebrew.webp">
+    
+    
+    <meta data-rh="true" property="og:image:alt" content="מדריך ATAS מההתקנה ועד מפת החום: Heatmap, Footprint, Market Profile ו-Order Flow">
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:site_name" content="AntarTrade" />
+    <meta data-rh="true" property="og:locale" content="he_IL" />
+
+    <!-- Twitter Cards Meta Tags -->
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:title" content="איך משתמשים באטאס (ATAS): מדריך בעברית עם צילומי מסך | AntarTrade">
+    <meta data-rh="true" name="twitter:description" content="איך עובדים עם אטאס (ATAS), צעד אחר צעד בעברית: איזו חבילה ואיזה דאטה לקנות, התקנה וחיבור, פוטפרינט, אינדיקטורים, מסחר מהגרף, טמפלייטים, מפת חום, העתקת עסקאות וריפליי.">
+    <meta data-rh="true" name="twitter:image" content="https://antartrade.co.il/images/blog/covers/atas-guide-hebrew.webp">
+    <meta data-rh="true" name="twitter:image:alt" content="מדריך ATAS מההתקנה ועד מפת החום: Heatmap, Footprint, Market Profile ו-Order Flow">
+
+    <!-- Additional Meta Tags -->
+    <meta name="author" content="AntarTrade" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
+    <link rel="dns-prefetch" href="https://img.youtube.com" />
+    <link rel="dns-prefetch" href="https://www.youtube.com" />
+    <!-- Heebo is only the fallback behind Fb Reforma (and swaps in anyway), so it loads without holding up the first paint -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <!-- the design's own font (base.css), fetched with the page instead of after the code runs -->
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Medium.woff2" crossorigin />
+    <!-- Critical inline CSS for instant LCP paint of hero H1 (replaced by React on hydration).
+         It draws the new homepage hero's first frame (dark ground, the same title in the same place), so the page doesn't flash another design. -->
+    <style>
+      html,body{margin:0;padding:0;background:#12161f;font-family:"Fb Reforma",Heebo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+      #root{min-height:100vh}
+      .lcp-hero{position:relative;min-height:100vh;box-sizing:border-box;background:#12161f;padding:92px 16px 64px;text-align:right;direction:rtl;overflow:hidden}
+      .lcp-hero-inner{width:min(1171px,100%);margin:0 auto}
+      .lcp-hero h1{margin:0;font-weight:400;max-width:310px;background:linear-gradient(90deg,#61b1f2 0%,#fff 78.365%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+      .lcp-hero h1 .lcp-line{display:block;font-size:44px;line-height:1.05}
+      .lcp-hero h1 .lcp-sub{font-size:28px;line-height:1.3;margin-top:6px}
+      @media(min-width:761px){.lcp-hero{padding-top:92px}.lcp-hero h1{max-width:560px}.lcp-hero h1 .lcp-line{font-size:74px;line-height:.92}.lcp-hero h1 .lcp-sub{font-size:44px;line-height:1.1;margin-top:14px}}
+      html.no-lcp-hero .lcp-hero{display:none}
+    </style>
+    <script>
+      (function(){
+        var p = location.pathname;
+        if (p !== '/' && p !== '/index.html') {
+          document.documentElement.classList.add('no-lcp-hero');
+        }
+        // a foreign address with no prerendered file of its own (a 404, a page not translated yet) gets
+        // this Hebrew file: it reads left to right, without the Hebrew homepage title, from the first paint.
+        // The languages are FOREIGN_LOCALES in src/i18n/config.ts (the i18n test keeps them equal).
+        var foreign = p.match(/^\/(en)(\/|$)/);
+        if (foreign && document.documentElement.lang === 'he') {
+          document.documentElement.lang = foreign[1];
+          document.documentElement.dir = 'ltr';
+          document.title = 'AntarTrade';
+        }
+      })();
+    </script>
+    <!-- Stale-deploy recovery: if hashed JS chunks referenced by a cached index.html
+         are gone (404 / "Importing a module script failed"), reload once bypassing cache. -->
+    <script>
+      (function(){
+        var KEY = '__chunk_reload_at';
+        function reloadOnce(){
+          try {
+            var last = Number(sessionStorage.getItem(KEY) || 0);
+            if (Date.now() - last < 20000) return; // avoid reload loops
+            sessionStorage.setItem(KEY, String(Date.now()));
+          } catch(e){}
+          var u = location.pathname + (location.search ? location.search + '&' : '?') + '_r=' + Date.now() + location.hash;
+          location.replace(u);
+        }
+        // Resource-level failures (module script / preload) bubble only in capture phase
+        window.addEventListener('error', function(e){
+          var t = e && e.target;
+          if (t && t !== window && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { reloadOnce(); return; }
+          var m = e && e.message;
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        }, true);
+        window.addEventListener('unhandledrejection', function(e){
+          var m = e && e.reason && (e.reason.message || String(e.reason));
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        });
+      })();
+    </script>
+
+    <!-- Meta Pixel מנוהל כעת דרך שכבת המדידה המרכזית (src/lib/analytics) ונטען רק לאחר הסכמה -->
+    <script type="module" crossorigin src="/assets/index-LZtcQdkR.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-CxPRWd2E.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-vendor-DWXtEBRA.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-vendor-Dps9xJIU.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-4RIQuCU3.css">
+    <meta data-rh="true" property="og:url" content="https://antartrade.co.il/blog/atas-guide-hebrew">
+    <link data-rh="true" rel="canonical" href="https://antartrade.co.il/blog/atas-guide-hebrew">
+    <script data-rh="true" type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"איך משתמשים באטאס (ATAS): מדריך בעברית מההתקנה ועד מפת החום, העתקת עסקאות וריפליי","description":"איך עובדים עם אטאס (ATAS), צעד אחר צעד בעברית: איזו חבילה ואיזה דאטה לקנות, התקנה וחיבור, פוטפרינט, אינדיקטורים, מסחר מהגרף, טמפלייטים, מפת חום, העתקת עסקאות וריפליי.","dateModified":"2026-11-12","inLanguage":"he","author":{"@type":"Person","name":"נועם ענתר","alternateName":"Noam Antar","url":"https://antartrade.co.il/about","image":"https://antartrade.co.il/lovable-uploads/noam-about-professional.webp","jobTitle":"סוחר חוזים עתידיים ומייסד AntarTrade","sameAs":["https://youtube.com/@noamantar","https://www.instagram.com/antar.trade/"]},"publisher":{"@type":"Organization","name":"AntarTrade"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"מה זה אטאס (ATAS)?","acceptedAnswer":{"@type":"Answer","text":"ATAS היא תוכנת מסחר וניתוח של Order Flow. היא מראה מה קורה בתוך כל נר (פוטפרינט), את ספר הפקודות (Heatmap ועומק שוק), עסקאות גדולות ועוד. סוחרים בחוזים עתידיים, כמו NQ ו-ES, משתמשים בה גם כדי לנתח וגם כדי לסחור ישירות מהגרף."}},{"@type":"Question","name":"איזו חבילה של אטאס צריך לחוזים עתידיים?","acceptedAnswer":{"@type":"Answer","text":"Pro או Ultra. ב-Start וב-Plus נתוני החוזים העתידיים מגיעים בעיכוב של 15 דקות, ואי אפשר לחבר נתוני זמן אמת. ב-Ultra יש עוד כלים, כולל ה-MBO Bundle."}},{"@type":"Question","name":"איזה דאטה צריך לאטאס?","acceptedAnswer":{"@type":"Answer","text":"אחת משתי דרכים: לקנות דאטה של dxFeed (לחוזים של CME בוחרים CME Market Depth כ-Non-Professional), או לחבר חשבון Rithmic של חברת מימון, ולבקש מהחברה להפעיל Level 2."}},{"@type":"Question","name":"אפשר לחבר לאטאס חשבון של חברת מימון?","acceptedAnswer":{"@type":"Answer","text":"כן, אם החברה עובדת עם Rithmic. למשל ב-Take Profit Trader בוחרים Rithmic בזמן הרכישה, ומחברים את החשבון ב-Connections. ההסבר המלא נמצא בדף ATAS באתר."}},{"@type":"Question","name":"מה ההבדל בין טמפלייט ל-Workspace באטאס?","acceptedAnswer":{"@type":"Answer","text":"טמפלייט שומר איך נראה גרף אחד: האינדיקטורים, הצבעים וההגדרות. Workspace שומר את כל סידור החלונות: באיזה מסך כל גרף, ה-Heatmap והטאבים."}},{"@type":"Question","name":"למה אחרי ריפליי (Replay) אני לא מצליח לסחור בחשבון האמיתי?","acceptedAnswer":{"@type":"Answer","text":"חוזרים לחלון ה-Replay, לוחצים על הכפתור הירוק כדי לחבר אותו מחדש, ואז מתחברים שוב לחשבונות. אחרי זה אפשר לסחור כרגיל."}}]}]</script>
+    <link rel="modulepreload" crossorigin href="/assets/ArticleNew-DOrnodmm.js">
+    <link rel="modulepreload" crossorigin href="/assets/SEOHead-jIMLwD4G.js">
+    <link rel="modulepreload" crossorigin href="/assets/author-Bq0wTdw3.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-BBZHVHF8.js">
+    <link rel="modulepreload" crossorigin href="/assets/dd-07-result.jpg.asset-DYSmImIn.js">
+    <link rel="modulepreload" crossorigin href="/assets/AtasDownloads-BCCS7ayV.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAuth-B1L03lz0.js">
+    <link rel="modulepreload" crossorigin href="/assets/partnerLinks-DkDnyo2F.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-BBI3XGqX.js">
+    <link rel="modulepreload" crossorigin href="/assets/kit-BopMdLvO.js">
+    <link rel="modulepreload" crossorigin href="/assets/Slots-DSHX1uX_.js">
+    <link rel="modulepreload" crossorigin href="/assets/translations-iryKqnLo.js">
+    <link rel="modulepreload" crossorigin href="/assets/guideLive-BFsKlxft.js">
+    <link rel="modulepreload" crossorigin href="/assets/useApexNewData-D3e8K-lZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/build-B0lEzKM2.js">
+    <link rel="modulepreload" crossorigin href="/assets/products-DuYxStGW.js">
+    <link rel="modulepreload" crossorigin href="/assets/firmUpdates-BNAJPvyL.js">
+    <link rel="modulepreload" crossorigin href="/assets/trackSummaryRegistry-5hBgmCea.js">
+    <link rel="modulepreload" crossorigin href="/assets/takeprofit-rules-C_xgLSMd.js">
+    <link rel="modulepreload" crossorigin href="/assets/format-Bjars9M8.js">
+    <link rel="modulepreload" crossorigin href="/assets/dialog-CsNP5wpR.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-CQNVfduK.js">
+    <link rel="modulepreload" crossorigin href="/assets/switch-DE9CclBb.js">
+    <link rel="modulepreload" crossorigin href="/assets/button-Dbqwy1H8.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-CFLIL2oG.js">
+    <link rel="modulepreload" crossorigin href="/assets/tabs-CuQw2eQI.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-Dh_nPkHk.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DSjpOg5O.js">
+    <link rel="modulepreload" crossorigin href="/assets/fill-DXhH1QaB.js">
+    <link rel="preload" as="style" crossorigin href="/assets/firm-new-BS7v2L2J.css">
+    <link rel="preload" as="style" crossorigin href="/assets/article-new-4imfl-xH.css">
+    <link rel="preload" as="style" crossorigin href="/assets/promotions-new-DIBa8Ok7.css">
+    <link rel="preload" as="style" crossorigin href="/assets/index-4RIQuCU3.css">
+    <link rel="preload" as="style" crossorigin href="/assets/kit-BNjEfg9i.css">
+    <link data-rh="true" rel="alternate" hreflang="he" href="https://antartrade.co.il/blog/atas-guide-hebrew">
+    <link data-rh="true" rel="alternate" hreflang="en" href="https://www.antartrade.com/en/blog/how-to-use-atas">
+    <link data-rh="true" rel="alternate" hreflang="es" href="https://www.antartrade.com/es/blog/como-usar-atas">
+    <link data-rh="true" rel="alternate" hreflang="pt" href="https://www.antartrade.com/pt/blog/como-usar-o-atas">
+    <link data-rh="true" rel="alternate" hreflang="x-default" href="https://www.antartrade.com/en/blog/how-to-use-atas">
+  </head>
+  <body>
+    <noscript>
+      <div
+        style="max-width:900px;margin:0 auto;padding:40px 20px;font-family:Heebo,sans-serif;direction:rtl;text-align:right;"
+      >
+        <p><strong>AntarTrade – השוואת חברות מימון ונוסטרו לסוחרים 2026</strong></p>
+        <p>
+          אתר ההשוואות המוביל בישראל לחברות מימון לסוחרים 2026 – ניתוחים אישיים, קודי הנחה בלעדיים ותוכן מקצועי מאת נועם
+          ענתר.
+        </p>
+        <p><strong>השוואת חברות ומבצעים</strong></p>
+        <ul>
+          <li>
+            <a href="/comparison">השוואת חברות מימון ונוסטרו</a> – מחירים, חוקים ותנאי משיכה של כל החברות בטבלה אחת.
+          </li>
+          <li><a href="/promotions">מבצעים וקודי הנחה</a> – כל המבצעים הפעילים וקוד ההנחה ANTAR.</li>
+          <li><a href="/matching-quiz">שאלון התאמה</a> – איזו חברת מימון מתאימה לך.</li>
+          <li><a href="/comparison/head-to-head">דו-קרב חברות</a> – שתי חברות ראש בראש.</li>
+        </ul>
+        <p><strong>חברות מימון</strong></p>
+        <ul>
+          <li><a href="/take-profit">טייק פרופיט (TakeProfit Trader)</a> – סקירה, חוקים, משיכות וקוד הנחה.</li>
+          <li><a href="/lucid">לוסיד טריידינג (Lucid Trading)</a> – סקירה, מסלולים, חוקים וקוד הנחה.</li>
+          <li><a href="/apex">אפקס (Apex Trader Funding)</a> – סקירה, חוקים וקוד הנחה.</li>
+          <li><a href="/top-step">טופסטפ (TopStep)</a> – סקירה, חשבונות, חוקים ומשיכות.</li>
+          <li><a href="/bulenox">בולנוקס (Bulenox)</a> – סקירה, חשבונות, חוקים וקוד הנחה.</li>
+          <li><a href="/funded-next">פאנדד נקסט (FundedNext Futures)</a> – סקירה, חשבונות, חוקים ומבצעים.</li>
+          <li><a href="/ftmo">FTMO Futures</a> – סקירה, חוקים, מחירים ומשיכות.</li>
+        </ul>
+        <p><strong>האקדמיה</strong></p>
+        <ul>
+          <li><a href="/academy">האקדמיה של AntarTrade</a> – קורסים, סרטונים, מאמרים וכלים למסחר בעברית.</li>
+          <li><a href="/blog/tik-nostro">מה זה תיק נוסטרו</a> – המדריך המלא לסחור על הון של חברות מימון.</li>
+          <li><a href="/blog">מאמרים ומדריכים</a></li>
+          <li><a href="/calculators">מחשבונים לסוחרים</a></li>
+          <li><a href="/academy/glossary">מילון מושגים</a></li>
+          <li><a href="/economic-calendar">יומן הודעות כלכליות</a></li>
+          <li><a href="/courses">קורסים</a></li>
+        </ul>
+        <p><strong>פלטפורמות וכלים</strong></p>
+        <ul>
+          <li><a href="/platforms">כל הפלטפורמות והכלים</a></li>
+          <li><a href="/ninjatrader-guide">NinjaTrader</a></li>
+          <li><a href="/atas-guide">ATAS</a></li>
+          <li><a href="/bookmap-guide">Bookmap</a></li>
+          <li><a href="/tradezella-guide">TradeZella</a></li>
+        </ul>
+        <p><strong>מידע נוסף</strong></p>
+        <ul>
+          <li><a href="/about">אודות נועם ענתר</a></li>
+          <li><a href="/faq">שאלות ותשובות</a></li>
+          <li><a href="/contact">צור קשר</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <div id="root">
+      <style>html:has(.pr-body),body:has(.pr-body){background:#12161f;overflow-x:hidden}.pr-body{max-width:860px;margin:0 auto;padding:120px 20px 64px;box-sizing:border-box;color:#e8eef5;line-height:1.7;font-size:18px;direction:rtl;text-align:right;overflow-wrap:anywhere}.pr-body h1,.pr-body h2,.pr-body h3{color:inherit}.pr-body h1{font-size:40px;line-height:1.15;margin:16px 0}.pr-body h2{font-size:28px;margin:40px 0 12px}.pr-body h3{font-size:21px;margin:24px 0 8px}.pr-body a{color:#7dc6ff}.pr-body img{max-width:100%;height:auto}.pr-body table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}.pr-body td,.pr-body th{border:1px solid #33415a;padding:6px 10px}.pr-body nav{font-size:15px;color:#9fb0c6}.pr-body dt{font-weight:700;margin-top:16px}.pr-body dd{margin:4px 0 0}</style><article class="pr-body"><nav aria-label="פירורי לחם"><a href="/">דף הבית</a> / <a href="/blog">בלוג</a> / איך משתמשים באטאס (ATAS): מדריך בעברית מההתקנה ועד מפת החום, העתקת עסקאות וריפליי</nav><h1>איך משתמשים באטאס (ATAS): מדריך בעברית מההתקנה ועד מפת החום, העתקת עסקאות וריפליי</h1><p>נכתב על ידי <a href="/about">נועם ענתר</a>, סוחר חוזים עתידיים ומייסד AntarTrade</p>
+<p class="xlink">מחפשים את המחירים העדכניים, קוד ההנחה או הטמפלייט שלי? <a href="/atas-guide" data-link="atas-guide">לדף ATAS המלא</a></p>
+
+<div class="video" data-embed="youtube"><iframe src="https://www.youtube-nocookie.com/embed/E9Mjaxqepdc" title="מדריך ATAS (אטאס) בעברית: נועם ענתר" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<p class="lead"><span class="en">ATAS</span> (אטאס) היא התוכנה שהכי שינתה לי את המסחר. היא מראה מה קורה בתוך כל נר: מי קנה, מי מכר, ואיפה מחכות הפקודות הגדולות. המדריך הזה הוא הגרסה הכתובה של סרטון ההדרכה שלי, מסודר לפי הסדר שבו תצטרכו את הדברים: איזו חבילה ואיזה דאטה לקנות, איך מתקינים ומתחברים, איך עובדים עם הגרף, ואילו כלים מתקדמים כדאי להכיר. בכל צילום מסך סימנתי בכחול איפה לוחצים.</p>
+
+<div class="box"><strong>לפני שמתחילים, בקצרה</strong>
+  <ul>
+    <li>למסחר בחוזים עתידיים צריך <span class="en">ATAS</span> בחבילת <span class="en">Pro</span> או <span class="en">Ultra</span>.</li>
+    <li>בלי דאטה בזמן אמת התוכנה לא שווה כלום. קונים דאטה של <span class="en">dxFeed</span>, או מחברים חשבון <span class="en">Rithmic</span> של חברת מימון.</li>
+    <li>התוכנה רצה על <span class="en">Windows</span>. יש דרך להריץ אותה גם על <span class="en">Mac</span>, וההסבר נמצא באתר של <span class="en">ATAS</span>.</li>
+  </ul>
+</div>
+
+<ol class="toc">
+  <li><strong>איזו חבילה ואיזה דאטה</strong></li>
+  <li><strong>התקנה וחיבור</strong></li>
+  <li><strong>הגרף: סרגל עליון, כלי ציור ואינדיקטורים</strong></li>
+  <li><strong>הגדרות הגרף והפוטפרינט</strong></li>
+  <li><strong>מסחר מהגרף</strong></li>
+  <li><strong>טמפלייטים ו-Workspace</strong></li>
+  <li><strong>הכלים המתקדמים: מפת חום, העתקת עסקאות וריפליי</strong></li>
+</ol>
+
+<!-- ============ PART 1 ============ -->
+<h2>חלק 1: איזו חבילה ואיזה דאטה</h2>
+
+<h3><span class="n">1</span>בוחרים חבילה: Pro או Ultra</h3>
+<p>ב-<span class="en">ATAS</span> יש ארבעה מסלולים: <span class="en">Start</span> החינמי, <span class="en">Plus</span>, <span class="en">Pro</span> ו-<span class="en">Ultra</span>. אפשר לשלם לחודש, לשלושה חודשים, לשנה או לכל החיים, וככל שהתקופה ארוכה יותר המחיר לחודש יורד. יש החזר כספי בתוך 14 יום מהרכישה הראשונה, אז אפשר לנסות בלי סיכון. לדעתי שלושה חודשים זה מצוין להתנסות ראשונה, ומי שכבר יודע שהוא אוהב את התוכנה ירוויח משנה או מרישיון לכל החיים.</p>
+<figure><img src="/images/blog/atas-guide/01-pricing-plans.webp" alt="עמוד המחירים של ATAS: החבילות Start, Plus, Pro ו-Ultra, עם Pro ו-Ultra מסומנות" loading="lazy" /></figure>
+<p><span class="en">Start</span> ו-<span class="en">Plus</span> לא רלוונטיות למי שסוחר בחוזים עתידיים. בעמוד המחירים של <span class="en">ATAS</span> כתוב שבהן נתוני החוזים העתידיים מגיעים בעיכוב של 15 דקות, ואי אפשר לחבר נתוני זמן אמת.</p>
+<figure><img src="/images/blog/atas-guide/02-start-plus-delay.webp" alt="טבלת ההשוואה של ATAS: ב-Start וב-Plus נתוני חוזים עתידיים בעיכוב של 15 דקות" loading="lazy" /></figure>
+<p>ההבדל בין <span class="en">Pro</span> ל-<span class="en">Ultra</span> הוא בעיקר עוד אינדיקטורים וכלים. ב-<span class="en">Ultra</span> כלול גם ה-<span class="en">MBO Bundle</span>, שמראה בין השאר אייסברגים וסטופים. אני עובד עם <span class="en">Ultra</span>, ולדעתי מי שרוצה להיות מקצוען לא יעצור על ההפרש. את המחירים העדכניים ואת קוד ההנחה תמצאו תמיד ב<a href="/atas-guide#pricing" data-link="atas-guide">דף ATAS</a>.</p>
+
+<h3><span class="n">2</span>קונים דאטה: dxFeed או Rithmic</h3>
+<p>בלי דאטה בזמן אמת תראו הכול בעיכוב, וזה לא שווה כלום. יש שתי דרכים עיקריות:</p>
+<p><strong>dxFeed:</strong> בעמוד העזרה של <span class="en">ATAS</span> מחפשים "<span class="en">Connecting to dxFeed</span>", ונכנסים משם לעמוד ההזמנה. בוחרים <span class="en">Non-Professional</span>, אחרת המחיר גבוה הרבה יותר. לחוזים עתידיים כמו <span class="en">NQ</span> ו-<span class="en">ES</span> בוחרים את <span class="en">CME Market Depth</span>, שכולל גם <span class="en">Level 1</span> וגם <span class="en">Level 2</span> (עומק שוק). בזמן ההקלטה זה עלה 39 דולר לחודש.</p>
+<figure><img src="/images/blog/atas-guide/04-dxfeed-cme.webp" alt="עמוד ההזמנה של dxFeed עם CME Market Depth מסומן" loading="lazy" /></figure>
+<p><strong>Rithmic דרך חברת מימון:</strong> קונים מבחן של חברת מימון שעובדת עם <span class="en">Rithmic</span>, ומחברים אותו ל-<span class="en">ATAS</span>. ב-<span class="en">Take Profit Trader</span>, למשל, בוחרים בשלב בחירת הפלטפורמה ב-<span class="en">Rithmic Data Feed</span>.</p>
+<figure><img src="/images/blog/atas-guide/05-takeprofit-rithmic.webp" alt="שלב בחירת הפלטפורמה ב-Take Profit Trader, עם Rithmic Data Feed מסומן" loading="lazy" /></figure>
+<p>אחרי הרכישה שולחים להם הודעה ומבקשים להפעיל את נתוני ה-<span class="en">Level 2</span> (<span class="en">Depth of Market</span>). לפי מה שנציג השירות שלהם אמר לי בזמן ההקלטה, בורסה אחת כלולה במבחן, ו-<span class="en">CME</span> מכסה גם את <span class="en">NQ</span> וגם את <span class="en">ES</span>. בורסה נוספת עלתה אז 15 דולר. היתרון: יש לכם מבחן שאפשר לסחור בו, ולא רק דאטה. עוד יתרון: לפי ההסבר בסרטון, ה-<span class="en">MBO Bundle</span> של חבילת <span class="en">Ultra</span> עובד רק עם הדאטה של <span class="en">Rithmic</span>.</p>
+<div class="box"><strong>קוד הנחה</strong>ב-<span class="en">Take Profit Trader</span> הקוד <span class="code">ANTAR</span> נותן את ההנחה הגבוהה שיש באותו רגע. הפרטים המלאים, כולל איך לחבר את החשבון ל-<span class="en">ATAS</span>, נמצאים ב<a href="/atas-guide#steps" data-link="atas-guide">דף ATAS</a>.</div>
+
+<!-- ============ PART 2 ============ -->
+<h2>חלק 2: התקנה וחיבור של אטאס</h2>
+
+<h3><span class="n">1</span>מורידים ומתקינים</h3>
+<p>אחרי הרכישה נכנסים לאזור האישי באתר של <span class="en">ATAS</span>, ובצד שמאל בוחרים <span class="en">Download ATAS</span>. ההתקנה רגילה לגמרי: <span class="en">Next</span>, <span class="en">Next</span>, <span class="en">Finish</span>.</p>
+<figure><img src="/images/blog/atas-guide/03-download.webp" alt="עמוד ההורדה באזור האישי של ATAS, עם הכפתור Download ATAS for Windows מסומן" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>מתחברים בפעם הראשונה</h3>
+<p>במסך הכניסה מקלידים את המשתמש והסיסמה שנרשמתם איתם ל-<span class="en">ATAS</span>. בפעם הראשונה משאירים את ה-<span class="en">Workspace</span> כמו שהוא. בבחירת הגרסה רוב האנשים בוחרים <span class="en">Latest</span>, הגרסה היציבה והפופולרית. אני עובד עם <span class="en">Beta</span> כי אני אוהב לנסות דברים חדשים, אבל בגרסת בטא יכולים להיות באגים.</p>
+<figure><img src="/images/blog/atas-guide/06-login-latest.webp" alt="מסך הכניסה של ATAS עם בחירת הגרסה Latest מסומנת" loading="lazy" /></figure>
+<div class="box warn"><strong>לא מצליחים להתחבר?</strong>תוכנת הגנה (אנטי-וירוס) יכולה לחסום את החיבור הראשון. מנתקים אותה לרגע, מתחברים ל-<span class="en">ATAS</span>, ומפעילים אותה שוב. מהפעם השנייה הכול מתחבר רגיל.</div>
+
+<h3><span class="n">3</span>מחברים את הדאטה</h3>
+<p>בחלון הראשי לוחצים <span class="en">Connections</span>, ואז <span class="en">Add</span> (1). בוחרים את מה שקניתם, <span class="en">dxFeed</span> או <span class="en">Rithmic</span>, ומקלידים את המשתמש והסיסמה שקיבלתם במייל, או מחברת המימון. לחיבור דמו מוסיפים את <span class="en">ATAS Sim</span>. בעמודה <span class="en">Auto connect</span> (2) בוחרים מה יתחבר לבד כשהתוכנה נפתחת. את חשבון חברת המימון, למשל, אפשר להשאיר בלי חיבור אוטומטי ולחבר ידנית.</p>
+<figure><img src="/images/blog/atas-guide/07-connections.webp" alt="חלון Connections ב-ATAS: 1 הכפתור Add, 2 העמודה Auto connect" loading="lazy" /></figure>
+<figure><img src="/images/blog/atas-guide/08-connection-rithmic.webp" alt="הוספת חיבור Rithmic ב-ATAS: 1 שדות המשתמש, הסיסמה והשרת, 2 הכפתור Finish" loading="lazy" /></figure>
+
+<!-- ============ PART 3 ============ -->
+<h2>חלק 3: הגרף</h2>
+
+<h3><span class="n">1</span>פותחים גרף</h3>
+<p>לוחצים <span class="en">Chart</span> בחלון הראשי (1). אפשר לפתוח גרף רגיל, או לבחור אחד מהגרפים המוכנים (2), כמו <span class="en">Footprint chart</span>, <span class="en">Imbalance Chart</span> או <span class="en">TPO Chart</span>. בוחרים את החוזה, למשל <span class="en">NQ</span> או <span class="en">ES</span>, ותמיד מסמנים <span class="en">Continuous</span>, כדי שהגרף יעבור לבד מחוזה לחוזה. כשעושים זום על הגרף, הנרות נפתחים לפוטפרינט.</p>
+<figure><img src="/images/blog/atas-guide/09-new-chart.webp" alt="פתיחת גרף ב-ATAS: 1 הכפתור Chart, 2 רשימת הגרפים המוכנים" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>הסרגל העליון של הגרף</h3>
+<p>משמאל לימין יש בו:</p>
+<ul>
+  <li><strong>קישור גרפים:</strong> בוחרים אותו צבע בשני גרפים (למשל 5 דקות ו-15 דקות), והם מסתנכרנים.</li>
+  <li><strong>החוזה:</strong> מחליפים כאן לנפט, לזהב או לכל חוזה אחר.</li>
+  <li><strong>הטיים פריים:</strong> 5 דקות, שעה, יום. בחץ הקטן יש עוד אפשרויות: שניות, טיקים, ווליום, דלתא, <span class="en">Range</span>, <span class="en">Renko</span> ועוד.</li>
+</ul>
+<p>כדי להציג יותר ימים אחורה, מורידים את הסימון מ-<span class="en">Auto</span> (2) ובוחרים כמה ימים. באותו סרגל בוחרים גם כמות חוזים למסחר מהגרף, ואת סוג התצוגה: נרות, ברים או קו.</p>
+<figure><img src="/images/blog/atas-guide/10-timeframe-days.webp" alt="בחירת טיים פריים ב-ATAS: 1 סוגי הטיים פריים, 2 התיבה Auto לכמות הימים" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>כלי הציור</h3>
+<p>בסרגל שבצד שמאל, או בעיפרון שבסרגל העליון, יש את כל כלי הציור: קווים (1), קו מגמה (<span class="en">F2</span>), פיבונאצ'י, צורות ועוד. בתחתית יש מגנט, שקובע כמה הציור נצמד לנרות. לכל כלי יש הגדרות משלו, ושווה לעבור עליהם אחד אחד.</p>
+<figure><img src="/images/blog/atas-guide/11-drawing-tools.webp" alt="תפריט כלי הציור ב-ATAS: 1 קווים, 2 Long Position" loading="lazy" /></figure>
+<p><strong>Long Position ו-Short Position</strong> (2, <span class="en">Ctrl+L</span> ו-<span class="en">Ctrl+S</span>): לחיצה כפולה על הכלי פותחת את ההגדרות. מגדירים גודל חשבון (למשל 50,000) וכמה אחוז לסכן בכל עסקה (למשל 1%), והכלי מראה כמה חוזים אפשר לקחת לפי מרחק הסטופ. בדוגמה בסרטון, 25 נקודות סטופ ב-<span class="en">NQ</span> זה חוזה אחד, כלומר 500 דולר, אחוז מהחשבון. שומרים את ההגדרות כטמפלייט ומסמנים <span class="en">Global</span>, והן יעבדו בכל גרף.</p>
+<figure><img src="/images/blog/atas-guide/12-long-position.webp" alt="כלי Long Position על גרף ATAS, עם יעד, סטופ וכמות חוזים" loading="lazy" /></figure>
+<p>עוד שני כלים שימושיים:</p>
+<ul>
+  <li><strong>Volume Profile לאזור מסוים:</strong> נמצא ב-<span class="en">Volume Analysis</span>. אצלי הוא מוגדר על המקש <span class="en">F3</span>. מותחים אותו על אזור, ולחיצה כפולה פותחת את הגדרות הצבעים, ה-<span class="en">POC</span> וה-<span class="en">Value Area</span>.</li>
+  <li><strong>הזכוכית המגדלת</strong> (<span class="en">Magnifier</span>): מעבירים אותה על נר ורואים את הפוטפרינט שלו, בלי זום.</li>
+</ul>
+
+<h3><span class="n">4</span>אינדיקטורים</h3>
+<p>לוחצים <span class="en">Indicators</span> בסרגל העליון של הגרף, בוחרים אינדיקטור מהרשימה (1) ולוחצים <span class="en">Apply</span> (2).</p>
+<figure><img src="/images/blog/atas-guide/13-indicators.webp" alt="חלון האינדיקטורים ב-ATAS: 1 רשימת האינדיקטורים, 2 הכפתור Apply" loading="lazy" /></figure>
+<p>כמה אינדיקטורים שאני ממליץ עליהם:</p>
+<ul>
+  <li><strong>Bar Timer:</strong> כמה זמן נשאר עד שהנר נסגר. אפשר להחליף לשעה הנוכחית.</li>
+  <li><strong>Stacked Imbalance:</strong> אזורים עם כמה רמות אימבלנס ברצף. בהגדרות קובעים את היחס, למשל 300%.</li>
+  <li><strong>Big Trades:</strong> אחד הכלים החזקים. מסמן עסקאות גדולות על הגרף (1).
+    <ul>
+      <li><strong>סף:</strong> <span class="en">Auto Filter</span> מתאים את עצמו לווליום, ברמות <span class="en">Strong</span>, <span class="en">Medium</span> או <span class="en">Weak</span>. אפשר גם להגדיר סף ידני, למשל מעל 80 חוזים.</li>
+      <li><strong>תצוגה:</strong> בהגדרות התצוגה בוחרים עיגולים או ריבועים. אם מורידים את <span class="en">Show above chart</span> (2), הסימונים עוברים אל מאחורי הנר. <span class="en">Show value</span> מציג את מספר החוזים בתוך כל עיגול.</li>
+    </ul>
+  </li>
+  <li><strong>Volume Profile:</strong> פרופיל ווליום יומי או שבועי, עם <span class="en">POC</span> ו-<span class="en">Value Area</span>.</li>
+  <li><strong>Delta</strong> ו-<strong>Depth Of Market</strong>.</li>
+</ul>
+<p>אינדיקטור שלא רוצים לראות כרגע מסתירים בלחיצה על העין שלו, ברשימה בפינה השמאלית העליונה של הגרף.</p>
+<figure><img src="/images/blog/atas-guide/14-big-trades.webp" alt="Big Trades ב-ATAS: 1 העסקאות הגדולות על הגרף, 2 Show above chart" loading="lazy" /></figure>
+
+<h3><span class="n">5</span>הצד הימני: עומק שוק ופאנל המסחר</h3>
+<p>על ציר המחיר מוצג ה-<span class="en">Depth of Market</span>: כמה חוזים מחכים בלימיט בכל מחיר. בדוגמה בסרטון, 66 חוזים חיכו בקנייה מתחת למחיר. זה חוסך את המקום של <span class="en">DOM</span> נפרד. בפינה הימנית התחתונה יש <span class="en">Trading Panel</span> למסחר מהגרף (חלק 5), <span class="en">DOM Trader</span>, ובחירת תאריך כדי לקפוץ לנקודה מסוימת בגרף. כפתור קנה המידה בסרגל העליון קובע כמה גדולים יוצגו המספרים בפוטפרינט.</p>
+<figure><img src="/images/blog/atas-guide/15-footprint.webp" alt="גרף פוטפרינט ב-ATAS בזום, עם Bid x Ask בכל רמת מחיר ועומק השוק על הציר" loading="lazy" /></figure>
+
+<!-- ============ PART 4 ============ -->
+<h2>חלק 4: הגדרות הגרף והפוטפרינט</h2>
+<p>לחיצה ימנית על הגרף ואז <span class="en">Settings</span>, או גלגל השיניים בפינה הימנית העליונה. יש ארבע לשוניות (1): <span class="en">Visual Settings</span>, <span class="en">Footprint settings</span>, <span class="en">Trading Settings</span> ו-<span class="en">Templates</span>.</p>
+
+<h3><span class="n">1</span>Visual Settings: איך הגרף נראה</h3>
+<p>כאן משנים את צבע הרקע (2), את הצבעים של <span class="en">Open</span>, <span class="en">High</span>, <span class="en">Low</span> ו-<span class="en">Close</span>, את קו הכוונת (<span class="en">Crosshair</span>), את קו המחיר הנוכחי ואת צבעי הנרות והמסגרת שלהם. אין כאן נכון ולא נכון: כל אחד והצבעים שנוח לו לעיניים.</p>
+<figure><img src="/images/blog/atas-guide/16-visual-settings.webp" alt="Visual Settings ב-ATAS: 1 הלשוניות, 2 צבע הרקע" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>Footprint settings: מה רואים בתוך הנר</h3>
+<ul>
+  <li><strong>מה יוצג בתוך הנר:</strong> <span class="en">Bid x Ask</span>, ווליום או דלתא. אני עובד עם <span class="en">Bid x Ask</span>.</li>
+  <li><strong>Border type:</strong> כדאי להעביר ל-<span class="en">Candle</span>, כדי שתראו את הנר עצמו מסביב לפוטפרינט.</li>
+  <li><strong>Maximum Level (1):</strong> הרמה עם הכי הרבה פעילות בנר, כלומר ה-<span class="en">POC</span> של הנר. אפשר לקבוע אותה לפי ווליום או לפי דלתא, ולתת לה מסגרת כדי שתבלוט.</li>
+  <li><strong>Value Area (2):</strong> האזור שבו נסחרו 70% מהווליום של הנר. שווה לתת לו צבע.</li>
+  <li><strong>יחס האימבלנס:</strong> למשל 150% או 300%.</li>
+</ul>
+<figure><img src="/images/blog/atas-guide/17-footprint-settings.webp" alt="Footprint settings ב-ATAS: 1 Maximum Level, 2 צבע ה-Value Area" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>Trading Settings ושכפול חלון</h3>
+<p>ב-<span class="en">Trading Settings</span> בוחרים אם לראות על הגרף את הסימונים של העסקאות שעשיתם (<span class="en">Trades</span>) ושל הפקודות (<span class="en">Orders</span>). מי שלא רוצה לראות אותן בוחר <span class="en">Hidden</span>. ועוד טיפ: לחיצה ימנית על הגרף ואז <span class="en">Clone window</span> פותחת עותק של אותו גרף בדיוק, עם כל ההגדרות. משנים לו את הטיים פריים, ויש לכם אותו גרף ב-5 דקות וב-15 דקות.</p>
+
+<!-- ============ PART 5 ============ -->
+<h2>חלק 5: מסחר מהגרף</h2>
+<p>פותחים את ה-<span class="en">Trading Panel</span> בפינה הימנית התחתונה של הגרף. בראש הפאנל בוחרים את החשבון. בלייבים אני מסתיר אותו, כדי שלא יראו באיזה חשבון אני סוחר.</p>
+<figure><img src="/images/blog/atas-guide/18-trading-panel.webp" alt="ה-Trading Panel של ATAS: 1 כפתורי הקנייה והמכירה, 2 SL/TP, 3 Close" loading="lazy" /></figure>
+<ul>
+  <li><strong>כפתורי הקנייה והמכירה (1):</strong>
+    <ul>
+      <li><span class="en">Buy Market</span> ו-<span class="en">Sell Market</span> נכנסים מיד, במחיר השוק.</li>
+      <li><span class="en">Buy Bid</span> שם פקודת לימיט על הביד הקרוב, ו-<span class="en">Sell Ask</span> על האסק הקרוב.</li>
+      <li>אפשר גם לסחור בלחיצה ימנית על הגרף: <span class="en">Buy Limit</span>, <span class="en">Sell Stop</span> וכו'.</li>
+    </ul>
+  </li>
+  <li><strong>SL/TP (2):</strong> מגדירים מראש סטופ ויעד בטיקים, בנקודות או באחוזים, ושומרים כטמפלייט. ב-<span class="en">NQ</span>, ‏4 טיקים זה נקודה אחת. אחרי הכניסה הסטופ והיעד יופיעו לבד על הגרף, ואפשר למתוח אותם עם העכבר.</li>
+  <li><strong>OCO:</strong> כשאחת הפקודות מתבצעת, השנייה מתבטלת.</li>
+  <li><strong>Close (3):</strong> סוגר הכול. <span class="en">Cancel All</span> מבטל את כל הפקודות.</li>
+</ul>
+<p>כשהעסקה ברווח, לחיצה אחת על <span class="en">Breakeven</span> מזיזה את הסטופ למחיר הכניסה.</p>
+<figure><img src="/images/blog/atas-guide/19-breakeven.webp" alt="הכפתור Breakeven ב-Trading Panel של ATAS, בזמן עסקה פתוחה" loading="lazy" /></figure>
+
+<!-- ============ PART 6 ============ -->
+<h2>חלק 6: טמפלייטים ו-Workspace</h2>
+<p>זה החלק שהכי מבלבל, אז בקצרה:</p>
+<ul>
+  <li><strong>טמפלייט של אינדיקטור:</strong> בהגדרות של אינדיקטור, למשל <span class="en">Big Trades</span>, לוחצים <span class="en">Save as template</span> ונותנים שם. בפעם הבאה בוחרים את ההגדרות השמורות מתוך הרשימה, ואפשר להחזיק כמה גרסאות של אותו אינדיקטור. אותו דבר עובד בכלי ציור, כמו <span class="en">Long Position</span> ופיבונאצ'י.</li>
+  <li><strong>טמפלייט של גרף:</strong> שומר את כל המסך. לחיצה ימנית, <span class="en">Settings</span>, הלשונית <span class="en">Templates</span>, ואז <span class="en">Save a template with the current settings</span>. בחלון שנפתח בוחרים מה לשמור (1): הגדרות הגרף, הציורים, האינדיקטורים והטיים פריים. נותנים שם ולוחצים <span class="en">Save</span> (2). בגרף אחר באותה לשונית בוחרים את הטמפלייט ולוחצים <span class="en">Apply</span>. בכפתור <span class="en">Import</span> (3) מייבאים טמפלייט שקיבלתם, למשל את שלי.</li>
+  <li><strong>Workspace:</strong> כל סידור החלונות: באיזה מסך כל גרף, ה-<span class="en">Heatmap</span> והטאבים. ככה כשפותחים את התוכנה הכול נפתח כמו שסידרתם. מנהלים אותו בכפתור <span class="en">Workspaces</span> שבחלון הראשי, ושם אפשר גם לשמור, לייצא ולייבא.</li>
+</ul>
+<figure><img src="/images/blog/atas-guide/20-save-template.webp" alt="שמירת טמפלייט גרף ב-ATAS: 1 מה לשמור, 2 Save, 3 Import" loading="lazy" /></figure>
+<div class="box"><strong>הטמפלייט וה-Workspace שלי</strong>את הטמפלייט וה-<span class="en">Workspace</span> שאני עובד איתם אפשר להוריד בחינם ב<a href="/atas-guide#template" data-link="atas-guide">דף ATAS</a>, בחבילה ל-<span class="en">Pro</span> (12 אינדיקטורים לגרף, המקסימום שלו) או ל-<span class="en">Ultra</span> (הכול). בכל חבילה יש <span class="en">Workspace</span> למסך אחד עם טאבים, <span class="en">Workspace</span> לשני מסכים ושני טמפלייטים. את ההתקנה, צעד אחר צעד עם צילומי מסך, הסברתי ב<a href="/blog/atas-template-install">מדריך ההתקנה של הטמפלייט</a>.</div>
+
+<!-- ============ PART 7 ============ -->
+<h2>חלק 7: הכלים המתקדמים</h2>
+
+<h3><span class="n">1</span>החלון הראשי</h3>
+<p>החלון הראשי של <span class="en">ATAS</span> הוא המקום שממנו פותחים הכול:</p>
+<ol>
+  <li><strong>Chart:</strong> גרף חדש.</li>
+  <li><strong>Smart Tape:</strong> רשימת העסקאות בזמן אמת. לידו יש גם <span class="en">Bid/Ask Tape</span>.</li>
+  <li><strong>Heatmap:</strong> מפת החום.</li>
+  <li><strong>Connections:</strong> חיבורי הדאטה.</li>
+  <li><strong>Workspaces:</strong> סידורי החלונות.</li>
+  <li><strong>Following Manager:</strong> קופי טרייד.</li>
+  <li><strong>Replay:</strong> מסחר על נתוני עבר.</li>
+</ol>
+<p>יש שם עוד כלים, כמו <span class="en">Watchlist</span>, <span class="en">Smart DOM</span>, <span class="en">Options Board</span> והתראות. כל חלון אפשר לגרור ולהצמיד למסך אחר או לצד אחר.</p>
+<figure><img src="/images/blog/atas-guide/21-main-window.webp" alt="הסרגל של החלון הראשי ב-ATAS, עם הכלים החשובים ממוספרים" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>מפת החום (Heatmap)</h3>
+<p>ה-<span class="en">Heatmap</span> מראה את ספר הפקודות לאורך זמן. פסים חזקים הם מקומות שבהם יושבות הרבה פקודות לימיט, ובצד רואים כמה חוזים יש בכל מחיר. הבועות הן פקודות מרקט שנכנסו. בהגדרות בוחרים את פלטת הצבעים, ואת רמת הסינון (כמה רעש להסתיר). אפשר גם לבחור אם הבועות יוצגו לפי ווליום או לפי דלתא, ויש אפילו תצוגת <span class="en">3D</span>.</p>
+<figure><img src="/images/blog/atas-guide/22-heatmap.webp" alt="ה-Heatmap של ATAS על NQ: פסי פקודות לימיט ובועות של פקודות מרקט" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>העתקת עסקאות (קופי טרייד) עם Following Manager</h3>
+<p>פותחים <span class="en">Following Manager</span>, ואז <span class="en">Add Copy Group</span>:</p>
+<ol>
+  <li>בוחרים את החשבון המוביל (1).</li>
+  <li>מגדירים את מצב ההעתקה (2). אני ממליץ על <span class="en">Orders</span> ולא על <span class="en">Positions</span>. ב-<span class="en">Orders</span> הפקודה עצמה מועתקת ברגע שמה שמים אותה, וב-<span class="en">Positions</span> ההעתקה מתחילה רק כשנפתחת פוזיציה, ואז חשבון אחר עלול לפספס את הכניסה.</li>
+  <li>כדאי להפעיל <span class="en">Notifications</span>.</li>
+  <li>מוסיפים את החשבונות שיעתיקו (3). לכל חשבון קובעים <span class="en">Ratio</span>: יחס 2 אומר חוזה אחד בחשבון המוביל ושניים בחשבון הזה. <span class="en">Reverse</span> הופך את הכיוון.</li>
+</ol>
+<figure><img src="/images/blog/atas-guide/23-copy-trading.webp" alt="הוספת קבוצת קופי טרייד ב-ATAS: 1 החשבון המוביל, 2 מצב ההעתקה, 3 החשבונות המעתיקים" loading="lazy" /></figure>
+
+<h3><span class="n">4</span>ריפליי (Replay): מסחר על נתוני עבר</h3>
+<p>ב-<span class="en">Replay</span> מתחברים לחיבור מיוחד של הריפליי, בוחרים טווח תאריכים (1) ואת החוזה (2), ולוחצים <span class="en">Play</span>. הנרות רצים כמו בזמן אמת. בוחרים מהירות, עוצרים בכל רגע (3), ואפשר אפילו לפתוח עסקה ולראות מה היה קורה. זה מעולה לבקטסט ולתרגול.</p>
+<figure><img src="/images/blog/atas-guide/24-replay.webp" alt="חלון Replay ב-ATAS: 1 טווח התאריכים, 2 החוזה, 3 המהירות והעצירה" loading="lazy" /></figure>
+<div class="box warn"><strong>אחרי Replay לא מצליחים לסחור?</strong>אחרי שעוצרים ויוצאים מה-<span class="en">Replay</span>, לפעמים אי אפשר לחזור לסחור בחשבון האמיתי. חוזרים לחלון ה-<span class="en">Replay</span>, לוחצים על הכפתור הירוק כדי לחבר אותו מחדש, ואז אפשר שוב להתחבר לחשבונות ולסחור.</div>
+
+<h3><span class="n">5</span>הגדרות כלליות וקיצורי מקלדת</h3>
+<p>בפינה הימנית העליונה של החלון הראשי יש הגדרות כלליות:</p>
+<ul>
+  <li><strong>צלילים ואזור זמן.</strong></li>
+  <li><strong>עמלות.</strong></li>
+  <li><strong>אחוז ה-Value Area:</strong> ברירת המחדל היא 70%.</li>
+  <li><strong>Hot Keys:</strong> כאן מגדירים קיצורי מקלדת. בוחרים קטגוריה, למשל <span class="en">Trading</span> (1), ופעולה, למשל <span class="en">Buy Market</span> (2), ולוחצים על הצירוף שרוצים, למשל <span class="en">Ctrl+M</span>. ככה נכנסים לעסקה, מבטלים פקודות או פותחים פיבונאצ'י במקש אחד.</li>
+</ul>
+<figure><img src="/images/blog/atas-guide/25-hotkeys.webp" alt="חלון Hot Keys ב-ATAS: 1 הקטגוריה Trading, 2 הפעולה Buy Market" loading="lazy" /></figure>
+
+<h2>לסיום</h2>
+<p><span class="en">ATAS</span> היא תוכנה גדולה ומסובכת, וגם אני לא מכיר כל פינה בה. אבל מי שמכיר את הדברים שבמדריך הזה כבר עובד איתה נכון. כמו כל דבר, צריך לשחק איתה ולהתאמן. ותזכרו: המסחר קשה ומסוכן, אבל אפשרי, אם מתייחסים אליו כמו למקצוע ולומדים אותו כמו שצריך.</p>
+
+<div class="cta">
+  <h2>מוכנים להתחיל?</h2>
+  <p>ב<a href="/atas-guide" data-link="atas-guide">דף ATAS</a> תמצאו את המחירים העדכניים, קוד ההנחה, את הטמפלייט וה-<span class="en">Workspace</span> שלי להורדה, ואת המדריך לחיבור חשבון <span class="en">Take Profit Trader</span> דרך <span class="en">Rithmic</span>.</p>
+</div>
+
+<p class="disc">המדריך מובא למטרות מידע והדרכה בלבד ואינו מהווה ייעוץ השקעות. מחירים, הנחות ותנאים של ATAS, של ספקי הדאטה ושל חברות המימון נכונים למועד הקלטת הסרטון ועשויים להשתנות. מסחר בחוזים עתידיים כרוך בסיכון.</p>
+</article>
+    </div>
+  </body>
+</html>

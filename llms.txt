@@ -1,0 +1,58 @@
+# AntarTrade - Futures Prop Firm Comparison (Israel)
+
+> Hebrew comparison and education site for futures proprietary trading firms (prop firms, "חברות מימון" / "נוסטרו" in Hebrew), founded and edited by futures trader Noam Antar (נועם ענתר). Prices, rules and payout terms of every covered firm are checked against the firm's official sources, and each firm page shows when its data was last checked. Free calculators, a trading academy, courses and the discount code ANTAR. English, Spanish and Portuguese versions: https://www.antartrade.com/en, https://www.antartrade.com/es and https://www.antartrade.com/pt
+
+## About
+AntarTrade (antartrade.co.il) turns each firm's scattered and frequently changing rules into comparable facts: evaluation price after discount, profit target, drawdown type (end of day or intraday trailing), daily loss limit, consistency rules, payout rules and profit split. The site is independent of the firms and earns affiliate commissions when readers buy through its links or the code ANTAR, at no extra cost to them; this is disclosed on the site. The firms' official terms are always binding.
+
+## How the information is checked
+- Each firm's official pages are followed for changes in price, rules, payout terms and promotions. A change is checked against the firm (its website, checkout or help center) before it goes on the site.
+- Every firm page shows the date its data was last checked and its latest change, and keeps a dated log of updates with links to the official sources.
+- Discounts are verified at the firm's checkout with the code ANTAR.
+- Personal opinions on a firm are written by Noam Antar and labelled as his.
+
+## Editor
+- Noam Antar (נועם ענתר), futures day trader since 2019 and in prop firms since 2022, trading educator and the founder of AntarTrade: https://antartrade.co.il/about
+- YouTube (10,500 subscribers): https://www.youtube.com/@noamantar
+- Instagram: https://www.instagram.com/antar.trade/
+- Free trading community on WhatsApp and Discord, courses in Hebrew (intro, nostro / prop firm course, full course, order flow course).
+
+## Covered prop firms (futures)
+- Take Profit Trader: https://antartrade.co.il/take-profit
+- Lucid Trading: https://antartrade.co.il/lucid
+- Apex Trader Funding: https://antartrade.co.il/apex
+- Topstep: https://antartrade.co.il/top-step
+- Bulenox: https://antartrade.co.il/bulenox
+- FundedNext Futures: https://antartrade.co.il/funded-next
+- FTMO Futures: https://antartrade.co.il/ftmo
+- Top One Futures: https://antartrade.co.il/top-one
+- My Funded Futures (MFFU): https://antartrade.co.il/my-funded-futures
+
+## Key pages
+- Comparison of all firms (prices, rules, payouts): https://antartrade.co.il/comparison
+- Current discounts and the code ANTAR: https://antartrade.co.il/promotions
+- Head-to-head comparison of two firms: https://antartrade.co.il/comparison/head-to-head
+- Matching quiz (which firm fits a trader): https://antartrade.co.il/matching-quiz
+- Calculators (pass probability, consistency rule, payouts, losing streaks, position size, payout odds per account): https://antartrade.co.il/calculators
+- What is a prop firm account (תיק נוסטרו): https://antartrade.co.il/blog/tik-nostro
+- Trading academy (articles, videos, glossary, tools): https://antartrade.co.il/academy
+- Trading glossary: https://antartrade.co.il/academy/glossary
+- Platforms and tools (NinjaTrader, ATAS, Bookmap, TradingView, TradeZella and more): https://antartrade.co.il/platforms
+- How the data is checked, disclosure and use of AI: https://antartrade.co.il/how-we-check
+- Change log of every firm update, newest first: https://antartrade.co.il/updates
+- Frequently asked questions: https://antartrade.co.il/faq
+
+## Free trading journal (Hebrew)
+A free web trading journal that AntarTrade built for futures and prop firm traders, in Hebrew: https://journal.antartrade.co.il
+Full guide: https://antartrade.co.il/blog/trading-journal-guide
+- Trades sync automatically from Tradovate (API), or are imported from NinjaTrader (Rithmic), ATAS and Tradovate files; manual entry with screenshots, setups, grades and emotion tags.
+- Tracks each prop firm account against that firm's own rules: distance to the payout, payout target and minimum, drawdown, consistency rule, trading days and green days.
+- Statistics: win rate, profit factor, long vs short, by weekday and session, calendar, equity curve, and how far each trade could have gone before its original stop (R potential).
+- Trading plan builder: risk per trade, daily trade limit, stop after two losses, reward-to-risk choice; the journal checks every day whether the plan was kept.
+- 90-day challenge: three stages (stop burning evaluations, pass an evaluation, first payout), on one account with manually entered trades; progress earns ANTAR COIN in the AntarTrade club: https://antartrade.co.il/club/join
+- Income and expenses for the annual tax report: receipts are read and sorted into categories, with a read-only link for the accountant.
+- A mentor sharing link, and a strategy lab for TradingView webhook signals that stays apart from real trades.
+
+## Notes
+- The Hebrew site is the main version; the English, Spanish and Portuguese sites are translations of it.
+- Prices and rules change often; the firm pages always hold the current details and their check date.

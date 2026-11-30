@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Microsoft Clarity מנוהל דרך שכבת המדידה המרכזית (src/lib/analytics/clarity.ts) ונטען רק לאחר הסכמה -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" sizes="any" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>חוק ה-5% וה-2% של מגבלות המחיר ב-CME: מה כל חברת מימון אוסרת | AntarTrade</title>
+    <meta data-rh="true" name="description" content="מה זה חוק ה-2% (או ה-5%) של מגבלות המחיר בבורסת CME, איך יודעים שמתקרבים אליו, ומה בדיוק מותר ואסור ב-Topstep, FTMO, FundedNext, MFFU, Take Profit, Apex, Lucid, Top One ו-Bulenox.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta data-rh="true" property="og:title" content="חוק ה-5% (חוק ה-2%) בחברות מימון: מה מותר ומה אסור">
+    <meta data-rh="true" property="og:description" content="מה זה חוק ה-2% (או ה-5%) של מגבלות המחיר בבורסת CME, איך יודעים שמתקרבים אליו, ומה בדיוק מותר ואסור ב-Topstep, FTMO, FundedNext, MFFU, Take Profit, Apex, Lucid, Top One ו-Bulenox.">
+    <meta data-rh="true" property="og:image" content="https://antartrade.co.il/images/blog/covers/cme-price-limit-rule.webp">
+    
+    
+    <meta data-rh="true" property="og:image:alt" content="חוק ה-5% בחברות מימון: מה מותר ומה אסור בכל חברה">
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:site_name" content="AntarTrade" />
+    <meta data-rh="true" property="og:locale" content="he_IL" />
+
+    <!-- Twitter Cards Meta Tags -->
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:title" content="חוק ה-5% (חוק ה-2%) בחברות מימון: מה מותר ומה אסור">
+    <meta data-rh="true" name="twitter:description" content="מה זה חוק ה-2% (או ה-5%) של מגבלות המחיר בבורסת CME, איך יודעים שמתקרבים אליו, ומה בדיוק מותר ואסור ב-Topstep, FTMO, FundedNext, MFFU, Take Profit, Apex, Lucid, Top One ו-Bulenox.">
+    <meta data-rh="true" name="twitter:image" content="https://antartrade.co.il/images/blog/covers/cme-price-limit-rule.webp">
+    <meta data-rh="true" name="twitter:image:alt" content="חוק ה-5% בחברות מימון: מה מותר ומה אסור בכל חברה">
+
+    <!-- Additional Meta Tags -->
+    <meta name="author" content="AntarTrade" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
+    <link rel="dns-prefetch" href="https://img.youtube.com" />
+    <link rel="dns-prefetch" href="https://www.youtube.com" />
+    <!-- Heebo is only the fallback behind Fb Reforma (and swaps in anyway), so it loads without holding up the first paint -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <!-- the design's own font (base.css), fetched with the page instead of after the code runs -->
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Medium.woff2" crossorigin />
+    <!-- Critical inline CSS for instant LCP paint of hero H1 (replaced by React on hydration).
+         It draws the new homepage hero's first frame (dark ground, the same title in the same place), so the page doesn't flash another design. -->
+    <style>
+      html,body{margin:0;padding:0;background:#12161f;font-family:"Fb Reforma",Heebo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+      #root{min-height:100vh}
+      .lcp-hero{position:relative;min-height:100vh;box-sizing:border-box;background:#12161f;padding:92px 16px 64px;text-align:right;direction:rtl;overflow:hidden}
+      .lcp-hero-inner{width:min(1171px,100%);margin:0 auto}
+      .lcp-hero h1{margin:0;font-weight:400;max-width:310px;background:linear-gradient(90deg,#61b1f2 0%,#fff 78.365%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+      .lcp-hero h1 .lcp-line{display:block;font-size:44px;line-height:1.05}
+      .lcp-hero h1 .lcp-sub{font-size:28px;line-height:1.3;margin-top:6px}
+      @media(min-width:761px){.lcp-hero{padding-top:92px}.lcp-hero h1{max-width:560px}.lcp-hero h1 .lcp-line{font-size:74px;line-height:.92}.lcp-hero h1 .lcp-sub{font-size:44px;line-height:1.1;margin-top:14px}}
+      html.no-lcp-hero .lcp-hero{display:none}
+    </style>
+    <script>
+      (function(){
+        var p = location.pathname;
+        if (p !== '/' && p !== '/index.html') {
+          document.documentElement.classList.add('no-lcp-hero');
+        }
+        // a foreign address with no prerendered file of its own (a 404, a page not translated yet) gets
+        // this Hebrew file: it reads left to right, without the Hebrew homepage title, from the first paint.
+        // The languages are FOREIGN_LOCALES in src/i18n/config.ts (the i18n test keeps them equal).
+        var foreign = p.match(/^\/(en)(\/|$)/);
+        if (foreign && document.documentElement.lang === 'he') {
+          document.documentElement.lang = foreign[1];
+          document.documentElement.dir = 'ltr';
+          document.title = 'AntarTrade';
+        }
+      })();
+    </script>
+    <!-- Stale-deploy recovery: if hashed JS chunks referenced by a cached index.html
+         are gone (404 / "Importing a module script failed"), reload once bypassing cache. -->
+    <script>
+      (function(){
+        var KEY = '__chunk_reload_at';
+        function reloadOnce(){
+          try {
+            var last = Number(sessionStorage.getItem(KEY) || 0);
+            if (Date.now() - last < 20000) return; // avoid reload loops
+            sessionStorage.setItem(KEY, String(Date.now()));
+          } catch(e){}
+          var u = location.pathname + (location.search ? location.search + '&' : '?') + '_r=' + Date.now() + location.hash;
+          location.replace(u);
+        }
+        // Resource-level failures (module script / preload) bubble only in capture phase
+        window.addEventListener('error', function(e){
+          var t = e && e.target;
+          if (t && t !== window && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { reloadOnce(); return; }
+          var m = e && e.message;
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        }, true);
+        window.addEventListener('unhandledrejection', function(e){
+          var m = e && e.reason && (e.reason.message || String(e.reason));
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        });
+      })();
+    </script>
+
+    <!-- Meta Pixel מנוהל כעת דרך שכבת המדידה המרכזית (src/lib/analytics) ונטען רק לאחר הסכמה -->
+    <script type="module" crossorigin src="/assets/index-LZtcQdkR.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-CxPRWd2E.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-vendor-DWXtEBRA.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-vendor-Dps9xJIU.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-4RIQuCU3.css">
+    <meta data-rh="true" property="og:url" content="https://antartrade.co.il/blog/cme-price-limit-rule">
+    <link data-rh="true" rel="canonical" href="https://antartrade.co.il/blog/cme-price-limit-rule">
+    <script data-rh="true" type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"חוק ה-5% (חוק ה-2%) בחברות מימון: מה מותר ומה אסור בכל חברה","description":"מה זה חוק ה-2% (או ה-5%) של מגבלות המחיר בבורסת CME, איך יודעים שמתקרבים אליו, ומה בדיוק מותר ואסור ב-Topstep, FTMO, FundedNext, MFFU, Take Profit, Apex, Lucid, Top One ו-Bulenox.","dateModified":"2026-11-23","inLanguage":"he","author":{"@type":"Person","name":"נועם ענתר","alternateName":"Noam Antar","url":"https://antartrade.co.il/about","image":"https://antartrade.co.il/lovable-uploads/noam-about-professional.webp","jobTitle":"סוחר חוזים עתידיים ומייסד AntarTrade","sameAs":["https://youtube.com/@noamantar","https://www.instagram.com/antar.trade/"]},"publisher":{"@type":"Organization","name":"AntarTrade"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"מה זה חוק ה-5% בחברות מימון?","acceptedAnswer":{"@type":"Answer","text":"בבורסת CME המגבלה היומית במדדים כמו NQ ו-ES היא 7%. ברוב החברות אסור לסחור במרחק של 2% מהמגבלה, ולכן כשהחוזה זז 5% מהמחיר של אתמול, כבר אסור לסחור. בשעות המסחר הרגילות בארה\"ב לבורסה יש מגבלה רק בירידות, אבל אף חברה לא כותבת במפורש שמותר לסחור אחרי עלייה של 5% בשעות האלה, ולכן הכלל הבטוח הוא 5% לשני הכיוונים."}},{"@type":"Question","name":"מאיפה מודדים את ה-5%?","acceptedAnswer":{"@type":"Answer","text":"ממחיר הייחוס של הבורסה, שהוא בערך מחיר הסגירה של אתמול. בפלטפורמה רואים את זה כאחוז השינוי היומי (% Net Change), לא מהפתיחה של היום."}},{"@type":"Question","name":"באילו חברות יש חוק 2%?","acceptedAnswer":{"@type":"Answer","text":"Topstep, FTMO, FundedNext ו-MFFU (ב-MFFU רק בחשבון הממומן וב-Live). ב-Take Profit, בחשבון PRO, חובה לצאת לפני שהשוק מגיע למגבלה עצמה. ב-Apex החוק רק ב-Live."}},{"@type":"Question","name":"באילו חברות מותר לסחור גם ליד המגבלה?","acceptedAnswer":{"@type":"Answer","text":"ב-Lucid, ב-Top One וב-Bulenox אין איסור (לפי התמיכה שלהן), וב-Apex אין איסור במבחן ובחשבון הממומן. גם שם, כשהשוק ננעל על המגבלה, ייתכן שלא תוכלו לצאת מהפוזיציה."}},{"@type":"Question","name":"חוק ה-5% חל גם במבחן?","acceptedAnswer":{"@type":"Answer","text":"ב-Topstep וב-FTMO כן. ב-MFFU, ב-FundedNext וב-Take Profit החברות לא כותבות את זה, ולכן הכי בטוח לנהוג כמו בחשבון הממומן. ב-Apex, ב-Lucid, ב-Top One וב-Bulenox אין איסור במבחן."}}]}]</script>
+    <link rel="modulepreload" crossorigin href="/assets/ArticleNew-DOrnodmm.js">
+    <link rel="modulepreload" crossorigin href="/assets/SEOHead-jIMLwD4G.js">
+    <link rel="modulepreload" crossorigin href="/assets/author-Bq0wTdw3.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-BBZHVHF8.js">
+    <link rel="modulepreload" crossorigin href="/assets/dd-07-result.jpg.asset-DYSmImIn.js">
+    <link rel="modulepreload" crossorigin href="/assets/AtasDownloads-BCCS7ayV.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAuth-B1L03lz0.js">
+    <link rel="modulepreload" crossorigin href="/assets/partnerLinks-DkDnyo2F.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-BBI3XGqX.js">
+    <link rel="modulepreload" crossorigin href="/assets/kit-BopMdLvO.js">
+    <link rel="modulepreload" crossorigin href="/assets/Slots-DSHX1uX_.js">
+    <link rel="modulepreload" crossorigin href="/assets/translations-iryKqnLo.js">
+    <link rel="modulepreload" crossorigin href="/assets/guideLive-BFsKlxft.js">
+    <link rel="modulepreload" crossorigin href="/assets/useApexNewData-D3e8K-lZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/build-B0lEzKM2.js">
+    <link rel="modulepreload" crossorigin href="/assets/products-DuYxStGW.js">
+    <link rel="modulepreload" crossorigin href="/assets/firmUpdates-BNAJPvyL.js">
+    <link rel="modulepreload" crossorigin href="/assets/trackSummaryRegistry-5hBgmCea.js">
+    <link rel="modulepreload" crossorigin href="/assets/takeprofit-rules-C_xgLSMd.js">
+    <link rel="modulepreload" crossorigin href="/assets/format-Bjars9M8.js">
+    <link rel="modulepreload" crossorigin href="/assets/dialog-CsNP5wpR.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-CQNVfduK.js">
+    <link rel="modulepreload" crossorigin href="/assets/switch-DE9CclBb.js">
+    <link rel="modulepreload" crossorigin href="/assets/button-Dbqwy1H8.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-CFLIL2oG.js">
+    <link rel="modulepreload" crossorigin href="/assets/tabs-CuQw2eQI.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-Dh_nPkHk.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DSjpOg5O.js">
+    <link rel="modulepreload" crossorigin href="/assets/fill-DXhH1QaB.js">
+    <link rel="preload" as="style" crossorigin href="/assets/firm-new-BS7v2L2J.css">
+    <link rel="preload" as="style" crossorigin href="/assets/article-new-4imfl-xH.css">
+    <link rel="preload" as="style" crossorigin href="/assets/promotions-new-DIBa8Ok7.css">
+    <link rel="preload" as="style" crossorigin href="/assets/index-4RIQuCU3.css">
+    <link rel="preload" as="style" crossorigin href="/assets/kit-BNjEfg9i.css">
+  </head>
+  <body>
+    <noscript>
+      <div
+        style="max-width:900px;margin:0 auto;padding:40px 20px;font-family:Heebo,sans-serif;direction:rtl;text-align:right;"
+      >
+        <p><strong>AntarTrade – השוואת חברות מימון ונוסטרו לסוחרים 2026</strong></p>
+        <p>
+          אתר ההשוואות המוביל בישראל לחברות מימון לסוחרים 2026 – ניתוחים אישיים, קודי הנחה בלעדיים ותוכן מקצועי מאת נועם
+          ענתר.
+        </p>
+        <p><strong>השוואת חברות ומבצעים</strong></p>
+        <ul>
+          <li>
+            <a href="/comparison">השוואת חברות מימון ונוסטרו</a> – מחירים, חוקים ותנאי משיכה של כל החברות בטבלה אחת.
+          </li>
+          <li><a href="/promotions">מבצעים וקודי הנחה</a> – כל המבצעים הפעילים וקוד ההנחה ANTAR.</li>
+          <li><a href="/matching-quiz">שאלון התאמה</a> – איזו חברת מימון מתאימה לך.</li>
+          <li><a href="/comparison/head-to-head">דו-קרב חברות</a> – שתי חברות ראש בראש.</li>
+        </ul>
+        <p><strong>חברות מימון</strong></p>
+        <ul>
+          <li><a href="/take-profit">טייק פרופיט (TakeProfit Trader)</a> – סקירה, חוקים, משיכות וקוד הנחה.</li>
+          <li><a href="/lucid">לוסיד טריידינג (Lucid Trading)</a> – סקירה, מסלולים, חוקים וקוד הנחה.</li>
+          <li><a href="/apex">אפקס (Apex Trader Funding)</a> – סקירה, חוקים וקוד הנחה.</li>
+          <li><a href="/top-step">טופסטפ (TopStep)</a> – סקירה, חשבונות, חוקים ומשיכות.</li>
+          <li><a href="/bulenox">בולנוקס (Bulenox)</a> – סקירה, חשבונות, חוקים וקוד הנחה.</li>
+          <li><a href="/funded-next">פאנדד נקסט (FundedNext Futures)</a> – סקירה, חשבונות, חוקים ומבצעים.</li>
+          <li><a href="/ftmo">FTMO Futures</a> – סקירה, חוקים, מחירים ומשיכות.</li>
+        </ul>
+        <p><strong>האקדמיה</strong></p>
+        <ul>
+          <li><a href="/academy">האקדמיה של AntarTrade</a> – קורסים, סרטונים, מאמרים וכלים למסחר בעברית.</li>
+          <li><a href="/blog/tik-nostro">מה זה תיק נוסטרו</a> – המדריך המלא לסחור על הון של חברות מימון.</li>
+          <li><a href="/blog">מאמרים ומדריכים</a></li>
+          <li><a href="/calculators">מחשבונים לסוחרים</a></li>
+          <li><a href="/academy/glossary">מילון מושגים</a></li>
+          <li><a href="/economic-calendar">יומן הודעות כלכליות</a></li>
+          <li><a href="/courses">קורסים</a></li>
+        </ul>
+        <p><strong>פלטפורמות וכלים</strong></p>
+        <ul>
+          <li><a href="/platforms">כל הפלטפורמות והכלים</a></li>
+          <li><a href="/ninjatrader-guide">NinjaTrader</a></li>
+          <li><a href="/atas-guide">ATAS</a></li>
+          <li><a href="/bookmap-guide">Bookmap</a></li>
+          <li><a href="/tradezella-guide">TradeZella</a></li>
+        </ul>
+        <p><strong>מידע נוסף</strong></p>
+        <ul>
+          <li><a href="/about">אודות נועם ענתר</a></li>
+          <li><a href="/faq">שאלות ותשובות</a></li>
+          <li><a href="/contact">צור קשר</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <div id="root">
+      <style>html:has(.pr-body),body:has(.pr-body){background:#12161f;overflow-x:hidden}.pr-body{max-width:860px;margin:0 auto;padding:120px 20px 64px;box-sizing:border-box;color:#e8eef5;line-height:1.7;font-size:18px;direction:rtl;text-align:right;overflow-wrap:anywhere}.pr-body h1,.pr-body h2,.pr-body h3{color:inherit}.pr-body h1{font-size:40px;line-height:1.15;margin:16px 0}.pr-body h2{font-size:28px;margin:40px 0 12px}.pr-body h3{font-size:21px;margin:24px 0 8px}.pr-body a{color:#7dc6ff}.pr-body img{max-width:100%;height:auto}.pr-body table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}.pr-body td,.pr-body th{border:1px solid #33415a;padding:6px 10px}.pr-body nav{font-size:15px;color:#9fb0c6}.pr-body dt{font-weight:700;margin-top:16px}.pr-body dd{margin:4px 0 0}</style><article class="pr-body"><nav aria-label="פירורי לחם"><a href="/">דף הבית</a> / <a href="/blog">בלוג</a> / חוק ה-5% (חוק ה-2%) בחברות מימון: מה מותר ומה אסור בכל חברה</nav><h1>חוק ה-5% (חוק ה-2%) בחברות מימון: מה מותר ומה אסור בכל חברה</h1><p>נכתב על ידי <a href="/about">נועם ענתר</a>, סוחר חוזים עתידיים ומייסד AntarTrade</p>
+<p class="lead">בימים שבהם השוק טס, הרבה סוחרים שומעים פתאום על חוק של "5%" או "2%" בחברות המימון ולא מבינים מה הוא אומר. זה אותו חוק: חוק מגבלות המחיר של בורסת <span class="en">CME</span>. במאמר הזה אני מסביר במילים פשוטות מה החוק, איך יודעים מתי מגיעים אליו, ומה בדיוק כל חברת מימון מרשה ואוסרת.</p>
+
+<div class="box warn"><strong>השורה התחתונה</strong>ב-<span class="en">NQ</span>, ב-<span class="en">ES</span> ובמיקרו שלהם, ב-Topstep, ב-FTMO, ב-FundedNext וב-MFFU (בכל חברה בניסוח קצת אחר, פירוט בטבלה): <strong>כשהחוזה זז 5% מהסגירה של אתמול, למעלה או למטה, לא סוחרים.</strong> ב-Take Profit, בחשבונות PRO ו-PRO+, חובה לצאת מכל הפוזיציות לפני שהשוק מגיע למגבלה עצמה. בספק, לא סוחרים.</div>
+
+<ol class="toc">
+  <li>מה זו מגבלת מחיר של CME.</li>
+  <li>למה מדברים על 5% ועל 2%.</li>
+  <li>איך יודעים שמתקרבים למגבלה.</li>
+  <li>מה כל חברת מימון אומרת.</li>
+  <li>מה עושים בפועל ביום כזה.</li>
+</ol>
+
+<h2>1. מה זו מגבלת מחיר של CME</h2>
+<p>הבורסה <span class="en">CME</span> קובעת לכל חוזה עתידי גבול לכמה המחיר יכול לזוז ביום מסחר אחד. כשהמחיר מגיע לגבול, המסחר נעצר לכמה דקות, או שאי אפשר לסחור מעבר לגבול. זה נקרא <span class="en">Limit Up</span> או <span class="en">Limit Down</span>. בזמן כזה פקודות לא תמיד מתבצעות, ואי אפשר תמיד לצאת מפוזיציה.</p>
+<p>במדדים (<span class="en">ES</span>, <span class="en">NQ</span>, <span class="en">MES</span>, <span class="en">MNQ</span>, וגם <span class="en">YM</span> ו-<span class="en">RTY</span>) המגבלה נמדדת באחוזים ממחיר הייחוס, שהוא בערך מחיר הסגירה של אתמול (23:00 שעון ישראל):</p>
+<table class="rules">
+<thead><tr><th>מתי (שעון ישראל, בחורף)</th><th>המגבלה של CME</th></tr></thead>
+<tbody>
+<tr><td>01:00 עד 16:30 (המסחר הלילי, כולל כל הבוקר שלנו)</td><td><strong>7% למעלה או למטה</strong></td></tr>
+<tr><td>16:30 עד 22:25 (המסחר הרגיל בארה"ב)</td><td>רק כלפי מטה: 7%, ואחריה 13% ו-20%</td></tr>
+<tr><td>22:25 עד 23:00</td><td>רק כלפי מטה: 20%</td></tr>
+<tr><td>23:00 עד 00:00</td><td>7% למעלה או למטה, מהמחיר של 23:00</td></tr>
+</tbody>
+</table>
+<p>בקיץ הכול זז שעה. את הגבולות המדויקים לכל יום הבורסה מפרסמת באתר שלה, והם מתעדכנים אחרי כל יום מסחר.</p>
+
+<h2>2. למה מדברים על 5% ועל 2%</h2>
+<p>רוב החברות לא מחכות שהשוק יגיע למגבלה עצמה. הן אוסרות לסחור כשהמחיר נמצא <strong>במרחק של 2% או פחות מהמגבלה</strong>. מכאן השם "חוק ה-2%".</p>
+<p>במדדים המגבלה היא 7%, ולכן 7% פחות 2% נותן <strong>5%</strong>. כלומר, ברגע שהחוזה זז 5% מהמחיר של אתמול, אתם בתוך האזור האסור. מכאן השם "חוק ה-5%". זה אותו חוק בשני שמות.</p>
+<p><strong>ומה עם עלייה בשעות המסחר בארה"ב?</strong> לפי הבורסה, בין 16:30 ל-23:00 שעון ישראל יש מגבלה רק בירידות. כלומר, באותן שעות אין מגבלה בעלייה שממנה אפשר למדוד 2%. אבל אף אחת מהחברות לא כותבת במפורש שמותר לסחור אחרי עלייה של 5% בשעות האלה. כמה מהן נותנות נוסחה עם גבול עליון וגבול תחתון בלי להפריד בין השעות. לכן הכלל הבטוח: <strong>5% לשני הכיוונים, בכל שעה</strong>. מי שרוצה לסחור בעלייה כזו בשעות המסחר בארה"ב, שישאל קודם את התמיכה של החברה שלו ויקבל תשובה בכתב.</p>
+<div class="box"><strong>דוגמה</strong>
+מחיר הייחוס של <span class="en">NQ</span> הוא 25,000. המגבלה של 7% היא 26,750 למעלה ו-23,250 למטה. האזור האסור מתחיל ב-5%: מעל <strong>26,250</strong> או מתחת ל-<strong>23,750</strong>. שם, בחברות עם חוק ה-2%, כבר לא סוחרים.</div>
+<p>חוזים אחרים (נפט, זהב, אג"ח) עם מגבלות אחרות. אצלם החוק אותו חוק: 2% מהמגבלה של אותו חוזה.</p>
+
+<h2>3. איך יודעים שמתקרבים למגבלה</h2>
+<ul>
+<li><strong>מסתכלים על אחוז השינוי היומי</strong> (<span class="en">% Net Change</span> או <span class="en">% Change</span>) של החוזה בפלטפורמה. הוא נמדד מהסגירה של אתמול, לא מהפתיחה של היום.</li>
+<li><strong>ב-NQ וב-ES: מתקרבים ל-5%, עוצרים.</strong> לא מחכים להגיע בדיוק ל-5%. החברות כותבות שהאחריות לעקוב היא של הסוחר.</li>
+<li><strong>תנועה של 5% במדדים קורית רק בימים קיצוניים</strong>: דוחות ענק, החלטות ריבית, משברים. ביום רגיל החוק לא נוגע לכם בכלל.</li>
+</ul>
+
+<h2>4. מה כל חברת מימון אומרת</h2>
+<p>בדקנו את מרכזי העזרה הרשמיים של כל החברות ב-23 בנובמבר 2026, ואת תשובות התמיכה שקיבלנו מהן. כשהחברה לא כותבת משהו, כתוב "לא צוין".</p>
+<table class="rules">
+<thead><tr><th>חברה</th><th>החוק</th><th>באילו חשבונות</th><th>מה קורה בהפרה</th></tr></thead>
+<tbody>
+<tr><td><a href="/top-step">Topstep</a></td><td><strong>חוק 2%.</strong> חובה להפסיק לסחור כשמתקרבים למגבלה פחות 2%. ברשימת ההתנהגויות האסורות: "להחזיק פוזיציה" בתוך 2% מהמגבלה.</td><td>כל סוגי החשבונות: Trading Combine, ‏Express Funded ו-Live</td><td>לפי חומרה והיסטוריה: אזהרה, איפוס או סגירת החשבון לצמיתות</td></tr>
+<tr><td><a href="/ftmo">FTMO</a></td><td><strong>חוק 2%.</strong> אסור לפתוח פוזיציה חדשה בתוך 2% מהמגבלה של החוזה והסשן. פוזיציה שכבר פתוחה: לא צוין.</td><td>כל השלבים</td><td>FTMO רשאית לסגור את החשבון</td></tr>
+<tr><td><a href="/funded-next">FundedNext</a></td><td><strong>חוק 2%.</strong> אסור לסחור בתוך 2% מהמגבלה, וחובה להפסיק מיד. פוזיציה שכבר פתוחה: לא צוין.</td><td>לא צוין</td><td>ניכוי רווחים, הגבלות מסחר או השעיית החשבון</td></tr>
+<tr><td><a href="/my-funded-futures">MFFU</a></td><td><strong>חוק 2%.</strong> אסור לסחור בתוך 2% מהמגבלה. במדדים בלילה: ב-5% המסחר נעצר. פוזיציה שכבר פתוחה: לא צוין.</td><td>רק בחשבון הממומן (Sim Funded) ובחשבון Live. במבחן: לא צוין</td><td>לא צוין</td></tr>
+<tr><td><a href="/take-profit">Take Profit</a></td><td><strong>חובה לצאת מכל הפוזיציות לפני שהשוק מגיע למגבלה עצמה.</strong> אין מרחק של 2%.</td><td>חשבונות PRO ו-PRO+. במבחן: לא צוין</td><td>אם השוק הגיע למגבלה ולא יצאתם, <strong>החשבון נסגר</strong></td></tr>
+<tr><td><a href="/apex">Apex</a></td><td>במבחן ובחשבון הממומן אין חוק, רק המלצה לא להחזיק פוזיציה ליד המגבלה. ב-Apex Live: "חובה להימנע" ממצבי Limit Up/Down. מרחק: לא צוין.</td><td>החוק רק ב-Live</td><td>לא צוין</td></tr>
+<tr><td><a href="/lucid">Lucid</a></td><td>אין איסור. התמיכה של Lucid אישרה לנו שאין איסור מיוחד על מסחר אחרי תנועה של 5%. במרכז העזרה אין שום אזכור.</td><td>כל החשבונות</td><td>אין</td></tr>
+<tr><td><a href="/top-one">Top One</a></td><td>אין איסור. התמיכה של Top One אישרה לנו שאין איסור ואין חובת סגירה בגלל אחוז תנועה. בעצירת מסחר החברה לא סוגרת לכם את הפוזיציה.</td><td>כל החשבונות</td><td>אין. אבל אם בפתיחה מחדש יש פער שחוצה את ההפסד היומי או הסטופ, זו הפרה רגילה</td></tr>
+<tr><td><a href="/bulenox">Bulenox</a></td><td>אין איסור. התמיכה של Bulenox כתבה לנו שאין שום חוק שקשור למגבלות המחיר של CME (נובמבר 2026). במרכז העזרה אין אזכור.</td><td>כל השלבים</td><td>אין</td></tr>
+</tbody>
+</table>
+<div class="box warn"><strong>גם כשאין איסור, יש סיכון</strong>ב-Lucid, ב-Top One, ב-Bulenox ובמבחן וממומן של Apex אין איסור, אבל כשהשוק מגיע למגבלה אי אפשר לסחור מעבר לה, ולפעמים המסחר נעצר. פקודות לא מתבצעות, ואם המחיר קופץ בפתיחה מחדש, הסטופ של החשבון נחצה כמו בכל יום אחר.</div>
+
+<h3>ומה עם המבחן?</h3>
+<table class="rules">
+<thead><tr><th>חברה</th><th>במבחן</th></tr></thead>
+<tbody>
+<tr><td>Topstep</td><td><strong>אסור.</strong> החוק חל גם ב-Trading Combine, שהוא המבחן.</td></tr>
+<tr><td>FTMO</td><td><strong>אסור.</strong> החוק כתוב בחוקים שחלים על כל השלבים, כולל המבחן.</td></tr>
+<tr><td>MFFU</td><td>לא צוין. החוק כתוב רק לחשבון הממומן ול-Live.</td></tr>
+<tr><td>Take Profit</td><td>לא צוין. החובה לצאת כתובה רק לחשבונות PRO ו-PRO+.</td></tr>
+<tr><td>FundedNext</td><td>לא צוין. החברה לא כותבת באילו חשבונות החוק חל.</td></tr>
+<tr><td>Apex</td><td>אין איסור, רק המלצה לא להחזיק פוזיציה ליד המגבלה.</td></tr>
+<tr><td>Lucid, ‏Top One, ‏Bulenox</td><td>אין איסור.</td></tr>
+</tbody>
+</table>
+<div class="box warn"><strong>"לא צוין" זה לא "מותר"</strong>מי שנמצא במבחן ב-MFFU, ב-FundedNext או ב-Take Profit, הכי בטוח לנהוג כמו בחשבון הממומן: ב-5% לא סוחרים. ואם רוצים לדעת בוודאות, שואלים את התמיכה של החברה ומקבלים תשובה בכתב.</div>
+
+<h2>5. מה עושים בפועל ביום כזה</h2>
+<ul>
+<li><strong>בודקים את אחוז השינוי לפני כל עסקה</strong> ביום של תנועה חדה.</li>
+<li><strong>ב-NQ וב-ES, קרוב ל-5%: לא נכנסים</strong> בחברות עם חוק ה-2%, וב-Topstep גם לא מחזיקים פוזיציה פתוחה. גם בעלייה וגם בירידה.</li>
+<li><strong>ב-Take Profit, בחשבון PRO:</strong> אם השוק דוהר לכיוון המגבלה, יוצאים לפני שהוא מגיע אליה. לא מחכים לראות.</li>
+<li><strong>לא מחזיקים פוזיציה פתוחה לתוך המסחר הלילי</strong> אחרי יום קיצוני. שם המגבלה היא 7% לשני הכיוונים, והשוק יכול להגיע אליה מהר.</li>
+<li><strong>בספק, לא סוחרים.</strong> יום בלי מסחר עולה פחות מחשבון ממומן.</li>
+</ul>
+<p>את שאר החוקים של כל חברה, כולל מסחר בהודעות כלכליות, רואים בדף של כל חברה וב<a href="/comparison">השוואה</a>. ואת מועדי ההודעות הקרובות רואים ב<a href="/economic-calendar">יומן הכלכלי</a>.</p>
+
+<h2>מקורות רשמיים</h2>
+<ul>
+<li><span class="en">Topstep</span>: <a href="https://help.topstep.com/en/articles/8284225-staying-outside-the-2-price-limit-zone" target="_blank" rel="noopener nofollow">Staying outside the 2% price limit zone</a>, <a href="https://help.topstep.com/en/articles/10296582-prohibited-conduct" target="_blank" rel="noopener nofollow">Prohibited Conduct</a></li>
+<li><span class="en">FTMO</span>: <a href="https://ftmo.com/en/futures/faq/what-is-the-rule-about-trading-within-2-of-a-cme-price-limit/" target="_blank" rel="noopener nofollow">Trading within 2% of a CME price limit</a>, <a href="https://ftmo.com/en/futures/forbidden-trading-practices/" target="_blank" rel="noopener nofollow">Forbidden Trading Practices</a></li>
+<li><span class="en">FundedNext</span>: <a href="https://helpfutures.fundednext.com/en/articles/17230362-what-is-the-price-limit-how-to-avoid-trading-within-the-2-price-limit" target="_blank" rel="noopener nofollow">How to avoid trading within the 2% price limit</a></li>
+<li><span class="en">MFFU</span>: <a href="https://help.myfundedfutures.com/en/articles/9698984-2-price-limit-rule" target="_blank" rel="noopener nofollow">2% Price Limit Rule</a></li>
+<li><span class="en">Take Profit</span>: <a href="https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15171769361053-PRO-Account-Rules" target="_blank" rel="noopener nofollow">PRO Account Rules</a>, <a href="https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15172006753821-PRO-Account-Rules" target="_blank" rel="noopener nofollow">PRO+ Account Rules</a></li>
+<li><span class="en">Apex</span>: <a href="https://apextraderfunding.com/help-center/helpful-items/limit-up-down-moves-and-erratic-markets/" target="_blank" rel="noopener nofollow">Limit Up/Down Moves and Erratic Markets</a>, <a href="https://apextraderfunding.com/help-center/getting-started/apex-live-prop-trading-program-faq/" target="_blank" rel="noopener nofollow">Apex Live FAQ</a></li>
+<li><span class="en">Top One</span>: <a href="https://help.toponefutures.com/en/articles/18544469-what-happens-during-a-cme-circuit-breaker-or-trading-halt" target="_blank" rel="noopener nofollow">CME circuit breaker or trading halt</a></li>
+<li><span class="en">CME</span>: <a href="https://www.cmegroup.com/trading/equity-index/us-based-equity-index-futures-price-limits-faq.html" target="_blank" rel="noopener nofollow">Equity index futures price limits FAQ</a></li>
+</ul>
+</article>
+    </div>
+  </body>
+</html>

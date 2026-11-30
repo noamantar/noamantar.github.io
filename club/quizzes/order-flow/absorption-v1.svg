@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" width="980" height="680" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="980" height="680" fill="#131722"/>
+<line x1="0" x2="854" y1="70" y2="70" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="100" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,002.75</text>
+<line x1="0" x2="854" y1="116" y2="116" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="146" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,002.50</text>
+<line x1="0" x2="854" y1="162" y2="162" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="192" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,002.25</text>
+<line x1="0" x2="854" y1="208" y2="208" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="238" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,002.00</text>
+<line x1="0" x2="854" y1="254" y2="254" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="284" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,001.75</text>
+<line x1="0" x2="854" y1="300" y2="300" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="330" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,001.50</text>
+<line x1="0" x2="854" y1="346" y2="346" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="376" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,001.25</text>
+<line x1="0" x2="854" y1="392" y2="392" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="422" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,001.00</text>
+<line x1="0" x2="854" y1="438" y2="438" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="468" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,000.75</text>
+<line x1="0" x2="854" y1="484" y2="484" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="514" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,000.50</text>
+<line x1="0" x2="854" y1="530" y2="530" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="560" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,000.25</text>
+<line x1="0" x2="854" y1="576" y2="576" stroke="#1f2431" stroke-width="1"/>
+<text x="864" y="606" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,000.00</text>
+<line x1="0" x2="854" y1="622" y2="622" stroke="#1f2431" stroke-width="1"/>
+<line x1="854" x2="854" y1="0" y2="680" stroke="#1f2431" stroke-width="1.5"/>
+<text x="14" y="40" font-size="20" font-weight="700" fill="#9598a1">Footprint · Bid × Ask</text>
+<rect x="20" y="72" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="54" y="101.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">12</text>
+<rect x="108" y="72" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="142" y="101.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">8</text>
+<rect x="20" y="118" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="54" y="147.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">46</text>
+<rect x="108" y="118" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="142" y="147.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">30</text>
+<rect x="20" y="164" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="54" y="193.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">88</text>
+<rect x="108" y="164" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="142" y="193.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">52</text>
+<rect x="20" y="210" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="54" y="239.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">104</text>
+<rect x="108" y="210" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="142" y="239.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">61</text>
+<rect x="20" y="256" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="54" y="285.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">37</text>
+<rect x="108" y="256" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="142" y="285.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">15</text>
+<line x1="98" x2="98" y1="74" y2="296" stroke="#ef5350" stroke-width="2"/>
+<rect x="92" y="139" width="12" height="92" fill="#ef5350"/>
+<rect x="188" y="164" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="222" y="193.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">9</text>
+<rect x="276" y="164" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="310" y="193.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">5</text>
+<rect x="188" y="210" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="222" y="239.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">55</text>
+<rect x="276" y="210" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="310" y="239.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">40</text>
+<rect x="188" y="256" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="222" y="285.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">96</text>
+<rect x="276" y="256" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="310" y="285.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">58</text>
+<rect x="188" y="302" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="222" y="331.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">121</text>
+<rect x="276" y="302" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="310" y="331.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">70</text>
+<rect x="188" y="348" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="222" y="377.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">140</text>
+<rect x="276" y="348" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="310" y="377.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">83</text>
+<rect x="188" y="394" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="222" y="423.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">48</text>
+<rect x="276" y="394" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="310" y="423.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">22</text>
+<rect x="188" y="440" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="222" y="469.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">31</text>
+<rect x="276" y="440" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="310" y="469.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">12</text>
+<line x1="266" x2="266" y1="166" y2="480" stroke="#ef5350" stroke-width="2"/>
+<rect x="260" y="231" width="12" height="184" fill="#ef5350"/>
+<rect x="356" y="440" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="390" y="469.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">110</text>
+<rect x="444" y="440" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="478" y="469.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">160</text>
+<rect x="356" y="486" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="390" y="515.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">180</text>
+<rect x="444" y="486" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="478" y="515.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">130</text>
+<rect x="356" y="532" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="390" y="561.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">650</text>
+<rect x="444" y="532" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="478" y="561.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">85</text>
+<rect x="356" y="578" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="390" y="607.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">820</text>
+<rect x="444" y="578" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="478" y="607.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">65</text>
+<line x1="434" x2="434" y1="442" y2="618" stroke="#ef5350" stroke-width="2"/>
+<rect x="428" y="461" width="12" height="46" fill="#ef5350"/>
+<rect x="524" y="302" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="558" y="331.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">6</text>
+<rect x="612" y="302" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="646" y="331.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">14</text>
+<rect x="524" y="348" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="558" y="377.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">38</text>
+<rect x="612" y="348" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="646" y="377.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">77</text>
+<rect x="524" y="394" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="558" y="423.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">64</text>
+<rect x="612" y="394" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="646" y="423.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">112</text>
+<rect x="524" y="440" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="558" y="469.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">52</text>
+<rect x="612" y="440" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="646" y="469.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">96</text>
+<rect x="524" y="486" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="558" y="515.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">71</text>
+<rect x="612" y="486" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="646" y="515.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">90</text>
+<rect x="524" y="532" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="558" y="561.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">18</text>
+<rect x="612" y="532" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="646" y="561.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">26</text>
+<line x1="602" x2="602" y1="304" y2="572" stroke="#26a69a" stroke-width="2"/>
+<rect x="596" y="369" width="12" height="138" fill="#26a69a"/>
+<rect x="692" y="164" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="726" y="193.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">10</text>
+<rect x="780" y="164" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="814" y="193.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">21</text>
+<rect x="692" y="210" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="726" y="239.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">44</text>
+<rect x="780" y="210" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="814" y="239.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">93</text>
+<rect x="692" y="256" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="726" y="285.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">57</text>
+<rect x="780" y="256" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="814" y="285.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">118</text>
+<rect x="692" y="302" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="726" y="331.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">49</text>
+<rect x="780" y="302" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="814" y="331.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">102</text>
+<rect x="692" y="348" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="726" y="377.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">33</text>
+<rect x="780" y="348" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="814" y="377.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">61</text>
+<rect x="692" y="394" width="68" height="42" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="726" y="423.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">12</text>
+<rect x="780" y="394" width="68" height="42" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="814" y="423.6" font-size="24" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">19</text>
+<line x1="770" x2="770" y1="166" y2="434" stroke="#26a69a" stroke-width="2"/>
+<rect x="764" y="231" width="12" height="138" fill="#26a69a"/>
+<text x="964" y="664" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

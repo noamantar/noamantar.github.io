@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="960" height="420" fill="#131722"/>
+<line x1="0" x2="874" y1="376.3" y2="376.3" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="382.3" font-size="17" fill="#787b86">19,800</text>
+<line x1="0" x2="874" y1="333.9" y2="333.9" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="339.9" font-size="17" fill="#787b86">19,820</text>
+<line x1="0" x2="874" y1="291.4" y2="291.4" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="297.4" font-size="17" fill="#787b86">19,840</text>
+<line x1="0" x2="874" y1="249" y2="249" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="255" font-size="17" fill="#787b86">19,860</text>
+<line x1="0" x2="874" y1="206.6" y2="206.6" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="212.6" font-size="17" fill="#787b86">19,880</text>
+<line x1="0" x2="874" y1="164.1" y2="164.1" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="170.1" font-size="17" fill="#787b86">19,900</text>
+<line x1="0" x2="874" y1="121.7" y2="121.7" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="127.7" font-size="17" fill="#787b86">19,920</text>
+<line x1="0" x2="874" y1="79.3" y2="79.3" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="85.3" font-size="17" fill="#787b86">19,940</text>
+<line x1="0" x2="874" y1="36.8" y2="36.8" stroke="#1f2431" stroke-width="1"/>
+<text x="884" y="42.8" font-size="17" fill="#787b86">19,960</text>
+<line x1="874" x2="874" y1="0" y2="420" stroke="#1f2431" stroke-width="1.5"/>
+<line x1="178.6" x2="874" y1="164.1" y2="164.1" stroke="#b2b5be" stroke-width="2" stroke-dasharray="9 7"/>
+<line x1="43.2" x2="43.2" y1="276.6" y2="336" stroke="#26a69a" stroke-width="2"/>
+<rect x="27.6" y="283" width="31.2" height="50.9" fill="#26a69a"/>
+<line x1="93.5" x2="93.5" y1="243.7" y2="289.3" stroke="#26a69a" stroke-width="2"/>
+<rect x="77.9" y="250.1" width="31.2" height="32.9" fill="#26a69a"/>
+<line x1="143.9" x2="143.9" y1="198.6" y2="256.4" stroke="#26a69a" stroke-width="2"/>
+<rect x="128.3" y="205" width="31.2" height="45.1" fill="#26a69a"/>
+<line x1="194.2" x2="194.2" y1="164.1" y2="211.3" stroke="#26a69a" stroke-width="2"/>
+<rect x="178.6" y="170.5" width="31.2" height="34.5" fill="#26a69a"/>
+<line x1="244.6" x2="244.6" y1="168.4" y2="208.2" stroke="#ef5350" stroke-width="2"/>
+<rect x="229" y="170.5" width="31.2" height="31.3" fill="#ef5350"/>
+<line x1="294.9" x2="294.9" y1="195.4" y2="232.6" stroke="#ef5350" stroke-width="2"/>
+<rect x="279.3" y="201.8" width="31.2" height="24.4" fill="#ef5350"/>
+<line x1="345.3" x2="345.3" y1="219.8" y2="260.7" stroke="#ef5350" stroke-width="2"/>
+<rect x="329.7" y="226.2" width="31.2" height="28.1" fill="#ef5350"/>
+<line x1="395.6" x2="395.6" y1="247.9" y2="286.7" stroke="#ef5350" stroke-width="2"/>
+<rect x="380" y="254.3" width="31.2" height="26" fill="#ef5350"/>
+<line x1="446" x2="446" y1="273.9" y2="319" stroke="#ef5350" stroke-width="2"/>
+<rect x="430.4" y="280.3" width="31.2" height="32.4" fill="#ef5350"/>
+<line x1="496.4" x2="496.4" y1="268.1" y2="314.8" stroke="#26a69a" stroke-width="2"/>
+<rect x="480.7" y="274.5" width="31.2" height="38.2" fill="#26a69a"/>
+<line x1="546.7" x2="546.7" y1="243.2" y2="280.8" stroke="#26a69a" stroke-width="2"/>
+<rect x="531.1" y="249.5" width="31.2" height="24.9" fill="#26a69a"/>
+<line x1="597.1" x2="597.1" y1="209.2" y2="255.9" stroke="#26a69a" stroke-width="2"/>
+<rect x="581.4" y="215.6" width="31.2" height="33.9" fill="#26a69a"/>
+<line x1="647.4" x2="647.4" y1="183.2" y2="222" stroke="#26a69a" stroke-width="2"/>
+<rect x="631.8" y="189.6" width="31.2" height="26" fill="#26a69a"/>
+<line x1="697.8" x2="697.8" y1="92" y2="193.8" stroke="#26a69a" stroke-width="2"/>
+<rect x="682.2" y="181.1" width="31.2" height="8.5" fill="#26a69a"/>
+<text x="24" y="50" font-size="34" font-weight="700" fill="#e8eaf0">B</text>
+<text x="862" y="406" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

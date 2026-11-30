@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 454" width="600" height="454" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="600" height="454" fill="#131722"/>
+<text x="576" y="54" font-size="22" fill="#e8eaf0" text-anchor="end">שינוי המחיר: עלייה של 100 נקודות</text>
+<text x="576" y="54" font-size="22" font-weight="700" fill="#e8eaf0" text-anchor="end" style="font-variant-numeric:tabular-nums"></text>
+<text x="506" y="120" font-size="20" font-weight="700" fill="#9598a1" text-anchor="middle">אופציה</text>
+<text x="330" y="120" font-size="20" font-weight="700" fill="#9598a1" text-anchor="middle">דלתא לפני</text>
+<text x="124" y="120" font-size="20" font-weight="700" fill="#9598a1" text-anchor="middle">דלתא אחרי</text>
+<rect x="436" y="144" width="140" height="60" rx="4" fill="#1c2030"/>
+<text x="506" y="183" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">A</text>
+<rect x="230" y="144" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="330" y="183" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.15</text>
+<rect x="24" y="144" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="124" y="183" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.20</text>
+<rect x="436" y="208" width="140" height="60" rx="4" fill="#1c2030"/>
+<text x="506" y="247" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">B</text>
+<rect x="230" y="208" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="330" y="247" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.70</text>
+<rect x="24" y="208" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="124" y="247" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.76</text>
+<rect x="436" y="272" width="140" height="60" rx="4" fill="#1c2030"/>
+<text x="506" y="311" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">C</text>
+<rect x="230" y="272" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="330" y="311" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.62</text>
+<rect x="24" y="272" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="124" y="311" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.70</text>
+<rect x="436" y="336" width="140" height="60" rx="4" fill="#1c2030"/>
+<text x="506" y="375" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">D</text>
+<rect x="230" y="336" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="330" y="375" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.40</text>
+<rect x="24" y="336" width="200" height="60" rx="4" fill="#1c2030"/>
+<text x="124" y="375" font-size="24" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">0.58</text>
+<text x="584" y="440" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>

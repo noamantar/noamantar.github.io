@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 380" width="356" height="380" font-family="Roboto, 'Segoe UI', Arial, sans-serif">
+<rect width="356" height="380" fill="#131722"/>
+<line x1="0" x2="230" y1="74" y2="74" stroke="#1f2431" stroke-width="1"/>
+<text x="240" y="112" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,104</text>
+<line x1="0" x2="230" y1="136" y2="136" stroke="#1f2431" stroke-width="1"/>
+<text x="240" y="174" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,103</text>
+<line x1="0" x2="230" y1="198" y2="198" stroke="#1f2431" stroke-width="1"/>
+<text x="240" y="236" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,102</text>
+<line x1="0" x2="230" y1="260" y2="260" stroke="#1f2431" stroke-width="1"/>
+<text x="240" y="298" font-size="19" fill="#787b86" style="font-variant-numeric:tabular-nums">20,101</text>
+<line x1="0" x2="230" y1="322" y2="322" stroke="#1f2431" stroke-width="1"/>
+<line x1="230" x2="230" y1="0" y2="380" stroke="#1f2431" stroke-width="1.5"/>
+<text x="66" y="56" font-size="22" font-weight="700" fill="#9598a1" text-anchor="middle">Bid</text>
+<text x="178" y="56" font-size="22" font-weight="700" fill="#9598a1" text-anchor="middle">Ask</text>
+<rect x="20" y="76" width="92" height="58" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="66" y="114.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">40</text>
+<rect x="132" y="76" width="92" height="58" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="178" y="114.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">420</text>
+<rect x="20" y="138" width="92" height="58" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="66" y="176.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">280</text>
+<rect x="132" y="138" width="92" height="58" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="178" y="176.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">260</text>
+<rect x="20" y="200" width="92" height="58" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="66" y="238.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">180</text>
+<rect x="132" y="200" width="92" height="58" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="178" y="238.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">290</text>
+<rect x="20" y="262" width="92" height="58" rx="3" fill="rgba(239,83,80,0.20)"/>
+<text x="66" y="300.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">100</text>
+<rect x="132" y="262" width="92" height="58" rx="3" fill="rgba(38,166,154,0.22)"/>
+<text x="178" y="300.4" font-size="26" font-weight="600" fill="#e8eaf0" text-anchor="middle" style="font-variant-numeric:tabular-nums">150</text>
+<line x1="122" x2="122" y1="78" y2="318" stroke="#26a69a" stroke-width="2"/>
+<rect x="116" y="167" width="12" height="62" fill="#26a69a"/>
+<text x="340" y="364" font-size="15" fill="#787b86" text-anchor="end">גרף להמחשה, לא נתוני שוק אמיתיים</text>
+</svg>
