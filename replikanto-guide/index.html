@@ -107,7 +107,7 @@
     </script>
 
     <!-- Meta Pixel מנוהל כעת דרך שכבת המדידה המרכזית (src/lib/analytics) ונטען רק לאחר הסכמה -->
-    <script type="module" crossorigin src="/assets/index-B70v_juw.js"></script>
+    <script type="module" crossorigin src="/assets/index-Cnz-YL-H.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-CxPRWd2E.js">
     <link rel="modulepreload" crossorigin href="/assets/query-vendor-DWXtEBRA.js">
     <link rel="modulepreload" crossorigin href="/assets/supabase-vendor-Dps9xJIU.js">
@@ -115,18 +115,18 @@
     <meta data-rh="true" property="og:url" content="https://antartrade.co.il/replikanto-guide">
     <link data-rh="true" rel="canonical" href="https://antartrade.co.il/replikanto-guide">
     <script data-rh="true" type="application/ld+json">[{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"אני סוחר עם חשבון Tradovate והפקודות שלי \"קופאות\" או לא מועתקות. למה?","acceptedAnswer":{"@type":"Answer","text":"זו בעיה נפוצה מאוד. לטראדובייט (Tradovate) יש מגבלת API מחמירה של 5,000 בקשות בשעה (כ-80 בדקה). אם תזיזו את הסטופ שלכם מספר פעמים, או שתעבדו עם סטופ נגרר (Trailing Stop) על הרבה חשבונות יחד, תגיעו למגבלה והפקודות שלכם יקפאו (Rate Limit Exceeded). הפתרון של רפליקנטו: השתמשו בפיצ'ר Copy Market Orders (Executions) only (מסומן באייקון של יהלום בעמודת החשבונות). מצב זה מעתיק לחשבונות העוקבים אך ורק ביצועים בפועל (כניסות שוק) ולא את כל פקודות הלימיט והשינויים, מה שמפחית משמעותית את כמות הפניות לשרת של טראדובייט ומונע קפיאה."}},{"@type":"Question","name":"עשיתי \"Rollover\" (גלגול חוזה), ועכשיו העסקאות לא מועתקות. למה זה קורה?","acceptedAnswer":{"@type":"Answer","text":"אם אתם סוחרים מ-TradingView דרך חשבונות Tradovate, ומשתמשים ב-NinjaTrader כדי להריץ את הרפליקנטו, שימו לב להבדל בגלגול החוזים: נינג'ה טריידר דורשת לעבור לחוזה החדש לפי תאריך קבוע, בעוד טראדובייט (ו-TradingView) מעבירה את החוזה לפי נפח מסחר (Volume). אם גלגלתם את החוזה בנינג'ה טריידר (למשל מ-09-25 ל-12-25) בעוד TradingView עדיין משדרת על החוזה הישן, רפליקנטו לא תזהה את הנכס והעתקה תיכשל. הכלל: תמיד חכו ש-Tradovate/TradingView יעברו לחוזה החדש (לפי הנפח), ורק אז אשרו את הגלגול (Rollover) ב-Database Management של NinjaTrader. הקפידו ששם הנכס ייראה זהה לחלוטין בשתי המערכות."}},{"@type":"Question","name":"חלק מהחשבונות שלי סיימו את היום עם רווח (PnL) שונה מחשבון המקור. הגיוני?","acceptedAnswer":{"@type":"Answer","text":"כן. הפרשי PnL בין חשבונות קורים בגלל סליפאג' (Slippage) או זמני ביצוע שונים של הברוקר. אם סחרתם בזמן הודעה כלכלית מהירה, החשבון העוקב עלול להיכנס לעסקה בהפרש של חלקיקי שנייה ולהשיג מחיר טיפה שונה מהחשבון המוביל. כמו כן, ערבוב בין חשבון סימולציה לחשבונות לייב/פרופ ייצור הבדלים גדולים, כי מערכת הסימולציה מאשרת פקודות בצורה אידיאלית שלא תמיד קיימת בשוק האמיתי."}},{"@type":"Question","name":"מדוע חלק מהחשבונות העוקבים שלי סומנו בצהוב או באדום?","acceptedAnswer":{"@type":"Answer","text":"מערכת הצבעים של רפליקנטו מזהה תקלות סנכרון: צהוב (Out of Sync) – החשבון העוקב \"יצא מסנכרון\", למשל הוא מחזיק בפוזיציה בזמן שהחשבון המוביל ריק. מומלץ ללחוץ על Flatten כדי לסגור אותו לאלתר ולסנכרן מחדש. אדום (Disarmed) – החשבון \"פורק מנשקו\" על ידי מערכת ה-Follower Guard כדי להגן עליכם. הוא לא יקבל יותר עסקאות עד שתפתרו את הבעיה ותלחצו עליו מחדש (Rearm) כדי להפוך אותו לירוק."}},{"@type":"Question","name":"איך לחבר את Replikanto ולסחור ישירות מ-TradingView?","acceptedAnswer":{"@type":"Answer","text":"כדי לסחור ב-TradingView (בדרך כלל דרך חשבונות Tradovate) ולשכפל את העסקאות לשאר החשבונות שלכם באמצעות Replikanto, יש לעבוד בשיטה הבאה: הכלל הבסיסי – נינג'ה טריידר חייבת להישאר פתוחה. רפליקנטו היא תוסף (Add-on) של פלטפורמת NinjaTrader, לכן אתם חייבים לפתוח את NinjaTrader במחשב, להשאיר אותה פועלת ברקע, ולהגדיר בתוך רפליקנטו את החשבון ה\"מוביל\" (Leader). החשבון שמוגדר כ-Leader בנינג'ה הוא בדיוק החשבון שעליו עליכם לבצע את העסקאות בתוך TradingView."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"דף הבית","item":"https://antartrade.co.il/"},{"@type":"ListItem","position":2,"name":"האקדמיה","item":"https://antartrade.co.il/academy"},{"@type":"ListItem","position":3,"name":"מדריך Replikanto","item":"https://antartrade.co.il/replikanto-guide"}]}]</script>
-    <link rel="modulepreload" crossorigin href="/assets/ReplikantoGuideNew-6DZv28Zw.js">
-    <link rel="modulepreload" crossorigin href="/assets/partnerLinks-BV2f-Qkp.js">
+    <link rel="modulepreload" crossorigin href="/assets/ReplikantoGuideNew-DjbuF7Rg.js">
+    <link rel="modulepreload" crossorigin href="/assets/partnerLinks-BGn-6TbC.js">
     <link rel="modulepreload" crossorigin href="/assets/deepcharts-OVHrVipP.js">
     <link rel="modulepreload" crossorigin href="/assets/icons-BBI3XGqX.js">
-    <link rel="modulepreload" crossorigin href="/assets/kit-DdszgsB8.js">
-    <link rel="modulepreload" crossorigin href="/assets/SEOHead-BNKtMQ5L.js">
+    <link rel="modulepreload" crossorigin href="/assets/kit-DPP_u8oz.js">
+    <link rel="modulepreload" crossorigin href="/assets/SEOHead-BTXAB1Qg.js">
     <link rel="modulepreload" crossorigin href="/assets/Slots-DSHX1uX_.js">
-    <link rel="modulepreload" crossorigin href="/assets/usePriceText-BPZy5ZwN.js">
-    <link rel="modulepreload" crossorigin href="/assets/useToolPromotion-FISLkEkA.js">
-    <link rel="modulepreload" crossorigin href="/assets/useMonitorCheck-BGeTSRzW.js">
-    <link rel="modulepreload" crossorigin href="/assets/tool-pricing-DutqhqnW.js">
-    <link rel="modulepreload" crossorigin href="/assets/toolPricingFormat-Dp3Xt4On.js">
+    <link rel="modulepreload" crossorigin href="/assets/usePriceText-Dp7Xsflu.js">
+    <link rel="modulepreload" crossorigin href="/assets/useToolPromotion-DflvA9rJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/useMonitorCheck-_0qvnStc.js">
+    <link rel="modulepreload" crossorigin href="/assets/tool-pricing-DaKTj9O1.js">
+    <link rel="modulepreload" crossorigin href="/assets/toolPricingFormat-B3_grbJ1.js">
     <link rel="preload" as="style" crossorigin href="/assets/firm-new-BS7v2L2J.css">
     <link rel="preload" as="style" crossorigin href="/assets/promotions-new-DIBa8Ok7.css">
     <link rel="preload" as="style" crossorigin href="/assets/index-UGsUyJRq.css">
