@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Microsoft Clarity מנוהל דרך שכבת המדידה המרכזית (src/lib/analytics/clarity.ts) ונטען רק לאחר הסכמה -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" sizes="any" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>איך משתמשים בנינג'ה טריידר (NinjaTrader 8): מדריך עם צילומי מסך | AntarTrade</title>
+    <meta data-rh="true" name="description" content="איך עובדים עם נינג'ה טריידר 8, צעד אחר צעד בעברית: חיבור החשבון, פתיחת גרף, אינדיקטורים, קנייה ומכירה מהגרף עם Chart Trader, ואסטרטגיית ATM שמציבה סטופ ויעד לבד.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta data-rh="true" property="og:title" content="איך משתמשים בנינג׳ה טריידר 8: מדריך עם צילומי מסך | NinjaTrader">
+    <meta data-rh="true" property="og:description" content="איך עובדים עם נינג'ה טריידר 8, צעד אחר צעד בעברית: חיבור החשבון, פתיחת גרף, אינדיקטורים, קנייה ומכירה מהגרף עם Chart Trader, ואסטרטגיית ATM שמציבה סטופ ויעד לבד.">
+    <meta data-rh="true" property="og:image" content="https://antartrade.co.il/images/blog/covers/ninjatrader-8-tutorial.webp">
+    
+    
+    <meta data-rh="true" property="og:image:alt" content="איך משתמשים בנינג'ה טריידר? מדריך עם צילומי מסך, צעד אחר צעד">
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:site_name" content="AntarTrade" />
+    <meta data-rh="true" property="og:locale" content="he_IL" />
+
+    <!-- Twitter Cards Meta Tags -->
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:title" content="איך משתמשים בנינג׳ה טריידר 8: מדריך עם צילומי מסך | NinjaTrader">
+    <meta data-rh="true" name="twitter:description" content="איך עובדים עם נינג'ה טריידר 8, צעד אחר צעד בעברית: חיבור החשבון, פתיחת גרף, אינדיקטורים, קנייה ומכירה מהגרף עם Chart Trader, ואסטרטגיית ATM שמציבה סטופ ויעד לבד.">
+    <meta data-rh="true" name="twitter:image" content="https://antartrade.co.il/images/blog/covers/ninjatrader-8-tutorial.webp">
+    <meta data-rh="true" name="twitter:image:alt" content="איך משתמשים בנינג'ה טריידר? מדריך עם צילומי מסך, צעד אחר צעד">
+
+    <!-- Additional Meta Tags -->
+    <meta name="author" content="AntarTrade" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
+    <link rel="dns-prefetch" href="https://img.youtube.com" />
+    <link rel="dns-prefetch" href="https://www.youtube.com" />
+    <!-- Heebo is only the fallback behind Fb Reforma (and swaps in anyway), so it loads without holding up the first paint -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <!-- the design's own font (base.css), fetched with the page instead of after the code runs -->
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Medium.woff2" crossorigin />
+    <!-- Critical inline CSS for instant LCP paint of hero H1 (replaced by React on hydration).
+         It draws the new homepage hero's first frame (dark ground, the same title in the same place), so the page doesn't flash another design. -->
+    <style>
+      html,body{margin:0;padding:0;background:#12161f;font-family:"Fb Reforma",Heebo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+      #root{min-height:100vh}
+      .lcp-hero{position:relative;min-height:100vh;box-sizing:border-box;background:#12161f;padding:92px 16px 64px;text-align:right;direction:rtl;overflow:hidden}
+      .lcp-hero-inner{width:min(1171px,100%);margin:0 auto}
+      .lcp-hero h1{margin:0;font-weight:400;max-width:310px;background:linear-gradient(90deg,#61b1f2 0%,#fff 78.365%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+      .lcp-hero h1 .lcp-line{display:block;font-size:44px;line-height:1.05}
+      .lcp-hero h1 .lcp-sub{font-size:28px;line-height:1.3;margin-top:6px}
+      @media(min-width:761px){.lcp-hero{padding-top:92px}.lcp-hero h1{max-width:560px}.lcp-hero h1 .lcp-line{font-size:74px;line-height:.92}.lcp-hero h1 .lcp-sub{font-size:44px;line-height:1.1;margin-top:14px}}
+      html.no-lcp-hero .lcp-hero{display:none}
+    </style>
+    <script>
+      (function(){
+        var p = location.pathname;
+        if (p !== '/' && p !== '/index.html') {
+          document.documentElement.classList.add('no-lcp-hero');
+        }
+        // a foreign address with no prerendered file of its own (a 404, a page not translated yet) gets
+        // this Hebrew file: it reads left to right, without the Hebrew homepage title, from the first paint.
+        // The languages are FOREIGN_LOCALES in src/i18n/config.ts (the i18n test keeps them equal).
+        var foreign = p.match(/^\/(en)(\/|$)/);
+        if (foreign && document.documentElement.lang === 'he') {
+          document.documentElement.lang = foreign[1];
+          document.documentElement.dir = 'ltr';
+          document.title = 'AntarTrade';
+        }
+      })();
+    </script>
+    <!-- Stale-deploy recovery: if hashed JS chunks referenced by a cached index.html
+         are gone (404 / "Importing a module script failed"), reload once bypassing cache. -->
+    <script>
+      (function(){
+        var KEY = '__chunk_reload_at';
+        function reloadOnce(){
+          try {
+            var last = Number(sessionStorage.getItem(KEY) || 0);
+            if (Date.now() - last < 20000) return; // avoid reload loops
+            sessionStorage.setItem(KEY, String(Date.now()));
+          } catch(e){}
+          var u = location.pathname + (location.search ? location.search + '&' : '?') + '_r=' + Date.now() + location.hash;
+          location.replace(u);
+        }
+        // Resource-level failures (module script / preload) bubble only in capture phase
+        window.addEventListener('error', function(e){
+          var t = e && e.target;
+          if (t && t !== window && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { reloadOnce(); return; }
+          var m = e && e.message;
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        }, true);
+        window.addEventListener('unhandledrejection', function(e){
+          var m = e && e.reason && (e.reason.message || String(e.reason));
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        });
+      })();
+    </script>
+
+    <!-- Meta Pixel מנוהל כעת דרך שכבת המדידה המרכזית (src/lib/analytics) ונטען רק לאחר הסכמה -->
+    <script type="module" crossorigin src="/assets/index-B70v_juw.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-CxPRWd2E.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-vendor-DWXtEBRA.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-vendor-Dps9xJIU.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-UGsUyJRq.css">
+    <meta data-rh="true" property="og:url" content="https://antartrade.co.il/blog/ninjatrader-8-tutorial">
+    <link data-rh="true" rel="canonical" href="https://antartrade.co.il/blog/ninjatrader-8-tutorial">
+    <script data-rh="true" type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"איך משתמשים בנינג'ה טריידר (NinjaTrader 8): מדריך עם צילומי מסך","description":"איך עובדים עם נינג'ה טריידר 8, צעד אחר צעד בעברית: חיבור החשבון, פתיחת גרף, אינדיקטורים, קנייה ומכירה מהגרף עם Chart Trader, ואסטרטגיית ATM שמציבה סטופ ויעד לבד.","dateModified":"2026-12-01","inLanguage":"he","author":{"@type":"Person","name":"נועם ענתר","alternateName":"Noam Antar","url":"https://antartrade.co.il/about","image":"https://antartrade.co.il/lovable-uploads/noam-about-professional.webp","jobTitle":"סוחר חוזים עתידיים ומייסד AntarTrade","sameAs":["https://youtube.com/@noamantar","https://www.instagram.com/antar.trade/"]},"publisher":{"@type":"Organization","name":"AntarTrade"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"איך מחברים חשבון של חברת מימון לנינג'ה טריידר?","acceptedAnswer":{"@type":"Answer","text":"ב-Control Center לוחצים Connections ואז Configure. ברשימת Available לוחצים פעמיים על סוג החיבור, מקלידים את שם המשתמש והסיסמה שקיבלתם מחברת המימון, ולוחצים Apply ו-OK. אחר כך מתחברים מהתפריט Connections."}},{"@type":"Question","name":"למה נינג'ה טריידר לא מתחברת לחשבון שלי?","acceptedAnswer":{"@type":"Answer","text":"בדקו ב-Tools ואז Options, בלשונית General, שהתיבה Multi-provider מסומנת, ונסו להתחבר שוב. נקודה ירוקה בתחתית ה-Control Center אומרת שאתם מחוברים."}},{"@type":"Question","name":"מה זה ATM בנינג'ה טריידר?","acceptedAnswer":{"@type":"Answer","text":"ATM Strategy היא תבנית שקובעת מראש כמה חוזים, ובאיזה מרחק יהיו הסטופ והיעד. כשהעסקה מתבצעת, התוכנה מציבה את הסטופ ואת היעד לבד."}},{"@type":"Question","name":"כמה טיקים יש בנקודה של NQ?","acceptedAnswer":{"@type":"Answer","text":"ארבעה. ב-NQ כל נקודה שווה 20 דולר לחוזה, ולכן טיק אחד שווה 5 דולר."}},{"@type":"Question","name":"איך שומרים את סידור הגרפים בנינג'ה טריידר?","acceptedAnswer":{"@type":"Answer","text":"יוצאים מהתוכנה דרך ה-X של ה-Control Center ובוחרים Save. אם סוגרים קודם את הגרף עצמו, הסידור שלו לא נשמר."}}]}]</script>
+    <link rel="modulepreload" crossorigin href="/assets/ArticleNew-DaX-ltuM.js">
+    <link rel="modulepreload" crossorigin href="/assets/SEOHead-BNKtMQ5L.js">
+    <link rel="modulepreload" crossorigin href="/assets/author-Dub_Mg-y.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-ia4OIWqe.js">
+    <link rel="modulepreload" crossorigin href="/assets/dd-07-result.jpg.asset-DYSmImIn.js">
+    <link rel="modulepreload" crossorigin href="/assets/AtasDownloads-CoQtAOlL.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAuth-Pd7d4a4z.js">
+    <link rel="modulepreload" crossorigin href="/assets/partnerLinks-BV2f-Qkp.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-BBI3XGqX.js">
+    <link rel="modulepreload" crossorigin href="/assets/kit-DdszgsB8.js">
+    <link rel="modulepreload" crossorigin href="/assets/Slots-DSHX1uX_.js">
+    <link rel="modulepreload" crossorigin href="/assets/translations-iryKqnLo.js">
+    <link rel="modulepreload" crossorigin href="/assets/guideLive-BBe_I0J5.js">
+    <link rel="modulepreload" crossorigin href="/assets/useApexNewData-CsJdj8k-.js">
+    <link rel="modulepreload" crossorigin href="/assets/build-CM3_l_R7.js">
+    <link rel="modulepreload" crossorigin href="/assets/products-DuYxStGW.js">
+    <link rel="modulepreload" crossorigin href="/assets/firmUpdates-BNAJPvyL.js">
+    <link rel="modulepreload" crossorigin href="/assets/trackSummaryRegistry-DFWfjtmn.js">
+    <link rel="modulepreload" crossorigin href="/assets/takeprofit-rules-C_xgLSMd.js">
+    <link rel="modulepreload" crossorigin href="/assets/format-c1camgI6.js">
+    <link rel="modulepreload" crossorigin href="/assets/dialog-9MDoazdD.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-BjnoMn7i.js">
+    <link rel="modulepreload" crossorigin href="/assets/switch-Co-jSMNb.js">
+    <link rel="modulepreload" crossorigin href="/assets/button-DOPLqyzx.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-DGwdi-gr.js">
+    <link rel="modulepreload" crossorigin href="/assets/tabs-BoQUpoDJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DwAk16DW.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DSjpOg5O.js">
+    <link rel="modulepreload" crossorigin href="/assets/fill-DXhH1QaB.js">
+    <link rel="preload" as="style" crossorigin href="/assets/firm-new-BS7v2L2J.css">
+    <link rel="preload" as="style" crossorigin href="/assets/article-new-4imfl-xH.css">
+    <link rel="preload" as="style" crossorigin href="/assets/promotions-new-DIBa8Ok7.css">
+    <link rel="preload" as="style" crossorigin href="/assets/index-UGsUyJRq.css">
+    <link rel="preload" as="style" crossorigin href="/assets/kit-BNjEfg9i.css">
+  </head>
+  <body>
+    <noscript>
+      <div
+        style="max-width:900px;margin:0 auto;padding:40px 20px;font-family:Heebo,sans-serif;direction:rtl;text-align:right;"
+      >
+        <p><strong>AntarTrade – השוואת חברות מימון ונוסטרו לסוחרים 2026</strong></p>
+        <p>
+          אתר ההשוואות המוביל בישראל לחברות מימון לסוחרים 2026 – ניתוחים אישיים, קודי הנחה בלעדיים ותוכן מקצועי מאת נועם
+          ענתר.
+        </p>
+        <p><strong>השוואת חברות ומבצעים</strong></p>
+        <ul>
+          <li>
+            <a href="/comparison">השוואת חברות מימון ונוסטרו</a> – מחירים, חוקים ותנאי משיכה של כל החברות בטבלה אחת.
+          </li>
+          <li><a href="/promotions">מבצעים וקודי הנחה</a> – כל המבצעים הפעילים וקוד ההנחה ANTAR.</li>
+          <li><a href="/matching-quiz">שאלון התאמה</a> – איזו חברת מימון מתאימה לך.</li>
+          <li><a href="/comparison/head-to-head">דו-קרב חברות</a> – שתי חברות ראש בראש.</li>
+        </ul>
+        <p><strong>חברות מימון</strong></p>
+        <ul>
+          <li><a href="/take-profit">טייק פרופיט (TakeProfit Trader)</a> – סקירה, חוקים, משיכות וקוד הנחה.</li>
+          <li><a href="/lucid">לוסיד טריידינג (Lucid Trading)</a> – סקירה, מסלולים, חוקים וקוד הנחה.</li>
+          <li><a href="/apex">אפקס (Apex Trader Funding)</a> – סקירה, חוקים וקוד הנחה.</li>
+          <li><a href="/top-step">טופסטפ (TopStep)</a> – סקירה, חשבונות, חוקים ומשיכות.</li>
+          <li><a href="/bulenox">בולנוקס (Bulenox)</a> – סקירה, חשבונות, חוקים וקוד הנחה.</li>
+          <li><a href="/funded-next">פאנדד נקסט (FundedNext Futures)</a> – סקירה, חשבונות, חוקים ומבצעים.</li>
+          <li><a href="/ftmo">FTMO Futures</a> – סקירה, חוקים, מחירים ומשיכות.</li>
+        </ul>
+        <p><strong>האקדמיה</strong></p>
+        <ul>
+          <li><a href="/academy">האקדמיה של AntarTrade</a> – קורסים, סרטונים, מאמרים וכלים למסחר בעברית.</li>
+          <li><a href="/blog/tik-nostro">מה זה תיק נוסטרו</a> – המדריך המלא לסחור על הון של חברות מימון.</li>
+          <li><a href="/blog">מאמרים ומדריכים</a></li>
+          <li><a href="/calculators">מחשבונים לסוחרים</a></li>
+          <li><a href="/academy/glossary">מילון מושגים</a></li>
+          <li><a href="/economic-calendar">יומן הודעות כלכליות</a></li>
+          <li><a href="/courses">קורסים</a></li>
+        </ul>
+        <p><strong>פלטפורמות וכלים</strong></p>
+        <ul>
+          <li><a href="/platforms">כל הפלטפורמות והכלים</a></li>
+          <li><a href="/ninjatrader-guide">NinjaTrader</a></li>
+          <li><a href="/atas-guide">ATAS</a></li>
+          <li><a href="/bookmap-guide">Bookmap</a></li>
+          <li><a href="/tradezella-guide">TradeZella</a></li>
+        </ul>
+        <p><strong>מידע נוסף</strong></p>
+        <ul>
+          <li><a href="/about">אודות נועם ענתר</a></li>
+          <li><a href="/faq">שאלות ותשובות</a></li>
+          <li><a href="/contact">צור קשר</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <div id="root">
+      <style>html:has(.pr-body),body:has(.pr-body){background:#12161f;overflow-x:hidden}.pr-body{max-width:860px;margin:0 auto;padding:120px 20px 64px;box-sizing:border-box;color:#e8eef5;line-height:1.7;font-size:18px;direction:rtl;text-align:right;overflow-wrap:anywhere}.pr-body h1,.pr-body h2,.pr-body h3{color:inherit}.pr-body h1{font-size:40px;line-height:1.15;margin:16px 0}.pr-body h2{font-size:28px;margin:40px 0 12px}.pr-body h3{font-size:21px;margin:24px 0 8px}.pr-body a{color:#7dc6ff}.pr-body img{max-width:100%;height:auto}.pr-body table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}.pr-body td,.pr-body th{border:1px solid #33415a;padding:6px 10px}.pr-body nav{font-size:15px;color:#9fb0c6}.pr-body dt{font-weight:700;margin-top:16px}.pr-body dd{margin:4px 0 0}</style><article class="pr-body"><nav aria-label="פירורי לחם"><a href="/">דף הבית</a> / <a href="/blog">בלוג</a> / איך משתמשים בנינג'ה טריידר (NinjaTrader 8): מדריך עם צילומי מסך</nav><h1>איך משתמשים בנינג'ה טריידר (NinjaTrader 8): מדריך עם צילומי מסך</h1><p>נכתב על ידי <a href="/about">נועם ענתר</a>, סוחר חוזים עתידיים ומייסד AntarTrade</p>
+<p class="xlink">מחפשים את קישור ההורדה ואת הכלים המתקדמים של התוכנה? <a href="/ninjatrader-guide" data-link="ninjatrader-guide">לדף NinjaTrader המלא</a></p>
+
+<div class="video" data-embed="youtube"><iframe src="https://www.youtube-nocookie.com/embed/VjazxGkUN0Y" title="מדריך NinjaTrader 8 (נינג'ה טריידר) בעברית: נועם ענתר" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<p class="lead"><span class="en">NinjaTrader 8</span> (נינג'ה טריידר) היא תוכנת המסחר שהרבה סוחרים בחוזים עתידיים ובחברות מימון עובדים איתה. המדריך הזה הוא הגרסה הכתובה של סרטון ההדרכה שלי: איך מחברים את החשבון, פותחים גרף, מוסיפים אינדיקטורים, קונים ומוכרים ישירות מהגרף, ובונים אסטרטגיית <span class="en">ATM</span> שמציבה סטופ ויעד לבד. בכל צילום מסך סימנתי בכחול איפה לוחצים.</p>
+
+<div class="box"><strong>לפני שמתחילים, בקצרה</strong>
+  <ul>
+    <li>המדריך מתחיל אחרי שהתוכנה כבר מותקנת. את קישור ההורדה תמצאו ב<a href="/ninjatrader-guide" data-link="ninjatrader-guide">דף NinjaTrader</a>.</li>
+    <li>כל העסקאות בסרטון ובצילומים נעשו בחשבון הסימולציה <span class="en">Sim101</span>, והמספרים בהן להמחשה בלבד.</li>
+    <li>הסרטון צולם בנובמבר 2024, ולכן רואים בו את החוזה <span class="en">NQ 12-24</span>. בגרסה שלכם ייתכנו הבדלים קטנים במסכים.</li>
+  </ul>
+</div>
+
+<ol class="toc">
+  <li><strong>מחברים את החשבון</strong></li>
+  <li><strong>פותחים גרף</strong></li>
+  <li><strong>מוסיפים אינדיקטורים</strong></li>
+  <li><strong>קנייה ומכירה מהגרף: Chart Trader</strong></li>
+  <li><strong>אסטרטגיית ATM: סטופ ויעד אוטומטיים</strong></li>
+  <li><strong>מעקב אחרי החשבון, ואיך יוצאים נכון מהתוכנה</strong></li>
+</ol>
+
+<!-- ============ PART 1 ============ -->
+<h2>חלק 1: מחברים את החשבון</h2>
+
+<h3><span class="n">1</span>Control Center ו-Connections</h3>
+<p>אחרי ההתקנה נפתח החלון הראשי של התוכנה, ה-<span class="en">Control Center</span>. ממנו עושים כמעט הכול. כדי לחבר חשבון לוחצים למעלה על <span class="en">Connections</span>, ואז על <span class="en">Configure</span> בתחתית התפריט.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/01-connections-configure.webp" alt="ה-Control Center של NinjaTrader עם התפריט Connections פתוח ו-Configure מסומן" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>מוסיפים חיבור ומקלידים את פרטי הכניסה</h3>
+<p>ברשימה <span class="en">Available</span> לוחצים פעמיים על <span class="en">NinjaTrader</span>, והחיבור עובר לרשימת <span class="en">Configured</span>. בצד ימין מקלידים את שם המשתמש והסיסמה שקיבלתם מחברת המימון (בסרטון זה היה חשבון של <span class="en">Apex</span>), ולוחצים <span class="en">Apply</span> ואז <span class="en">OK</span>. החיבור יופיע מעכשיו בתפריט <span class="en">Connections</span>, ומספיק ללחוץ עליו כדי להתחבר.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/02-connection-login.webp" alt="חלון Connections ב-NinjaTrader: NinjaTrader מסומן ברשימת Available, ושדות שם המשתמש והסיסמה מסומנים" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>לא מצליחים להתחבר? מסמנים Multi-provider</h3>
+<p>נכנסים ל-<span class="en">Tools</span>, ואז <span class="en">Options</span>. בלשונית <span class="en">General</span> מוודאים שהתיבה <span class="en">Multi-provider</span> מסומנת, ולוחצים <span class="en">OK</span>. אחרי זה מתחברים שוב מ-<span class="en">Connections</span>.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/03-multi-provider.webp" alt="חלון Options של NinjaTrader עם התיבה Multi-provider מסומנת" loading="lazy" /></figure>
+
+<h3><span class="n">4</span>נקודה ירוקה: אתם מחוברים</h3>
+<p>בפינה השמאלית התחתונה של ה-<span class="en">Control Center</span> יש נקודה. ירוקה פירושה שאתם מחוברים, צהובה שהחיבור עוד בתהליך, ואדומה או אפורה שאתם לא מחוברים. בלשונית <span class="en">Accounts</span> תראו את החשבונות שלכם ואת הסכום בכל אחד. בהתחלה יהיו שם שניים: חשבון הסימולציה <span class="en">Sim101</span> וחשבון המבחן שלכם.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/04-accounts-connected.webp" alt="לשונית Accounts ב-Control Center עם רשימת החשבונות (מספרי החשבונות מטושטשים) והנקודה הירוקה מסומנת" loading="lazy" /></figure>
+
+<!-- ============ PART 2 ============ -->
+<h2>חלק 2: פותחים גרף</h2>
+
+<h3><span class="n">1</span>New ואז Chart</h3>
+<p>ב-<span class="en">Control Center</span> לוחצים על <span class="en">New</span>, ובוחרים <span class="en">Chart</span>.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/05-new-chart.webp" alt="התפריט New ב-NinjaTrader עם האפשרות Chart מסומנת" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>בוחרים חוזה וטווח זמן</h3>
+<p>בחלון <span class="en">Data Series</span> בוחרים למעלה את החוזה ב-<span class="en">Instrument</span>. אני סוחר ב-<span class="en">NQ</span>, החוזה העתידי על הנאסד"ק. אחר כך בוחרים את טווח הזמן של כל נר: ב-<span class="en">Type</span> בוחרים <span class="en">Minute</span>, וב-<span class="en">Value</span> מקלידים 5, כדי שכל נר יהיה חמש דקות. לוחצים <span class="en">OK</span>, והגרף נפתח.</p>
+<p>שימו לב: לחוזה עתידי יש תאריך פקיעה (בסרטון זה <span class="en">NQ 12-24</span>, חוזה דצמבר 2024). כשהחוזה מתחלף, צריך לבחור בגרף את החוזה הבא.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/06-data-series.webp" alt="חלון Data Series ב-NinjaTrader עם השדה Instrument והשדות Type ו-Value מסומנים" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>מחליפים טווח זמן מהגרף</h3>
+<p>לא צריך לפתוח גרף חדש בשביל טווח זמן אחר. בסרגל העליון של הגרף לוחצים על טווח הזמן, ובוחרים מהרשימה: דקה, 5, 15, יום, שבוע ועוד.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/07-timeframe.webp" alt="גרף NQ ב-NinjaTrader עם בחירת טווח הזמן פתוחה בסרגל העליון" loading="lazy" /></figure>
+
+<h3><span class="n">4</span>מסתדרים עם הגרף</h3>
+<ul>
+  <li><strong>קו מחיר וזמן (Crosshair):</strong> בסרגל העליון לוחצים על סימן הצלב ובוחרים <span class="en">Local</span>. ככה רואים את המחיר והשעה בכל נקודה שהעכבר נמצא בה.</li>
+  <li><strong>הזזה והגדלה:</strong> גוררים את ציר המחירים (מימין) או את ציר השעות (למטה) כדי למתוח או לכווץ את הגרף. עם <span class="en">Ctrl</span> ועכבר אפשר להזיז את הגרף עצמו.</li>
+  <li><strong>להחזיר הכול למקום:</strong> לוחצים על <span class="en">F</span> מעל ציר המחירים, והגרף מסתדר מחדש.</li>
+</ul>
+
+<!-- ============ PART 3 ============ -->
+<h2>חלק 3: מוסיפים אינדיקטורים</h2>
+
+<h3><span class="n">1</span>מקש ימני ואז Indicators</h3>
+<p>לוחצים מקש ימני על הגרף ובוחרים <span class="en">Indicators</span>. ברשימה <span class="en">Available</span> מחפשים את האינדיקטור, מסמנים אותו ולוחצים <span class="en">add</span>. כשסיימתם להוסיף, לוחצים <span class="en">Apply</span> ואז <span class="en">OK</span>.</p>
+<p>אלה האינדיקטורים שאני אוהב, ואתם כמובן יכולים לבחור אחרים:</p>
+<ul>
+  <li><strong>Bar timer:</strong> כמה זמן נשאר עד סוף הנר.</li>
+  <li><strong>Fibonacci pivots:</strong> רמות פיבוט יומיות.</li>
+  <li><strong>MACD</strong>, בחלון נפרד מתחת לגרף.</li>
+  <li><strong>Net change display:</strong> השינוי באחוזים מתחילת היום.</li>
+  <li><strong>Price line:</strong> קו שמראה איפה המחיר עומד עכשיו ביחס לגרף.</li>
+</ul>
+<figure><img src="/images/blog/ninjatrader-tutorial/09-indicators.webp" alt="חלון Indicators ב-NinjaTrader עם Bar timer מסומן ברשימה והכפתור add מסומן" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>מה רואים על הגרף</h3>
+<p>למעלה מימין מופיע השינוי באחוזים מתחילת היום. למטה רואים כמה זמן נשאר לנר. הקו <span class="en">PP</span> הוא נקודת הפיבוט, ומעליו ומתחתיו יש רמות <span class="en">R1</span>–<span class="en">R3</span> ו-<span class="en">S1</span>–<span class="en">S3</span>. אפשר להתייחס אליהן כאל רמות תמיכה והתנגדות.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/10-indicators-on-chart.webp" alt="גרף NQ עם האינדיקטורים: השינוי באחוזים, הזמן שנשאר לנר וקו ה-PP מסומנים" loading="lazy" /></figure>
+
+<!-- ============ PART 4 ============ -->
+<h2>חלק 4: קנייה ומכירה מהגרף: Chart Trader</h2>
+
+<h3><span class="n">1</span>פותחים את Chart Trader</h3>
+<p>בסרגל העליון של הגרף לוחצים על הכפתור של <span class="en">Chart Trader</span> ובוחרים <span class="en">Chart Trader</span>. בצד ימין של הגרף נפתח חלון הפקודות:</p>
+<ul>
+  <li><strong>Buy Mkt / Sell Mkt:</strong> קנייה או מכירה מיידית במחיר השוק.</li>
+  <li><strong>Buy Bid / Sell Ask:</strong> פקודת לימיט במחיר הביד (בקנייה) או באסק (במכירה). אני בדרך כלל מעדיף אותן על פני פקודת מרקט.</li>
+  <li><strong>Close:</strong> סוגר מיד את כל הפוזיציות ואת כל הפקודות בגרף.</li>
+  <li><strong>Rev:</strong> הופך את הפוזיציה, למשל מלונג לשורט. אני לא ממליץ להשתמש בו.</li>
+  <li><strong>Account:</strong> באיזה חשבון סוחרים. בדקו את זה תמיד לפני עסקה.</li>
+  <li><strong>Order qty:</strong> כמה חוזים.</li>
+  <li><strong>ATM Strategy:</strong> אסטרטגיה שמציבה סטופ ויעד לבד (חלק 5).</li>
+</ul>
+<figure><img src="/images/blog/ninjatrader-tutorial/08-chart-trader.webp" alt="חלון Chart Trader בצד ימין של הגרף ב-NinjaTrader, מסומן" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>נכנסים לעסקה ורואים את המצב</h3>
+<p>אחרי קנייה הפוזיציה מסומנת בירוק, גם בחלון וגם על הגרף: זה אומר שאתם בלונג. מתחת מופיע הרווח או ההפסד הפתוח. בהתחלה הוא מוצג בנקודות, ולחיצה עליו מחליפה לדולרים. ב-<span class="en">NQ</span> כל נקודה שווה 20 דולר לחוזה.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/11-buy-position.webp" alt="Chart Trader אחרי קנייה: הכפתור Buy Mkt, הפוזיציה בירוק והרווח וההפסד הפתוח מסומנים" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>מציבים יעד וסטופ במקש ימני</h3>
+<p>מצביעים על המחיר שבו אתם רוצים את היעד, לוחצים מקש ימני ובוחרים <span class="en">Sell Limit</span>. לסטופ מצביעים על המחיר שלו, מקש ימני, ובוחרים <span class="en">Sell Stop Market</span>. לסטופ עדיף פקודת מרקט, כדי שהוא ייצא גם בתנועה מהירה.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/12-right-click-orders.webp" alt="תפריט המקש הימני על הגרף ב-NinjaTrader עם Sell Limit מסומן" loading="lazy" /></figure>
+<p>היעד והסטופ מופיעים על הגרף כקווים. כדי להזיז אחד מהם לוחצים עליו פעם אחת (לחיצה קצרה), מזיזים את העכבר למחיר החדש, ולוחצים שוב. כדי לבטל פקודה לוחצים על ה-<span class="en">X</span> שבקצה הקו. <span class="en">Close</span> בחלון הפקודות סוגר הכול באותה שנייה.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/13-target-stop.webp" alt="יעד Sell LMT וסטופ Sell STP על הגרף, עם כפתור הביטול X מסומן" loading="lazy" /></figure>
+
+<h3><span class="n">4</span>שורט, וכמה חוזים בכל פקודה</h3>
+<p>בשורט הכול הפוך: מוכרים (<span class="en">Sell Mkt</span>, או <span class="en">Sell Ask</span> כמו שאני מעדיף), היעד הוא <span class="en">Buy Limit</span> מתחת למחיר, והסטופ <span class="en">Buy Stop</span> מעליו. כדי לשנות את כמות החוזים של פקודה, לוחצים על המספר שבתחילת התווית שלה ובוחרים כמות.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/14-short-quantity.webp" alt="פקודות של שורט על הגרף: Buy STP למעלה ו-Buy LMT למטה, עם מספר החוזים בתווית מסומן" loading="lazy" /></figure>
+
+<!-- ============ PART 5 ============ -->
+<h2>חלק 5: אסטרטגיית ATM: סטופ ויעד אוטומטיים</h2>
+
+<h3><span class="n">1</span>בונים אסטרטגיה</h3>
+<p>ב-<span class="en">Chart Trader</span>, ברשימה <span class="en">ATM Strategy</span>, בוחרים <span class="en">Custom</span>. בחלון שנפתח קובעים כמה חוזים (<span class="en">Order quantity</span>), ואת המרחק של הסטופ (<span class="en">Stop loss</span>) ושל היעד (<span class="en">Profit</span>). המרחקים בטיקים: ב-<span class="en">NQ</span> ארבעה טיקים הם נקודה אחת.</p>
+<p>בדוגמה מהסרטון: חוזה אחד, סטופ של 40 טיקים (10 נקודות, כלומר 200 דולר) ויעד של 60 טיקים (15 נקודות, כלומר 300 דולר). אלה מספרים להמחשה בלבד, ולא המלצה. לוחצים <span class="en">OK</span>, והאסטרטגיה נבחרת.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/16-atm-parameters.webp" alt="חלון Custom Strategy Parameters ב-NinjaTrader עם כמות החוזים, הסטופ (40) והיעד (60) מסומנים" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>נכנסים לעסקה, והסטופ והיעד עולים לבד</h3>
+<p>אחרי שבחרתם את האסטרטגיה, נכנסים לעסקה כרגיל. אני מעדיף פקודת לימיט: מקש ימני על הגרף ו-<span class="en">Buy Limit</span>. ברגע שהפקודה מתבצעת, התוכנה מציבה לבד גם את היעד וגם את הסטופ לפי מה שבניתם. אחר כך אפשר להזיז אותם כמו כל פקודה, או לצאת עם <span class="en">Close</span>.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/17-atm-brackets.webp" alt="עסקה עם ATM Strategy פעילה: הבחירה Custom - 1, והיעד והסטופ שעלו לבד מסומנים" loading="lazy" /></figure>
+<div class="box"><strong>כמה כלים נוספים ב-ATM</strong>ב-<a href="/ninjatrader-guide#tools" data-link="ninjatrader-guide">דף NinjaTrader</a> הסברתי גם על <span class="en">Auto Breakeven</span> (הזזת הסטופ למחיר הכניסה) ועל <span class="en">Auto Trail</span> (סטופ נגרר).</div>
+
+<!-- ============ PART 6 ============ -->
+<h2>חלק 6: מעקב אחרי החשבון, ואיך יוצאים נכון מהתוכנה</h2>
+
+<h3><span class="n">1</span>הרווח וההפסד, והפקודות</h3>
+<p>ב-<span class="en">Control Center</span>, בלשונית <span class="en">Accounts</span>, רואים את הרווח וההפסד של כל חשבון. בלשונית <span class="en">Orders</span> רואים את כל הפקודות.</p>
+<figure><img src="/images/blog/ninjatrader-tutorial/15-control-center.webp" alt="ה-Control Center עם הלשוניות Orders ו-Accounts מסומנות (מספרי החשבונות מטושטשים)" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>יוצאים מה-Control Center, ושומרים</h3>
+<div class="box warn"><strong>אל תסגרו את הגרף</strong>כדי לצאת מהתוכנה סוגרים רק את ה-<span class="en">Control Center</span> (ב-<span class="en">X</span> שלו), ובחלון שקופץ בוחרים <span class="en">Save</span>. אם תסגרו קודם את הגרף, הסידור שלו לא יישמר, ובפעם הבאה תצטרכו לבנות אותו מחדש.</div>
+
+<h3><span class="n">3</span>עוד כמה דברים שכדאי להכיר</h3>
+<ul>
+  <li><strong>כמה גרפים מחוברים:</strong> בפינה של כל גרף אפשר לבחור צבע של קבוצה. גרפים באותו צבע מחליפים חוזה ביחד, למשל גרף של דקה וגרף של 15 דקות על אותו חוזה.</li>
+  <li><strong>כלי ציור:</strong> בסרגל העליון יש קווי מגמה, פיבונאצ'י ועוד. לחלק מהכלים יש קיצור מקלדת (למשל <span class="en">F2</span> ו-<span class="en">F3</span>). כדי למחוק את כל מה שציירתם: מקש ימני ו-<span class="en">Remove All Drawing Objects</span>.</li>
+  <li><strong>סוג הגרף:</strong> אפשר להחליף בין נרות יפניים לגרף קו.</li>
+  <li><strong>ייצוא עסקאות:</strong> דרך <span class="en">New</span> ואז <span class="en">Trade Performance</span>. ההסבר המלא, כולל ייבוא ליומן המסחר החינמי שלנו, נמצא במדריך <a href="/blog/ninjatrader-export-trades" data-link="ninja-export">איך מייצאים עסקאות מנינג'ה טריידר</a>.</li>
+</ul>
+
+<div class="box"><strong>מסחר בחוזים עתידיים כרוך בסיכון</strong>המדריך מסביר איך עובדים עם התוכנה, ואינו ייעוץ או המלצה לבצע עסקאות. מסחר בחוזים עתידיים כרוך בסיכון להפסד. כל הדוגמאות כאן נעשו בחשבון סימולציה.</div>
+</article>
+    </div>
+  </body>
+</html>

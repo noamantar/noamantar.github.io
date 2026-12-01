@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Microsoft Clarity מנוהל דרך שכבת המדידה המרכזית (src/lib/analytics/clarity.ts) ונטען רק לאחר הסכמה -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" sizes="any" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>איך משתמשים ב-TradeGEX (טרייד ג'קס): מדריך מלא עם צילומי מסך | AntarTrade</title>
+    <meta data-rh="true" name="description" content="מדריך TradeGEX בעברית, מסך אחרי מסך: מה רואים על הגרף (Call Wall, Gamma Flip, KGS, HF), האוסצילטור, איך מסדרים את התוכנה, Replay וסימולטור, חיבור ל-ATAS, NinjaTrader ו-Tradovate, ומה ההבדל מנתוני האופציות של ATAS.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta data-rh="true" property="og:title" content="איך משתמשים ב-TradeGEX: מדריך מלא עם צילומי מסך | טרייד ג׳קס">
+    <meta data-rh="true" property="og:description" content="מדריך TradeGEX בעברית, מסך אחרי מסך: מה רואים על הגרף (Call Wall, Gamma Flip, KGS, HF), האוסצילטור, איך מסדרים את התוכנה, Replay וסימולטור, חיבור ל-ATAS, NinjaTrader ו-Tradovate, ומה ההבדל מנתוני האופציות של ATAS.">
+    <meta data-rh="true" property="og:image" content="https://antartrade.co.il/images/blog/covers/tradegex-tutorial.webp">
+    
+    
+    <meta data-rh="true" property="og:image:alt" content="הגרף של TradeGEX על NQ עם Call Wall, קו HF ועמודות GEX">
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:site_name" content="AntarTrade" />
+    <meta data-rh="true" property="og:locale" content="he_IL" />
+
+    <!-- Twitter Cards Meta Tags -->
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:title" content="איך משתמשים ב-TradeGEX: מדריך מלא עם צילומי מסך | טרייד ג׳קס">
+    <meta data-rh="true" name="twitter:description" content="מדריך TradeGEX בעברית, מסך אחרי מסך: מה רואים על הגרף (Call Wall, Gamma Flip, KGS, HF), האוסצילטור, איך מסדרים את התוכנה, Replay וסימולטור, חיבור ל-ATAS, NinjaTrader ו-Tradovate, ומה ההבדל מנתוני האופציות של ATAS.">
+    <meta data-rh="true" name="twitter:image" content="https://antartrade.co.il/images/blog/covers/tradegex-tutorial.webp">
+    <meta data-rh="true" name="twitter:image:alt" content="הגרף של TradeGEX על NQ עם Call Wall, קו HF ועמודות GEX">
+
+    <!-- Additional Meta Tags -->
+    <meta name="author" content="AntarTrade" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
+    <link rel="dns-prefetch" href="https://img.youtube.com" />
+    <link rel="dns-prefetch" href="https://www.youtube.com" />
+    <!-- Heebo is only the fallback behind Fb Reforma (and swaps in anyway), so it loads without holding up the first paint -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+    <!-- the design's own font (base.css), fetched with the page instead of after the code runs -->
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/home-new/fonts/FbReforma-Medium.woff2" crossorigin />
+    <!-- Critical inline CSS for instant LCP paint of hero H1 (replaced by React on hydration).
+         It draws the new homepage hero's first frame (dark ground, the same title in the same place), so the page doesn't flash another design. -->
+    <style>
+      html,body{margin:0;padding:0;background:#12161f;font-family:"Fb Reforma",Heebo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+      #root{min-height:100vh}
+      .lcp-hero{position:relative;min-height:100vh;box-sizing:border-box;background:#12161f;padding:92px 16px 64px;text-align:right;direction:rtl;overflow:hidden}
+      .lcp-hero-inner{width:min(1171px,100%);margin:0 auto}
+      .lcp-hero h1{margin:0;font-weight:400;max-width:310px;background:linear-gradient(90deg,#61b1f2 0%,#fff 78.365%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+      .lcp-hero h1 .lcp-line{display:block;font-size:44px;line-height:1.05}
+      .lcp-hero h1 .lcp-sub{font-size:28px;line-height:1.3;margin-top:6px}
+      @media(min-width:761px){.lcp-hero{padding-top:92px}.lcp-hero h1{max-width:560px}.lcp-hero h1 .lcp-line{font-size:74px;line-height:.92}.lcp-hero h1 .lcp-sub{font-size:44px;line-height:1.1;margin-top:14px}}
+      html.no-lcp-hero .lcp-hero{display:none}
+    </style>
+    <script>
+      (function(){
+        var p = location.pathname;
+        if (p !== '/' && p !== '/index.html') {
+          document.documentElement.classList.add('no-lcp-hero');
+        }
+        // a foreign address with no prerendered file of its own (a 404, a page not translated yet) gets
+        // this Hebrew file: it reads left to right, without the Hebrew homepage title, from the first paint.
+        // The languages are FOREIGN_LOCALES in src/i18n/config.ts (the i18n test keeps them equal).
+        var foreign = p.match(/^\/(en)(\/|$)/);
+        if (foreign && document.documentElement.lang === 'he') {
+          document.documentElement.lang = foreign[1];
+          document.documentElement.dir = 'ltr';
+          document.title = 'AntarTrade';
+        }
+      })();
+    </script>
+    <!-- Stale-deploy recovery: if hashed JS chunks referenced by a cached index.html
+         are gone (404 / "Importing a module script failed"), reload once bypassing cache. -->
+    <script>
+      (function(){
+        var KEY = '__chunk_reload_at';
+        function reloadOnce(){
+          try {
+            var last = Number(sessionStorage.getItem(KEY) || 0);
+            if (Date.now() - last < 20000) return; // avoid reload loops
+            sessionStorage.setItem(KEY, String(Date.now()));
+          } catch(e){}
+          var u = location.pathname + (location.search ? location.search + '&' : '?') + '_r=' + Date.now() + location.hash;
+          location.replace(u);
+        }
+        // Resource-level failures (module script / preload) bubble only in capture phase
+        window.addEventListener('error', function(e){
+          var t = e && e.target;
+          if (t && t !== window && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { reloadOnce(); return; }
+          var m = e && e.message;
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        }, true);
+        window.addEventListener('unhandledrejection', function(e){
+          var m = e && e.reason && (e.reason.message || String(e.reason));
+          if (m && (m.indexOf('Importing a module script failed') > -1 ||
+                    m.indexOf('Failed to fetch dynamically imported module') > -1 ||
+                    m.indexOf('error loading dynamically imported module') > -1)) reloadOnce();
+        });
+      })();
+    </script>
+
+    <!-- Meta Pixel מנוהל כעת דרך שכבת המדידה המרכזית (src/lib/analytics) ונטען רק לאחר הסכמה -->
+    <script type="module" crossorigin src="/assets/index-B70v_juw.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-CxPRWd2E.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-vendor-DWXtEBRA.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-vendor-Dps9xJIU.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-UGsUyJRq.css">
+    <meta data-rh="true" property="og:url" content="https://antartrade.co.il/blog/tradegex-tutorial">
+    <link data-rh="true" rel="canonical" href="https://antartrade.co.il/blog/tradegex-tutorial">
+    <script data-rh="true" type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"איך משתמשים ב-TradeGEX (טרייד ג'קס): מדריך מלא עם צילומי מסך","description":"מדריך TradeGEX בעברית, מסך אחרי מסך: מה רואים על הגרף (Call Wall, Gamma Flip, KGS, HF), האוסצילטור, איך מסדרים את התוכנה, Replay וסימולטור, חיבור ל-ATAS, NinjaTrader ו-Tradovate, ומה ההבדל מנתוני האופציות של ATAS.","dateModified":"2026-12-01","inLanguage":"he","author":{"@type":"Person","name":"נועם ענתר","alternateName":"Noam Antar","url":"https://antartrade.co.il/about","image":"https://antartrade.co.il/lovable-uploads/noam-about-professional.webp","jobTitle":"סוחר חוזים עתידיים ומייסד AntarTrade","sameAs":["https://youtube.com/@noamantar","https://www.instagram.com/antar.trade/"]},"publisher":{"@type":"Organization","name":"AntarTrade"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"מה זה TradeGEX?","acceptedAnswer":{"@type":"Answer","text":"תוכנה שמציגה על הגרף של החוזים העתידיים את נתוני האופציות: רמות GEX, Call Wall ו-Put Wall, Gamma Flip, KGS, וקריאה חיה של הגידור של עושי השוק (Hedge Flow). היא כלי להצגת נתונים: לא שולחת איתותים ולא סוחרת בשבילכם."}},{"@type":"Question","name":"אפשר לחבר את TradeGEX לחשבון של חברת המימון?","acceptedAnswer":{"@type":"Answer","text":"TradeGEX לא מתחברת לחשבון ולא שולחת פקודות. מכניסים את הנתונים שלה לפלטפורמה שבה אתם סוחרים: תוסף Chrome ל-Tradovate ול-TradingView, או אינדיקטורים ל-ATAS ול-NinjaTrader. כולם כלולים במנוי."}},{"@type":"Question","name":"למה האוסצילטור ב-TradeGEX ריק?","acceptedAnswer":{"@type":"Answer","text":"האוסצילטור מתמלא רק כשיש נתוני אופציות, ולכן בלילה ובדקות הראשונות אחרי פתיחת התוכנה הוא יכול להיראות ריק. אם הוא לא מופיע בכלל, בהגדרות, בחלק Oscillator, מסמנים Enable."}},{"@type":"Question","name":"צריך TradeGEX אם יש לי נתוני אופציות ב-ATAS?","acceptedAnswer":{"@type":"Answer","text":"נתוני האופציות של ATAS מראים איפה יושבות האופציות, והם מספיקים כדי לסמן אזורים בבוקר. TradeGEX מוסיפה את מה שקורה במהלך היום: הגידור החי (HF), ה-Gamma Flip, ‏KGS שזז והאוסצילטור. היא שווה בעיקר למי שכבר עובד עם רמות ורוצה לדעת אם רמה צפויה להחזיק או להישבר."}},{"@type":"Question","name":"באיזו פקיעה לבחור ב-TradeGEX?","acceptedAnswer":{"@type":"Answer","text":"למסחר תוך יומי, 0DTE: האופציות שפוקעות היום, שהכי רגישות ומשתנות הכי מהר. Week ו-Month מראות תמונה רחבה ויציבה יותר."}}]}]</script>
+    <link rel="modulepreload" crossorigin href="/assets/ArticleNew-DaX-ltuM.js">
+    <link rel="modulepreload" crossorigin href="/assets/SEOHead-BNKtMQ5L.js">
+    <link rel="modulepreload" crossorigin href="/assets/author-Dub_Mg-y.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-ia4OIWqe.js">
+    <link rel="modulepreload" crossorigin href="/assets/dd-07-result.jpg.asset-DYSmImIn.js">
+    <link rel="modulepreload" crossorigin href="/assets/AtasDownloads-CoQtAOlL.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAuth-Pd7d4a4z.js">
+    <link rel="modulepreload" crossorigin href="/assets/partnerLinks-BV2f-Qkp.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-BBI3XGqX.js">
+    <link rel="modulepreload" crossorigin href="/assets/kit-DdszgsB8.js">
+    <link rel="modulepreload" crossorigin href="/assets/Slots-DSHX1uX_.js">
+    <link rel="modulepreload" crossorigin href="/assets/translations-iryKqnLo.js">
+    <link rel="modulepreload" crossorigin href="/assets/guideLive-BBe_I0J5.js">
+    <link rel="modulepreload" crossorigin href="/assets/useApexNewData-CsJdj8k-.js">
+    <link rel="modulepreload" crossorigin href="/assets/build-CM3_l_R7.js">
+    <link rel="modulepreload" crossorigin href="/assets/products-DuYxStGW.js">
+    <link rel="modulepreload" crossorigin href="/assets/firmUpdates-BNAJPvyL.js">
+    <link rel="modulepreload" crossorigin href="/assets/trackSummaryRegistry-DFWfjtmn.js">
+    <link rel="modulepreload" crossorigin href="/assets/takeprofit-rules-C_xgLSMd.js">
+    <link rel="modulepreload" crossorigin href="/assets/format-c1camgI6.js">
+    <link rel="modulepreload" crossorigin href="/assets/dialog-9MDoazdD.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-BjnoMn7i.js">
+    <link rel="modulepreload" crossorigin href="/assets/switch-Co-jSMNb.js">
+    <link rel="modulepreload" crossorigin href="/assets/button-DOPLqyzx.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-DGwdi-gr.js">
+    <link rel="modulepreload" crossorigin href="/assets/tabs-BoQUpoDJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DwAk16DW.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DSjpOg5O.js">
+    <link rel="modulepreload" crossorigin href="/assets/fill-DXhH1QaB.js">
+    <link rel="preload" as="style" crossorigin href="/assets/firm-new-BS7v2L2J.css">
+    <link rel="preload" as="style" crossorigin href="/assets/article-new-4imfl-xH.css">
+    <link rel="preload" as="style" crossorigin href="/assets/promotions-new-DIBa8Ok7.css">
+    <link rel="preload" as="style" crossorigin href="/assets/index-UGsUyJRq.css">
+    <link rel="preload" as="style" crossorigin href="/assets/kit-BNjEfg9i.css">
+  </head>
+  <body>
+    <noscript>
+      <div
+        style="max-width:900px;margin:0 auto;padding:40px 20px;font-family:Heebo,sans-serif;direction:rtl;text-align:right;"
+      >
+        <p><strong>AntarTrade – השוואת חברות מימון ונוסטרו לסוחרים 2026</strong></p>
+        <p>
+          אתר ההשוואות המוביל בישראל לחברות מימון לסוחרים 2026 – ניתוחים אישיים, קודי הנחה בלעדיים ותוכן מקצועי מאת נועם
+          ענתר.
+        </p>
+        <p><strong>השוואת חברות ומבצעים</strong></p>
+        <ul>
+          <li>
+            <a href="/comparison">השוואת חברות מימון ונוסטרו</a> – מחירים, חוקים ותנאי משיכה של כל החברות בטבלה אחת.
+          </li>
+          <li><a href="/promotions">מבצעים וקודי הנחה</a> – כל המבצעים הפעילים וקוד ההנחה ANTAR.</li>
+          <li><a href="/matching-quiz">שאלון התאמה</a> – איזו חברת מימון מתאימה לך.</li>
+          <li><a href="/comparison/head-to-head">דו-קרב חברות</a> – שתי חברות ראש בראש.</li>
+        </ul>
+        <p><strong>חברות מימון</strong></p>
+        <ul>
+          <li><a href="/take-profit">טייק פרופיט (TakeProfit Trader)</a> – סקירה, חוקים, משיכות וקוד הנחה.</li>
+          <li><a href="/lucid">לוסיד טריידינג (Lucid Trading)</a> – סקירה, מסלולים, חוקים וקוד הנחה.</li>
+          <li><a href="/apex">אפקס (Apex Trader Funding)</a> – סקירה, חוקים וקוד הנחה.</li>
+          <li><a href="/top-step">טופסטפ (TopStep)</a> – סקירה, חשבונות, חוקים ומשיכות.</li>
+          <li><a href="/bulenox">בולנוקס (Bulenox)</a> – סקירה, חשבונות, חוקים וקוד הנחה.</li>
+          <li><a href="/funded-next">פאנדד נקסט (FundedNext Futures)</a> – סקירה, חשבונות, חוקים ומבצעים.</li>
+          <li><a href="/ftmo">FTMO Futures</a> – סקירה, חוקים, מחירים ומשיכות.</li>
+        </ul>
+        <p><strong>האקדמיה</strong></p>
+        <ul>
+          <li><a href="/academy">האקדמיה של AntarTrade</a> – קורסים, סרטונים, מאמרים וכלים למסחר בעברית.</li>
+          <li><a href="/blog/tik-nostro">מה זה תיק נוסטרו</a> – המדריך המלא לסחור על הון של חברות מימון.</li>
+          <li><a href="/blog">מאמרים ומדריכים</a></li>
+          <li><a href="/calculators">מחשבונים לסוחרים</a></li>
+          <li><a href="/academy/glossary">מילון מושגים</a></li>
+          <li><a href="/economic-calendar">יומן הודעות כלכליות</a></li>
+          <li><a href="/courses">קורסים</a></li>
+        </ul>
+        <p><strong>פלטפורמות וכלים</strong></p>
+        <ul>
+          <li><a href="/platforms">כל הפלטפורמות והכלים</a></li>
+          <li><a href="/ninjatrader-guide">NinjaTrader</a></li>
+          <li><a href="/atas-guide">ATAS</a></li>
+          <li><a href="/bookmap-guide">Bookmap</a></li>
+          <li><a href="/tradezella-guide">TradeZella</a></li>
+        </ul>
+        <p><strong>מידע נוסף</strong></p>
+        <ul>
+          <li><a href="/about">אודות נועם ענתר</a></li>
+          <li><a href="/faq">שאלות ותשובות</a></li>
+          <li><a href="/contact">צור קשר</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <div id="root">
+      <style>html:has(.pr-body),body:has(.pr-body){background:#12161f;overflow-x:hidden}.pr-body{max-width:860px;margin:0 auto;padding:120px 20px 64px;box-sizing:border-box;color:#e8eef5;line-height:1.7;font-size:18px;direction:rtl;text-align:right;overflow-wrap:anywhere}.pr-body h1,.pr-body h2,.pr-body h3{color:inherit}.pr-body h1{font-size:40px;line-height:1.15;margin:16px 0}.pr-body h2{font-size:28px;margin:40px 0 12px}.pr-body h3{font-size:21px;margin:24px 0 8px}.pr-body a{color:#7dc6ff}.pr-body img{max-width:100%;height:auto}.pr-body table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}.pr-body td,.pr-body th{border:1px solid #33415a;padding:6px 10px}.pr-body nav{font-size:15px;color:#9fb0c6}.pr-body dt{font-weight:700;margin-top:16px}.pr-body dd{margin:4px 0 0}</style><article class="pr-body"><nav aria-label="פירורי לחם"><a href="/">דף הבית</a> / <a href="/blog">בלוג</a> / איך משתמשים ב-TradeGEX (טרייד ג'קס): מדריך מלא עם צילומי מסך</nav><h1>איך משתמשים ב-TradeGEX (טרייד ג'קס): מדריך מלא עם צילומי מסך</h1><p>נכתב על ידי <a href="/about">נועם ענתר</a>, סוחר חוזים עתידיים ומייסד AntarTrade</p>
+<p class="xlink">מחפשים את המחירים, את תקופת הניסיון ואת ההטבה עם הקוד <span class="en">ANTAR</span>? <a href="/tradegex-guide" data-link="tradegex-guide">לדף TradeGEX המלא</a></p>
+
+<p class="lead"><span class="en">TradeGEX</span> (טרייד ג'קס) היא תוכנה שמציירת על הגרף של החוזים העתידיים את מה שקורה באופציות: איפה יושבים ריכוזי הגמא, איפה הקירות, איפה הקו שבו השוק מחליף אופי, ואיך עושי השוק מגדרים עכשיו, בזמן אמת. במדריך הזה אני עובר איתכם על כל התוכנה, מסך אחרי מסך: מאיפה מורידים, מה רואים על הגרף, איך מסדרים אותה כדי שלא תהיה מבולגנת, ואיך מכניסים אותה לפלטפורמה שבה אתם סוחרים בחשבון המימון. בכל צילום מסך סימנתי בכחול על מה להסתכל.</p>
+
+<div class="box"><strong>לפני שמתחילים, בקצרה</strong>
+  <ul>
+    <li><span class="en">TradeGEX</span> היא כלי שמציג נתונים. היא לא שולחת איתותים, לא נכנסת לעסקאות ולא מתחברת לחשבון של חברת המימון שלכם.</li>
+    <li>יש 3 ימי ניסיון חינם. את המחירים ואת ההטבה עם הקוד <span class="en">ANTAR</span> (15 ימים נוספים על המנוי הראשון) תמצאו ב<a href="/tradegex-guide" data-link="tradegex-guide">דף TradeGEX</a>.</li>
+    <li>השעות בתוכנה הן שעון ניו יורק. בישראל זה בדרך כלל 7 שעות יותר.</li>
+    <li>הצילומים מ-1 בדצמבר 2026, על <span class="en">NQ</span> בנרות של 5 דקות. בגרסה שלכם ייתכנו הבדלים קטנים במסכים.</li>
+    <li>לא מכירים עדיין גמא, עושי שוק וגידור? כדאי לקרוא קודם את <a href="/blog/options-flow-gamma" data-link="options-flow-gamma">המדריך לזרימת אופציות וגמא</a>.</li>
+  </ul>
+</div>
+
+<ol class="toc">
+  <li><strong>מתחילים: הרשמה והורדה</strong></li>
+  <li><strong>הסרגל העליון: חוזה, טווח זמן ופקיעה</strong></li>
+  <li><strong>מה רואים על הגרף</strong></li>
+  <li><strong>האוסצילטור: קולים, פוטים ו-VIX</strong></li>
+  <li><strong>מסדרים את התוכנה: ההגדרות והתבניות</strong></li>
+  <li><strong>הכלים הנוספים</strong></li>
+  <li><strong>מחברים לפלטפורמה שבה אתם סוחרים</strong></li>
+  <li><strong>TradeGEX או נתוני האופציות של ATAS?</strong></li>
+</ol>
+
+<!-- ============ PART 1 ============ -->
+<h2>חלק 1: מתחילים: הרשמה והורדה</h2>
+
+<h3><span class="n">1</span>פותחים חשבון</h3>
+<p>נרשמים דרך <a href="/tradegex-guide" data-link="tradegex-guide">דף TradeGEX</a> באתר שלנו. מתחילים ב-3 ימי ניסיון חינם, ואת הקוד <span class="en">ANTAR</span> מזינים כשעוברים למנוי בתשלום.</p>
+
+<h3><span class="n">2</span>בדפדפן או כאפליקציה</h3>
+<p>אפשר לעבוד עם <span class="en">TradeGEX</span> ישר מהדפדפן, בלי להתקין כלום: נכנסים לאתר שלהם, לוחצים <span class="en">Login</span>, והגרף נפתח. מי שרוצה גרף מהיר יותר יכול להוריד את האפליקציה ל-<span class="en">Mac</span> או ל-<span class="en">Windows</span> מעמוד ה-<span class="en">Download</span>. האפליקציה כלולה במנוי.</p>
+<figure><img src="/images/blog/tradegex-tutorial/01-download.webp" alt="עמוד ההורדה של TradeGEX עם כפתורי ההורדה ל-Mac ול-Windows מסומנים" loading="lazy" /></figure>
+<div class="box"><strong>הפעלה ראשונה</strong>ב-<span class="en">Windows</span> ייתכן שתופיע ההודעה <span class="en">Windows protected your PC</span>: לוחצים <span class="en">More info</span> ואז <span class="en">Run anyway</span>. ב-<span class="en">Mac</span> חדש: <span class="en">System Settings</span>, ‏<span class="en">Privacy &amp; Security</span>, ולמטה <span class="en">Open Anyway</span>. זה קורה רק בפעם הראשונה.</div>
+
+<!-- ============ PART 2 ============ -->
+<h2>חלק 2: הסרגל העליון: חוזה, טווח זמן ופקיעה</h2>
+
+<h3><span class="n">1</span>הכפתורים בסרגל</h3>
+<p>משמאל לימין: בחירת החוזה, טווח הזמן של הנר, הפקיעה של האופציות, ואחריהם שורת אייקונים. לפי הסדר: <span class="en">GEX 3D</span>, ‏<span class="en">Strike Profile</span>, ‏<span class="en">HVS Timeline</span>, ‏<span class="en">HF Pressure</span>, התבניות, ההגדרות (גלגל השיניים), רענון, החשבון שלכם, תצוגה של שני גרפים, וסימולטור המסחר. בסוף השורה השעה בניו יורק. על כל אחד מהם בהמשך.</p>
+<figure><img src="/images/blog/tradegex-tutorial/03-toolbar.webp" alt="הסרגל העליון של TradeGEX: בחירת חוזה, טווח זמן, פקיעה ושורת האייקונים" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>בוחרים חוזה</h3>
+<p>ברשימה הראשונה בוחרים את החוזה: <span class="en">NQ</span>, ‏<span class="en">ES</span>, ‏<span class="en">RTY</span>, ‏<span class="en">YM</span>, זהב (<span class="en">GC</span>), נפט (<span class="en">CL</span>), המיקרו <span class="en">MNQ</span> ו-<span class="en">MES</span>, וגם כמה מניות גדולות. כשמחליפים חוזה, התוכנה טוענת את נתוני האופציות שמתאימים לו.</p>
+<figure><img src="/images/blog/tradegex-tutorial/04-symbols.webp" alt="רשימת החוזים ב-TradeGEX: NQ, ES, RTY, YM, GC, CL, MNQ, MES ומניות" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>בוחרים פקיעה</h3>
+<p>הרשימה השלישית קובעת מאילו אופציות מחושבת המפה. <span class="en">0DTE</span> הן האופציות שפוקעות היום, והן הכי רגישות ומשתנות הכי מהר במהלך היום. <span class="en">1DTE</span> פוקעות מחר, וכן הלאה. בתחתית הרשימה יש גם <span class="en">Week</span>, ‏<span class="en">Next Week</span> ו-<span class="en">Month</span>, שמראות תמונה רחבה ויציבה יותר. למסחר תוך יומי אני עובד עם <span class="en">0DTE</span>.</p>
+<figure><img src="/images/blog/tradegex-tutorial/05-expiry.webp" alt="רשימת הפקיעות ב-TradeGEX: 0DTE עד 6DTE, ו-Week, Next Week ו-Month" loading="lazy" /></figure>
+
+<!-- ============ PART 3 ============ -->
+<h2>חלק 3: מה רואים על הגרף</h2>
+
+<p>זה הגרף של <span class="en">NQ</span> ב-1 בדצמבר 2026, קצת אחרי הפתיחה בניו יורק. מספרתי את הדברים החשובים:</p>
+<figure><img src="/images/blog/tradegex-tutorial/06-chart-overview.webp" alt="הגרף הראשי של TradeGEX על NQ עם שבעה סימונים: Call Wall, KGS, Gamma Flip, קו HF, VWAP, עמודות GEX והאוסצילטור" loading="lazy" /></figure>
+<ol>
+  <li><strong><span class="en">Call Wall</span> (טורקיז):</strong> הסטרייק עם הכי הרבה קולים פתוחים. הרבה פעמים הוא מתפקד כהתנגדות. יש גם <span class="en">Put Wall</span> (סגול), הסטרייק עם הכי הרבה פוטים, שהרבה פעמים מתפקד כתמיכה. בצילום הוא מתחת למחיר ולא נכנס למסך.</li>
+  <li><strong><span class="en">KGS</span> (לבן):</strong> הסטרייק עם ריכוז הגמא הכי גדול עכשיו. הוא יכול לזוז במהלך היום.</li>
+  <li><strong><span class="en">Gamma Flip</span> (צהוב):</strong> הקו שבו הגמא של עושי השוק מתחלפת בין חיובית לשלילית. מעליו הגידור נוטה לבלום תנועות, ומתחתיו לחזק אותן. זה לא אומר לאן השוק ילך, אלא איזה סוג יום זה.</li>
+  <li><strong>קו ה-<span class="en">HF</span> (<span class="en">Hedge Flow</span>):</strong> נטו הגידור שקורה עכשיו. כחול כשהגידור קונה, אדום כשהוא מוכר. התווית מראה את הערך העדכני.</li>
+  <li><strong><span class="en">VWAP</span> (צהוב):</strong> המחיר הממוצע לפי מחזור. לידו מסומנים גם הגבוה והסגירה של אתמול, והפתיחה של היום.</li>
+  <li><strong>עמודות ה-<span class="en">GEX</span>:</strong> בצד ימין, עמודה לכל סטרייק. טורקיז זו גמא חיובית, אדום זו שלילית, ואורך העמודה הוא הגודל. ליד כל עמודה כתובים הסטרייק (באופציה עצמה, למשל 665) והגודל במיליונים.</li>
+  <li><strong>האוסצילטור:</strong> החלון שמתחת לגרף. עליו בחלק הבא.</li>
+</ol>
+<p>מה שמעניין בצילום הזה: <span class="en">NQ</span> עלה בחדות דרך ה-<span class="en">Call Wall</span>, ובדיוק באותו זמן קו ה-<span class="en">HF</span> קפץ למעלה, וגם קו הקולים באוסצילטור עלה. זה מה שהתוכנה נותנת: לא רק איפה הרמה, אלא אם יש גידור שדוחף איתה או נגדה. זו דוגמה להמחשה, לא איתות.</p>
+
+<h3><span class="n">1</span>הבועות על הגרף</h3>
+<p>העיגולים הטורקיז והאדומים על הגרף הם בועות <span class="en">GEX Dominance</span>: בכל נר התוכנה מסמנת באיזה מחיר ישב ריכוז הגמא הגדול באותו רגע. בועה גדולה היא סטרייק כבד יותר. בועה מלאה מגיעה מהאופציות על ה-ETF (‏<span class="en">QQQ</span> ל-<span class="en">NQ</span>), וטבעת ריקה מהאופציות על המדד עצמו. כשאותה רמה מקבלת בועות לאורך הרבה נרות, השוק מתייחס אליה כחשובה לאורך כל הסשן.</p>
+
+<h3><span class="n">2</span>שורת הנתונים בפינה</h3>
+<p>בפינה השמאלית העליונה יש שלוש שורות של מספרים. <span class="en">OI</span> הוא כמה אופציות פתוחות יש (קולים, פוטים ונטו). <span class="en">GEX</span> הוא סך הגמא, החיובית, השלילית והנטו. <span class="en">HF</span> הוא קריאת הגידור העדכנית. <span class="en">CW</span> ו-<span class="en">PW</span> הם ה-<span class="en">Call Wall</span> וה-<span class="en">Put Wall</span> במחירי החוזה. ובשורה השלישית: מאיפה מגיעים הנתונים (<span class="en">GEX Source</span>), ה-<span class="en">VIX</span>, ו-<span class="en">KGS</span>.</p>
+<figure><img src="/images/blog/tradegex-tutorial/07-header.webp" alt="שורת הנתונים של TradeGEX: OI, GEX, HF, Call Wall, Put Wall, GEX Source, VIX ו-KGS" loading="lazy" /></figure>
+<div class="box"><strong>שימו לב ל-GEX Source</strong>ב-<span class="en">NQ</span> כתוב שם <span class="en">QQQ</span>. כלומר המפה מחושבת מהאופציות על ה-ETF של הנאסד"ק, ומתורגמת למחירים של החוזה. שם נמצאת רוב הפעילות של אופציות שפוקעות באותו יום.</div>
+
+<!-- ============ PART 4 ============ -->
+<h2>חלק 4: האוסצילטור: קולים, פוטים ו-VIX</h2>
+
+<p>החלון שמתחת לגרף הוא האוסצילטור של <span class="en">TradeGEX</span>. הוא יכול להראות עד שישה קווים:</p>
+<ul>
+  <li><strong><span class="en">CALL</span> (ירוק):</strong> עוצמת הפעילות בקולים.</li>
+  <li><strong><span class="en">PUT</span> (סגול):</strong> עוצמת הפעילות בפוטים.</li>
+  <li><strong><span class="en">VIX</span> (תכלת):</strong> מדד הפחד.</li>
+  <li><strong><span class="en">NQ</span> (לבן) ו-<span class="en">ES</span> (כתום):</strong> החוזק היחסי של שני המדדים.</li>
+  <li><strong><span class="en">NET</span> (זהב):</strong> ההפרש בין הקולים לפוטים.</li>
+</ul>
+<p>אני משאיר רק שלושה: <span class="en">CALL</span>, ‏<span class="en">PUT</span> ו-<span class="en">VIX</span>. ככה יש שתי שאלות פשוטות לשאול: מי למעלה, הקולים או הפוטים? והפער ביניהם נפתח או נסגר? פער שנפתח לטובת צד אחד אומר שיש רוח לכיוון שלו. פער שנסגר אומר שהרוח נחלשת. כמו כל דבר בתוכנה, זו רוח ולא כניסה: את הכניסה אני לוקח רק מהמודל שלי על הגרף.</p>
+<div class="box"><strong>האוסצילטור ריק?</strong>הוא מתמלא רק כשיש נתוני אופציות, ולכן בלילה ובדקות הראשונות אחרי שפותחים את התוכנה הוא יכול להיראות ריק, עם מקפים ליד שמות הקווים. אם הוא נעלם לגמרי, בודקים בהגדרות שבחלק <span class="en">Oscillator</span> מסומן <span class="en">Enable</span>.</div>
+
+<!-- ============ PART 5 ============ -->
+<h2>חלק 5: מסדרים את התוכנה: ההגדרות והתבניות</h2>
+
+<h3><span class="n">1</span>ההגדרות</h3>
+<p>גלגל השיניים בסרגל פותח את חלון ההגדרות. הוא מחולק לקבוצות: מה מצויר על הגרף (<span class="en">Overlays</span>), קו ה-<span class="en">HF</span> וכל מה שקשור אליו, עמודות ה-<span class="en">GEX</span> והבועות, האוסצילטור, ה-<span class="en">VIX</span>, ממוצעים נעים (<span class="en">EMA</span>), הסשן, וגם התראות. האות בסוגריים ליד חלק מהשורות היא קיצור מקלדת, למשל <span class="en">F</span> לקו ה-<span class="en">HF</span>.</p>
+<p>כברירת מחדל דלוק הרבה, והגרף נראה מבולגן. זה מה שאני מכבה:</p>
+<ul>
+  <li><strong><span class="en">HF Dominance</span>:</strong> הכתמים הכתומים והטורקיז שיושבים על הנרות ומסתירים אותם.</li>
+  <li><strong><span class="en">HF Waveform</span>:</strong> הגל הצבעוני של ה-<span class="en">HF</span>. קו ה-<span class="en">HF</span> לבד מספיק.</li>
+  <li><strong><span class="en">Levels S/R</span>:</strong> קווי פיבוט שלא קשורים לאופציות.</li>
+  <li><strong><span class="en">2nd Symbol</span>:</strong> הנרות של חוזה שני על אותו גרף.</li>
+  <li><strong><span class="en">VIX Line</span> על הגרף:</strong> ה-<span class="en">VIX</span> כבר מופיע באוסצילטור.</li>
+  <li><strong>באוסצילטור:</strong> הקווים <span class="en">NQ</span>, ‏<span class="en">ES</span> ו-<span class="en">NET</span>.</li>
+</ul>
+<p>מה שנשאר: הקירות, <span class="en">Gamma Flip</span>, ‏<span class="en">KGS</span>, קו ה-<span class="en">HF</span>, עמודות ה-<span class="en">GEX</span>, הבועות, <span class="en">VWAP</span>, הגבוה, הנמוך והסגירה של אתמול והפתיחה של היום, ובאוסצילטור קולים, פוטים ו-<span class="en">VIX</span>.</p>
+<figure><img src="/images/blog/tradegex-tutorial/08-settings.webp" alt="חלון ההגדרות של TradeGEX: HF Dominance כבוי, ובחלק Oscillator מסומנים רק VIX, CALL ו-PUT" loading="lazy" /></figure>
+<p>בחלק <span class="en">Alerts</span> אפשר להדליק התראה, עם צליל או בלי, על היפוך של ה-<span class="en">HF</span>, חצייה של ה-<span class="en">VIX</span> או של ה-<span class="en">VWAP</span>, חצייה בין האוסצילטור ל-<span class="en">VIX</span>, וסטייה בין <span class="en">NQ</span> ל-<span class="en">ES</span>. הכפתור <span class="en">Test</span> מנגן את ההתראה כדי שתדעו איך היא נשמעת.</p>
+
+<h3><span class="n">2</span>שומרים תבנית</h3>
+<p>אחרי שסידרתם, שומרים: האייקון של הסימנייה בסרגל פותח את התבניות. יש שלושה מקומות (<span class="en">Slot</span>) לכל חוזה. <span class="en">Save</span> שומר במקום ריק, <span class="en">Overwrite</span> שומר על תבנית קיימת, ו-<span class="en">Load</span> טוען. הכוכב מסמן את התבנית המועדפת. טיפ: לפני שמשנים הרבה, שומרים את המצב הנוכחי במקום אחד, ומשנים במקום אחר. ככה תמיד אפשר לחזור. <span class="en">Default</span> מחזיר את ההגדרות המקוריות של התוכנה.</p>
+<figure><img src="/images/blog/tradegex-tutorial/09-templates.webp" alt="חלון התבניות של TradeGEX: Slot 1, Slot 2 מסומן בכוכב, Slot 3 ריק ו-Default" loading="lazy" /></figure>
+
+<!-- ============ PART 6 ============ -->
+<h2>חלק 6: הכלים הנוספים</h2>
+
+<h3><span class="n">1</span>GEX 3D</h3>
+<p>האייקון של הקובייה פותח מפה תלת ממדית: לאורך הסטרייקים, ולעומק הפקיעות (מהיום ועד שבוע קדימה). הגובה של כל עמודה הוא כמות הגמא, טורקיז לקולים ואדום לפוטים. אפשר לסובב אותה עם <span class="en">Rotate</span>. זה טוב כדי לראות במבט אחד אם ריכוז גדול נמצא רק בפקיעה של היום, או שהוא נמשך לאורך כמה פקיעות.</p>
+<figure><img src="/images/blog/tradegex-tutorial/10-gex3d.webp" alt="מפת GEX 3D של TradeGEX: עמודות של קולים ופוטים לפי סטרייק ולפי פקיעה" loading="lazy" /></figure>
+
+<h3><span class="n">2</span>Strike Profile</h3>
+<p>פאנל בצד ימין שמראה לכל סטרייק את הפוטים משמאל ואת הקולים מימין, אחד מול השני. ככה רואים מהר באיזה סטרייק צד אחד שולט, ואיפה יש שניהם.</p>
+<figure><img src="/images/blog/tradegex-tutorial/11-strike-profile.webp" alt="הפאנל Strike Profile בצד ימין של הגרף, עם פוטים משמאל וקולים מימין לכל סטרייק" loading="lazy" /></figure>
+
+<h3><span class="n">3</span>HVS Timeline</h3>
+<p>הפאנל הזה מראה למעלה את סך הגמא של הקולים ושל הפוטים לאורך הזמן. מתחת לזה יש כרטיס לכל אחד מהסטרייקים החשובים של הסשן, לפי הדירוג של <span class="en">TradeGEX</span>. <span class="en">Crown</span> הוא הראשון ברשימה. בכל כרטיס רואים איך הגמא באותו סטרייק השתנתה מתחילת היום, אם הוא מתחזק או נחלש. הכפתורים 1, 5, 10, 15 ו-30 קובעים את טווח הזמן בדקות.</p>
+<figure><img src="/images/blog/tradegex-tutorial/12-hvs-timeline.webp" alt="הפאנל HVS Timeline של TradeGEX: סך הקולים והפוטים, וכרטיס לכל סטרייק חשוב בסשן" loading="lazy" /></figure>
+
+<h3><span class="n">4</span>HF Pressure</h3>
+<p>האייקון של הגל פותח את הלחץ של הגידור: איזה אחוז ממנו בקולים ואיזה בפוטים, הסכום של כל צד, וגרף שלהם לאורך הזמן. למטה, הגידור בסטרייקים הקרובים למחיר (שניים מכל צד). גם כאן בוחרים טווח זמן בדקות.</p>
+<figure><img src="/images/blog/tradegex-tutorial/13-hf-pressure.webp" alt="הפאנל HF Pressure של TradeGEX: אחוז הקולים והפוטים, הסכומים וגרף לאורך הזמן" loading="lazy" /></figure>
+
+<h3><span class="n">5</span>שני גרפים במקביל</h3>
+<p>האייקון של הספר הפתוח מחלק את המסך לשני גרפים, למשל <span class="en">NQ</span> ו-<span class="en">ES</span>, וכל אחד עם ההגדרות שלו. זה טוב כדי לבדוק אם שני המדדים מסכימים: אם רק אחד מהם שובר רמה והשני לא, התנועה חלשה יותר.</p>
+<figure><img src="/images/blog/tradegex-tutorial/14-dual-chart.webp" alt="תצוגת שני גרפים ב-TradeGEX: NQ משמאל ו-ES מימין" loading="lazy" /></figure>
+
+<h3><span class="n">6</span>סימולטור מסחר</h3>
+<p>אייקון הדולר פותח סימולטור על המחירים החיים: בוחרים כמות, סטופ ויעד (בטיקים או בנקודות), ונכנסים בפקודת שוק, לימיט או סטופ. למטה רואים את הפוזיציה, את הפקודות הפתוחות, את ההיסטוריה ואת הביצועים. בהגדרות של הסימולטור קובעים את סכום ההתחלה ואת העמלה לכל צד, ו-<span class="en">Reset Account</span> מאפס. זו דרך טובה לתרגל את הקריאה של התוכנה בלי כסף אמיתי.</p>
+<figure><img src="/images/blog/tradegex-tutorial/15-simulator.webp" alt="סימולטור המסחר של TradeGEX: כמות, סטופ ויעד, כפתורי קנייה ומכירה, וביצועים" loading="lazy" /></figure>
+
+<h3><span class="n">7</span>Replay: לחזור ליום שעבר</h3>
+<p>בהגדרות, בחלק <span class="en">Tools</span>, הכפתור <span class="en">Replay</span> פותח חלון חדש שבו בוחרים תאריך מימי המסחר האחרונים ומריצים אותו מחדש, דקה אחרי דקה, עם כל הנתונים של התוכנה. אפשר לעצור, לקפוץ דקה קדימה או אחורה ולשנות מהירות, ויש גם סימולטור. זה הכלי הכי טוב ללמוד בו את התוכנה: לוקחים יום שכבר קרה, ורואים איך הרמות וה-<span class="en">HF</span> נראו לפני כל תנועה.</p>
+<figure><img src="/images/blog/tradegex-tutorial/16-replay.webp" alt="מצב Replay של TradeGEX על NQ ב-20 בנובמבר 2026, עם בורר התאריך וכפתורי ההרצה מסומנים" loading="lazy" /></figure>
+
+<!-- ============ PART 7 ============ -->
+<h2>חלק 7: מחברים לפלטפורמה שבה אתם סוחרים</h2>
+
+<p><span class="en">TradeGEX</span> לא מתחברת לחשבון של חברת המימון ולא שולחת פקודות. מה שעושים זה הפוך: מכניסים את הנתונים שלה לפלטפורמה שבה אתם כבר סוחרים בחשבון המימון, וכך רואים את הקירות, ה-<span class="en">Gamma Flip</span> וה-<span class="en">HF</span> ישר על הגרף שממנו אתם נכנסים לעסקאות. הכול כלול במנוי, ומורידים מעמוד ה-<span class="en">Download</span>:</p>
+<ul>
+  <li><strong><span class="en">Tradovate</span> (בדפדפן):</strong> תוסף <span class="en">Chrome</span> חינמי שמוסיף את האינדיקטור לגרף של <span class="en">Tradovate</span> בלחיצה אחת. מתאים לרוב חברות המימון שעובדות עם <span class="en">Tradovate</span>.</li>
+  <li><strong><span class="en">TradingView</span>:</strong> תוסף <span class="en">Chrome</span> חינמי שמצייר את הרמות וה-<span class="en">HF</span> על הגרף של <span class="en">TradingView</span>.</li>
+  <li><strong><span class="en">ATAS</span>:</strong> אינדיקטורים שמותקנים בתוך <span class="en">ATAS</span> (ל-<span class="en">Windows</span> ול-<span class="en">Mac</span>), כולל עמודות ה-<span class="en">GEX</span>, ה-<span class="en">HF</span>, הרמות והאוסצילטור. סוגרים את <span class="en">ATAS</span> לפני ההתקנה.</li>
+  <li><strong><span class="en">NinjaTrader</span>:</strong> התקנה ל-<span class="en">NinjaTrader 8</span> ב-<span class="en">Windows</span>, עם הרמות, האוסצילטור ומסך מוכן. סוגרים את <span class="en">NinjaTrader</span> לפני ההתקנה, ואחר כך מתחברים לחשבון <span class="en">TradeGEX</span> מתוך התוכנה.</li>
+</ul>
+<figure><img src="/images/blog/tradegex-tutorial/02-platforms.webp" alt="ההורדות של TradeGEX לפלטפורמות: TradingView, Tradovate, ATAS ו-NinjaTrader" loading="lazy" /></figure>
+
+<!-- ============ PART 8 ============ -->
+<h2>חלק 8: TradeGEX או נתוני האופציות של ATAS?</h2>
+
+<p>זו השאלה שהכי הרבה תלמידים שואלים אותי. בקצרה: נתוני האופציות של <a href="/atas-guide" data-link="atas-guide">ATAS</a> נותנים לכם את המפה, ו-<span class="en">TradeGEX</span> נותנת את הרוח.</p>
+<table>
+  <thead><tr><th></th><th>נתוני האופציות ב-ATAS</th><th>TradeGEX</th></tr></thead>
+  <tbody>
+    <tr><td>מה רואים</td><td>איפה יושבות האופציות: כמות לפי סטרייק, הסטרייקים הגדולים</td><td>איך עושי השוק מגדרים עכשיו, במהלך היום</td></tr>
+    <tr><td>קצב עדכון</td><td>איטי. האופציות הפתוחות מתעדכנות פעם ביום</td><td>חי, כולל אופציות שפוקעות היום</td></tr>
+    <tr><td>מה יש רק שם</td><td></td><td><span class="en">HF</span>, ‏<span class="en">Gamma Flip</span>, ‏<span class="en">KGS</span> שזז במהלך היום, האוסצילטור</td></tr>
+    <tr><td>עלות</td><td>חלק מ-ATAS</td><td>מנוי נפרד</td></tr>
+  </tbody>
+</table>
+<p><strong>מתי מספיק ATAS:</strong> אם אתם בתחילת הדרך, מסמנים בבוקר אזורים ומחכים שהמחיר יגיע אליהם, המפה מספיקה.</p>
+<p><strong>מתי שווה להוסיף TradeGEX:</strong> אם אתם כבר עובדים עם רמות, ורוצים לדעת באמצע היום אם רמה צפויה להחזיק או להישבר: האם זה יום שבו הגידור בולם או מחזק, ולאן ה-<span class="en">HF</span> דוחף. ואם אתם עובדים ב-<span class="en">ATAS</span>, אפשר לראות את <span class="en">TradeGEX</span> בתוך <span class="en">ATAS</span>, כמו שהסברתי בחלק 7.</p>
+<p>ובכל מקרה, אף אחת מהן לא נותנת כניסה. הרמה אומרת איפה, והרוח אומרת אם. את הרגע להיכנס אתם לוקחים מהשיטה שלכם על הגרף.</p>
+
+<div class="box"><strong>מסחר בחוזים עתידיים כרוך בסיכון</strong><span class="en">TradeGEX</span> היא כלי להצגת נתונים, לא שירות איתותים. המדריך מסביר איך עובדים עם התוכנה, ואינו ייעוץ או המלצה לבצע עסקאות. הדוגמאות כאן להמחשה בלבד. AntarTrade שותף של <span class="en">TradeGEX</span> ומקבל עמלה על מנויים דרך הקישור שלנו, בלי עלות נוספת לכם.</div>
+</article>
+    </div>
+  </body>
+</html>
